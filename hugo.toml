@@ -1,0 +1,25 @@
+baseURL = "https://lorenalresusta.github.io/LM/"
+defaultContentLanguage = "es"
+locale = "es-ES"
+title = "Lenguajes de marcas y sistemas de gestión de información"
+theme = "hugo-theme-relearn"
+
+[params]
+  themeVariant = [
+    { identifier = "auto", name = "Automático", auto = ["fp-light", "fp-dark"] },
+    { identifier = "fp-light", name = "Claro" },
+    { identifier = "fp-dark", name = "Oscuro" },
+  ]
+  collapsibleMenu = true
+  alwaysopen = false
+  showVisitedLinks = true
+  disableLandingPageButton = true
+  disableGeneratorVersion = true
+  author.name = "Lorena López Resusta"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
