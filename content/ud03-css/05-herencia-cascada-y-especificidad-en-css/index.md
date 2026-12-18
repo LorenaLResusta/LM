@@ -4,7 +4,7 @@ weight = 5
 aliases = ["/css/archivos/06_herencia.html"]
 +++
 
-La letra **«C»** de CSS significa *Cascading* (en cascada). Comprender cómo se heredan las propiedades entre elementos padres e hijos y cómo calcula el navegador el peso exacto de cada regla (especificidad) es el conocimiento técnico más determinante para escribir código limpio y predecible.
+La letra **«C»** de {{< g "css" "CSS" >}} significa *Cascading* (en {{< g "especificidad" "cascada" >}}). Comprender cómo se heredan las propiedades entre elementos padres e hijos y cómo calcula el navegador el peso exacto de cada regla (especificidad) es el conocimiento técnico más determinante para escribir código limpio y predecible.
 
 ## 1. El Principio de Herencia (*Inheritance*)
 
@@ -30,7 +30,7 @@ Afectan a la caja física, fondo y disposición espacial:
 
 ###### Control Explícito de Herencia: Valores Universales
 
-**`inherit`** Fuerza al elemento a tomar el mismo valor que tenga su contenedor padre directo (incluso en propiedades no heredables como `border: inherit;`). **`initial`** Restablece la propiedad al valor por defecto fijado en la especificación oficial de la W3C. **`unset`** Si la propiedad es heredable actúa como `inherit`; en caso contrario, actúa como `initial`. **Ejercicio CSS 8:** Herencia en el Cuerpo del Documento Aplica estilos al elemento `<body>` y comprueba cómo se propagan a los párrafos y enlaces internos. [Resolver Ejercicio 8](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_08)
+**`inherit`** Fuerza al elemento a tomar el mismo valor que tenga su contenedor padre directo (incluso en propiedades no heredables como `border: inherit;`). **`initial`** Restablece la propiedad al valor por defecto fijado en la especificación oficial de la {{< g "w3c" "W3C" >}}. **`unset`** Si la propiedad es heredable actúa como `inherit`; en caso contrario, actúa como `initial`. **Ejercicio CSS 8:** Herencia en el Cuerpo del Documento Aplica estilos al elemento `<body>` y comprueba cómo se propagan a los párrafos y enlaces internos. [Resolver Ejercicio 8](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_08)
 
 ## 2. Cálculo Riguroso de la Especificidad
 
@@ -70,7 +70,7 @@ Comprueba la demostración interactiva: [Ver demo de herencia en navegador](../.
 
 ###### La Solución Moderna en CSS3+: Capas de Cascada (`@layer`)
 
-Las capas de cascada permiten estructurar las reglas en niveles lógicos de prioridad independiente (por ejemplo: reseteo, componentes y utilidades). Las reglas de una capa superior siempre vencen a una inferior, sin importar la especificidad interna de sus selectores:
+Las capas de cascada permiten estructurar las reglas en niveles lógicos de prioridad independiente (por ejemplo: reseteo, componentes y utilidades). Las reglas de una capa superior siempre vencen a una inferior, sin importar la especificidad interna de sus {{< g "selector" "selectores" >}}:
 
 ``` css
 /* Definición del orden de prioridad de capas (de menor a mayor) */
@@ -89,3 +89,34 @@ Las capas de cascada permiten estructurar las reglas en niveles lógicos de prio
     }
 }
 ```
+
+{{< animacion titulo="Cuando dos reglas chocan: gana la más específica" alto="290" >}}
+nodos:
+  - {id: el, x: 320, y: 32, t: "<p id=\"aviso\" class=\"nota\">Hola</p>", forma: etiqueta, w: 420, h: 28, c: 1}
+  - {id: r1, x: 110, y: 120, t: "p", sub: "color: azul · 0-0-1", w: 170, h: 56, c: 1}
+  - {id: r2, x: 320, y: 120, t: ".nota", sub: "color: verde · 0-1-0", w: 170, h: 56, c: 2}
+  - {id: r3, x: 530, y: 120, t: "#aviso", sub: "color: rojo · 1-0-0", w: 170, h: 56, c: 6}
+  - {id: res, x: 320, y: 215, t: "Hola", forma: etiqueta, w: 160, h: 44, c: 1}
+  - {id: msg, x: 320, y: 268, t: "", forma: etiqueta, w: 600, h: 28, c: 3}
+flechas:
+  - {id: f1, de: r1, a: res}
+  - {id: f2, de: r2, a: res}
+  - {id: f3, de: r3, a: res}
+pasos:
+  - texto: "Este párrafo tiene un `id` y una `class`. Tres reglas CSS lo afectan a la vez y **cada una le da un color distinto**."
+    mostrar: [el, r1, r2, r3]
+  - texto: "Primero se aplica la regla de **etiqueta** `p`. Especificidad **0-0-1** (id-clase-etiqueta): es la más débil."
+    mostrar: [res, f1]
+    cambiar: {msg: "De momento el texto es azul"}
+    resaltar: [r1]
+  - texto: "La regla de **clase** `.nota` (0-1-0) pesa más que cualquier etiqueta, así que **gana** y el texto pasa a verde."
+    mostrar: [f2, msg]
+    cambiar: {msg: "Ahora es verde: una clase vale más que una etiqueta"}
+    resaltar: [r2]
+  - texto: "La regla de **id** `#aviso` (1-0-0) pesa más que cualquier número de clases. Gana el **rojo**."
+    mostrar: [f3]
+    cambiar: {msg: "Resultado final: rojo. Un id vale más que una clase"}
+    resaltar: [r3, res]
+  - texto: "Si dos reglas tuviesen **igual especificidad**, ganaría la que aparece **más tarde** en la hoja de estilos (la cascada). `!important` rompe todo esto: úsalo solo como último recurso."
+    resaltar: [msg]
+{{< /animacion >}}

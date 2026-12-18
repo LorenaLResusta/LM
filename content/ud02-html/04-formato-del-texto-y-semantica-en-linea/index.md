@@ -4,7 +4,7 @@ weight = 4
 aliases = ["/html/archivos/04_formato.html"]
 +++
 
-En el desarrollo web moderno, **HTML aporta significado semántico** mientras que **CSS define la apariencia estética** (fuentes, tamaños y colores). En este tema aprenderás a utilizar las etiquetas de texto en línea de HTML5 según su propósito real.
+En el desarrollo web moderno, **HTML aporta significado semántico** mientras que **{{< g "css" "CSS" >}} define la apariencia estética** (fuentes, tamaños y colores). En este tema aprenderás a utilizar las {{< g "etiqueta" "etiquetas" >}} de texto en línea de {{< g "html5" "HTML5" >}} según su propósito real.
 
 ## 1. Negrita e Importancia: `<strong>` vs `<b>`
 

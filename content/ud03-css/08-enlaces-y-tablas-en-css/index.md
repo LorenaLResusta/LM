@@ -4,7 +4,7 @@ weight = 8
 aliases = ["/css/archivos/09_Ejemplos_Links_Tablas.html"]
 +++
 
-Los hipervínculos son el eje de navegación de la web, y las tablas representan datos tabulares estructurados. CSS permite transformar enlaces básicos en botones interactivos y barras de navegación completas, así como dotar a las tablas de diseños limpios, cebrados y adaptados a dispositivos móviles.
+Los {{< g "hipervinculo" "hipervínculos" >}} son el eje de navegación de la web, y las tablas representan datos tabulares estructurados. {{< g "css" "CSS" >}} permite transformar enlaces básicos en botones interactivos y barras de navegación completas, así como dotar a las tablas de diseños limpios, cebrados y adaptados a dispositivos móviles.
 
 ## 1. Estilización de Enlaces y Menús
 
@@ -69,4 +69,4 @@ Explora los ejemplos guiados organizados por categoría para ver el código fuen
 
 Resultado Renderizado
 
-Tablas ergonómicas en Bootstrap 5.3 Aprende a envolver tablas en contenedores `.table-responsive` para navegación táctil sin desbordamientos. [Ver Bootstrap Tablas](../../ud03-css/14-frameworks-de-diseno-bootstrap-5-3/)
+Tablas ergonómicas en {{< g "bootstrap" "Bootstrap" >}} 5.3 Aprende a envolver tablas en contenedores `.table-responsive` para navegación táctil sin desbordamientos. [Ver Bootstrap Tablas](../../ud03-css/14-frameworks-de-diseno-bootstrap-5-3/)

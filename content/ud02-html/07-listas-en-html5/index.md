@@ -16,7 +16,7 @@ Las listas son elementos estructurales fundamentales en HTML. Permiten agrupar c
 
 Una lista no ordenada (*unordered list*) se utiliza cuando el **orden de los elementos no altera su significado** (p. ej. ingredientes para cocinar, características de un producto o enlaces de navegación).
 
-Se define con la etiqueta contenedora `<ul>` y cada elemento individual se crea con `<li>` (*list item*). Los navegadores renderizan por defecto cada elemento precedido por un punto o viñeta.
+Se define con la {{< g "etiqueta" "etiqueta" >}} contenedora `<ul>` y cada elemento individual se crea con `<li>` (*list item*). Los navegadores renderizan por defecto cada elemento precedido por un punto o viñeta.
 
 ###### Código HTML:
 
@@ -30,13 +30,13 @@ Se define con la etiqueta contenedora `<ul>` y cada elemento individual se crea 
 
 ###### Resultado en el navegador:
 
-- HTML5 (Lenguaje de Marcas)
+- {{< g "html5" "HTML5" >}} (Lenguaje de Marcas)
 - CSS3 (Hojas de Estilo)
-- JavaScript (Interactividad)
+- {{< g "javascript" "JavaScript" >}} (Interactividad)
 
 > **Nota: Listas en Menús de Navegación**
 >
-> La inmensa mayoría de barras de navegación en la web (incluidas las de Bootstrap y los menús accesibles para lectores de pantalla) se construyen internamente como una lista `<ul>` dentro de un contenedor `<nav>`. Los estilos visuales (ocultar viñetas, colocar en horizontal o añadir espaciado) se aplican mediante CSS con `list-style: none` y `display: flex`.
+> La inmensa mayoría de barras de navegación en la web (incluidas las de {{< g "bootstrap" "Bootstrap" >}} y los menús accesibles para lectores de pantalla) se construyen internamente como una lista `<ul>` dentro de un contenedor `<nav>`. Los estilos visuales (ocultar viñetas, colocar en horizontal o añadir espaciado) se aplican mediante {{< g "css" "CSS" >}} con `list-style: none` y `display: flex`.
 
 ###### Atributos obsoletos en \<ul\> (HTML5):
 

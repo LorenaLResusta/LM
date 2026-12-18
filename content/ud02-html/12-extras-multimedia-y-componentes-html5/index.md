@@ -14,7 +14,7 @@ Vídeo (`<video>`) y audio (`<audio>`) nativos sin plugins, subtítulos con `<tr
 
 > **Nota: El fin de Adobe Flash y los plugins propietarios**
 >
-> Antiguamente, para reproducir vídeo o música en una web era obligatorio instalar extensiones de terceros como Adobe Flash Player, QuickTime o Silverlight. Esto provocaba constantes agujeros de seguridad, alto consumo de batería y caídas del navegador. **Adobe Flash quedó oficialmente extinto en 2020.** En la actualidad, **HTML5 reproduce vídeo y sonido de forma 100% nativa** mediante los elementos estándar `<video>` y `<audio>`.
+> Antiguamente, para reproducir vídeo o música en una web era obligatorio instalar extensiones de terceros como Adobe Flash Player, QuickTime o Silverlight. Esto provocaba constantes agujeros de seguridad, alto consumo de batería y caídas del navegador. **Adobe Flash quedó oficialmente extinto en 2020.** En la actualidad, **{{< g "html5" "HTML5" >}} reproduce vídeo y sonido de forma 100% nativa** mediante los elementos estándar `<video>` y `<audio>`.
 
 ##### A. El elemento \<video\>
 
@@ -46,7 +46,7 @@ Permite incrustar clips de vídeo directamente en la página. Sus atributos prin
 
 ###### Reproductor nativo en vivo:
 
-Tu navegador no soporta la etiqueta video.
+Tu navegador no soporta la {{< g "etiqueta" "etiqueta" >}} video.
 
 Clip demostrativo local (`video.mp4`)
 
@@ -137,7 +137,7 @@ Página informativa con aviso visual que se redirige automáticamente al portal 
 
 ### 4. Nuevos Componentes Interactivos Nativos en HTML5
 
-HTML5 estandarizó controles interactivos que antes obligaban a programar complejas funciones de JavaScript:
+HTML5 estandarizó controles interactivos que antes obligaban a programar complejas funciones de {{< g "javascript" "JavaScript" >}}:
 
 ##### A. Desplegables y Acordeones Nativos: \<details\> y \<summary\>
 

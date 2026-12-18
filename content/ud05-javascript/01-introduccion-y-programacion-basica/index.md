@@ -4,7 +4,7 @@ weight = 1
 aliases = ["/javascript/archivos/01_introduccion.html"]
 +++
 
-Fundamentos de JavaScript en la web, métodos de inclusión en HTML5, sintaxis esencial, interacción mediante alertas y consola, tipos de datos primitivos, operadores de comparación y coerción, y estructuras de control de flujo.
+Fundamentos de {{< g "javascript" "JavaScript" >}} en la web, métodos de inclusión en {{< g "html5" "HTML5" >}}, sintaxis esencial, interacción mediante alertas y consola, tipos de datos primitivos, operadores de comparación y coerción, y estructuras de control de flujo.
 
 ## ¿Qué es JavaScript? {#sec1-1}
 
@@ -74,11 +74,11 @@ Documento HTML (index.html)
 >
 > - Simplifica y limpia la estructura del documento HTML.
 > - Permite reutilizar y cachear el mismo archivo JavaScript en todas las páginas de la aplicación.
-> - Favorece la separación de responsabilidades (estructura en HTML, estilo en CSS y comportamiento en JS).
+> - Favorece la separación de responsabilidades (estructura en HTML, estilo en {{< g "css" "CSS" >}} y comportamiento en JS).
 
 ### 1.2.3 Dentro de elementos del HTML (Inline)
 
-Consiste en incrustar fragmentos de JavaScript directamente en atributos de evento de etiquetas HTML:
+Consiste en incrustar fragmentos de JavaScript directamente en atributos de {{< g "evento" "evento" >}} de etiquetas HTML:
 
 ``` html
 <!DOCTYPE html>
@@ -101,11 +101,11 @@ Al incluir archivos JavaScript externos o bloques propios, conviene tener muy pr
 
 ###### En la cabecera (\<head\>)
 
-Adecuado si el script **únicamente contiene definiciones de funciones** que se activarán o lanzarán más adelante conforme el usuario interactúe con los botones o formularios de la página.
+Adecuado si el script **únicamente contiene definiciones de funciones** que se activarán o lanzarán más adelante conforme el usuario interactúe con los botones o {{< g "formulario" "formularios" >}} de la página.
 
 ###### Al final del cuerpo (antes de \</body\>)
 
-**Altamente recomendado** si el script contiene instrucciones que necesitan ejecutarse inmediatamente al cargar o si manipula elementos del DOM. Así se garantiza que todo el HTML ya ha sido renderizado antes de que el script intente buscarlo.
+**Altamente recomendado** si el script contiene instrucciones que necesitan ejecutarse inmediatamente al cargar o si manipula elementos del {{< g "dom" "DOM" >}}. Así se garantiza que todo el HTML ya ha sido renderizado antes de que el script intente buscarlo.
 
 > **Nota: Atributos modernos de carga asíncrona**
 >

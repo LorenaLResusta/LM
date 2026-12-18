@@ -6,13 +6,13 @@ aliases = ["/html/archivos/01_organizacion.html"]
 
 ## 01. Organización de un sitio web
 
-Esquema y distribución de directorios recomendados para organizar páginas HTML, hojas de estilo CSS e imágenes.
+Esquema y distribución de directorios recomendados para organizar páginas HTML, hojas de estilo {{< g "css" "CSS" >}} e imágenes.
 
 [Índice HTML](../../ud02-html/) [Ejercicios](../../ud02-html/14-ejercicios-de-aprendizaje/)
 
 ### Estructura recomendada de carpetas
 
-Un sitio web rara vez está compuesto por una única página. Habitualmente se organiza en múltiples páginas HTML interconectadas mediante hipervínculos, acompañadas de recursos estáticos complementarios (imágenes, hojas de estilo CSS, scripts JavaScript, vídeos y documentos descargables).
+Un sitio web rara vez está compuesto por una única página. Habitualmente se organiza en múltiples páginas HTML interconectadas mediante {{< g "hipervinculo" "hipervínculos" >}}, acompañadas de recursos estáticos complementarios (imágenes, hojas de estilo CSS, scripts {{< g "javascript" "JavaScript" >}}, vídeos y documentos descargables).
 
 Para facilitar el mantenimiento, la claridad de las rutas relativas y la escalabilidad del proyecto, se emplea una estructura modular de carpetas:
 

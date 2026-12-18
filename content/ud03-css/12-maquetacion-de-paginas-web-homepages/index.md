@@ -18,7 +18,7 @@ Uso de divisiones (`<div>`) con `float: left` y porcentajes. Requirió complejos
 
 ###### Flexbox y CSS Grid
 
-Sistemas nativos bidimensionales y unidimensionales. Alineación perfecta, reordenación semántica, espacios automáticos con `gap` y diseño 100% responsive sin trucos.
+Sistemas nativos bidimensionales y unidimensionales. Alineación perfecta, reordenación semántica, espacios automáticos con `gap` y diseño 100% {{< g "responsive" "responsive" >}} sin trucos.
 
 ## 2. Anatomía de una Portada (*Homepage*)
 

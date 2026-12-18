@@ -4,7 +4,7 @@ weight = 6
 aliases = ["/css/archivos/07_Ejemplos_Background.html"]
 +++
 
-Las propiedades de fondo permiten controlar el aspecto visual detrás del contenido de cualquier elemento HTML. Desde colores planos y gradientes modernos hasta imágenes fijas con efectos de desplazamiento, CSS ofrece un control exhaustivo de cada capa de fondo.
+Las propiedades de fondo permiten controlar el aspecto visual detrás del contenido de cualquier elemento HTML. Desde colores planos y gradientes modernos hasta imágenes fijas con efectos de desplazamiento, {{< g "css" "CSS" >}} ofrece un control exhaustivo de cada capa de fondo.
 
 ## 1. Propiedades de Fondo Fundamentales
 

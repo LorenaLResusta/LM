@@ -4,7 +4,9 @@ weight = 16
 aliases = ["/css/archivos/17_ejercicios_r.html"]
 +++
 
-Solucionario completo con explicaciones pedagógicas, bloques de código listos para inspeccionar y enlaces directos a los archivos HTML y CSS resueltos.
+{{< repasa "ud03-css/03-reglas-y-selectores-en-css" "ud03-css/04-criterios-de-seleccion-y-combinadores" "ud03-css/05-herencia-cascada-y-especificidad-en-css" "ud03-css/07-tipografia-y-estilos-de-texto-en-css" "ud03-css/10-diseno-visual-i-modelo-de-cajas-y-posicion" "ud03-css/11-diseno-visual-ii-flotantes-overflow-y-border-image" "ud03-css/12-maquetacion-de-paginas-web-homepages" "ud03-css/13-diseno-web-adaptativo-y-responsive" >}}
+
+Solucionario completo con explicaciones pedagógicas, bloques de código listos para inspeccionar y enlaces directos a los archivos HTML y {{< g "css" "CSS" >}} resueltos.
 
 [Ver Enunciados](../../ud03-css/15-boletin-de-ejercicios-practicos/)
 
@@ -24,7 +26,7 @@ Solución Implementada: [Solución HTML](../../css/ejercicios/resueltos/aprendiz
 </p>
 ```
 
-**Explicación:** El atributo `style="..."` añade estilos directamente al elemento sin necesidad de reglas ni selectores, con la máxima especificidad (1,0,0,0) frente a hojas externas o internas. [Enunciado](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_01) [codigo_html_base.html](../../css/archivos/codigo_html_base.html) [Resultado esperado](../../css/ejercicios/resueltos/aprendizaje/resultado/01.png)
+**Explicación:** El atributo `style="..."` añade estilos directamente al elemento sin necesidad de reglas ni {{< g "selector" "selectores" >}}, con la máxima {{< g "especificidad" "especificidad" >}} (1,0,0,0) frente a hojas externas o internas. [Enunciado](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_01) [codigo_html_base.html](../../css/archivos/codigo_html_base.html) [Resultado esperado](../../css/ejercicios/resueltos/aprendizaje/resultado/01.png)
 
 ## Hoja de estilo interna (\<style\> en \<head\>) {#ej_02}
 
@@ -92,7 +94,7 @@ Solución Implementada: [Solución HTML](../../css/ejercicios/resueltos/aprendiz
 <p id="p4">Este es el cuarto párrafo con id="p4"...</p>
 ```
 
-**Explicación:** Un selector de ID tiene un peso de especificidad elevado (0,1,0,0), superando a cualquier selector de clase o etiqueta. [Enunciado](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_04) [codigo_html_base.html](../../css/archivos/codigo_html_base.html) [Resultado esperado](../../css/ejercicios/resueltos/aprendizaje/resultado/04.png)
+**Explicación:** Un selector de ID tiene un peso de especificidad elevado (0,1,0,0), superando a cualquier selector de clase o {{< g "etiqueta" "etiqueta" >}}. [Enunciado](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_04) [codigo_html_base.html](../../css/archivos/codigo_html_base.html) [Resultado esperado](../../css/ejercicios/resueltos/aprendizaje/resultado/04.png)
 
 ## Selector de Clase y Selección de Elementos Impares {#ej_05}
 
@@ -118,7 +120,7 @@ p:nth-child(odd) {
 
 ## Pseudoclases de Enlace (:link, :visited, :hover, :active) {#ej_06}
 
-Aplica estilos en `ejercicio6.css` a todos los hipervínculos del documento base siguiendo la regla mnemotécnica LVHA: enlaces no visitados en rojo (`red`), visitados en verde (`green`), al situar el ratón encima en azul (`blue`) y en el instante de hacer clic en amarillo (`yellow`).
+Aplica estilos en `ejercicio6.css` a todos los {{< g "hipervinculo" "hipervínculos" >}} del documento base siguiendo la regla mnemotécnica LVHA: enlaces no visitados en rojo (`red`), visitados en verde (`green`), al situar el ratón encima en azul (`blue`) y en el instante de hacer clic en amarillo (`yellow`).
 
 Solución Implementada: [Solución HTML](../../css/ejercicios/resueltos/aprendizaje/soluciones/06.html) [Solución CSS](../../css/ejercicios/resueltos/aprendizaje/soluciones/06.css)
 
@@ -337,7 +339,7 @@ Solución Implementada: [Solución completa HTML+CSS](../../css/ejercicios/resue
 
 ## Maquetación adaptativa con el sistema de rejilla de Bootstrap 5 {#ej_16}
 
-Partiendo del documento de 4 cajas, elimina los estilos manuales de posición y aplica las clases de rejilla de 12 columnas de Bootstrap 5 (`container`, `row`, `col-*`) cumpliendo:
+Partiendo del documento de 4 cajas, elimina los estilos manuales de posición y aplica las clases de rejilla de 12 columnas de {{< g "bootstrap" "Bootstrap" >}} 5 (`container`, `row`, `col-*`) cumpliendo:
 
 - En pantallas grandes (`lg` o superior ≥ 992px): las 4 cajas en una sola fila (3 columnas cada una: `col-lg-3`).
 - En pantallas medianas (`sm` y `md` ≥ 576px): las cajas agrupadas de 2 en 2 (6 columnas cada una: `col-sm-6`).
@@ -370,7 +372,7 @@ Solución Implementada: [Solución interactiva Bootstrap](../../css/ejercicios/r
 
 ## Diseño ergonómico de formularios con componentes Bootstrap 5 {#ej_17}
 
-Descarga la plantilla de formulario HTML sin estilizar y aplícale las clases semánticas de Bootstrap 5 para crear una interfaz limpia y ergonómica:
+Descarga la plantilla de {{< g "formulario" "formulario" >}} HTML sin estilizar y aplícale las clases semánticas de Bootstrap 5 para crear una interfaz limpia y ergonómica:
 
 - Campos de texto, email y contraseña con `form-control` y sus etiquetas correspondientes con `form-label`.
 - Agrupaciones de formulario con rejilla `row g-3`.

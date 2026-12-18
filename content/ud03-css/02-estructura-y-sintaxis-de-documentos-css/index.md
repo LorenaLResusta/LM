@@ -4,7 +4,7 @@ weight = 2
 aliases = ["/css/archivos/02_estructura.html"]
 +++
 
-Un documento o archivo CSS (con extensión `.css`) está compuesto por una secuencia de **reglas de estilo**. Cada regla le indica al motor de renderizado del navegador exactamente *a qué elementos HTML* debe aplicar un conjunto determinado de *propiedades visuales*.
+Un documento o archivo {{< g "css" "CSS" >}} (con extensión `.css`) está compuesto por una secuencia de **reglas de estilo**. Cada regla le indica al motor de renderizado del navegador exactamente *a qué elementos HTML* debe aplicar un conjunto determinado de *propiedades visuales*.
 
 ## Anatomía de una Regla CSS
 
@@ -69,7 +69,7 @@ Los comentarios permiten documentar el código, organizar secciones o desactivar
 
 > **Atención: ¡Atención con los comentarios!**
 >
-> En CSS nativo **no existe** el comentario de doble barra (`//`) de JavaScript o C++. Usar `//` en un archivo CSS es un error de sintaxis que provocará que el navegador ignore esa regla o la siguiente.
+> En CSS nativo **no existe** el comentario de doble barra (`//`) de {{< g "javascript" "JavaScript" >}} o C++. Usar `//` en un archivo CSS es un error de sintaxis que provocará que el navegador ignore esa regla o la siguiente.
 
 ## Unidades de Medida en CSS
 
@@ -118,4 +118,4 @@ El estándar moderno de CSS permite almacenar valores reutilizables (como paleta
 }
 ```
 
-Documentación de referencia W3C y MDN Consulta la especificación de propiedades y sintaxis en la red oficial de desarrolladores de Mozilla. [MDN Sintaxis CSS](https://developer.mozilla.org/es/docs/Web/CSS/Syntax)
+Documentación de referencia {{< g "w3c" "W3C" >}} y MDN Consulta la especificación de propiedades y sintaxis en la red oficial de desarrolladores de Mozilla. [MDN Sintaxis CSS](https://developer.mozilla.org/es/docs/Web/CSS/Syntax)

@@ -4,7 +4,7 @@ weight = 7
 aliases = ["/php/archivos/06_cookies_sesiones.html"]
 +++
 
-Tema 6: Gestión de cookies con setcookie() y \$\_COOKIE, ciclo de vida de sesiones con session_start() y \$\_SESSION, carritos de compra y autenticación de usuarios.
+Tema 6: Gestión de {{< g "sesion" "cookies" >}} con setcookie() y \$\_COOKIE, ciclo de vida de sesiones con session_start() y \$\_SESSION, carritos de compra y autenticación de usuarios.
 
 Veremos ahora dos mecanismos para intercambiar variables entre cliente y servidor: las cookies y las sesiones.
 
@@ -19,7 +19,7 @@ Hay que tener en cuenta, además, ciertos aspectos relacionados con las cookies:
 - Son independientes para cada servidor, es decir, el navegador almacena y gestiona de forma separada las cookies de cada sitio web que visitamos, y unas no tienen nada que ver con otras.
 - No se pueden transmitir virus, ni acceder al disco duro, desde las cookies. Es el navegador quien controla sus propios ficheros de cookies y quien los gestiona.
 
-Ahora que ya sabemos un poco más sobre las cookies, veamos cómo crearlas y mantenerlas en PHP. Para crear una cookie se empleará la función `setcookie`, a la que le pasaremos como parámetros el nombre de la cookie, su valor, y el tiempo en que expirará, desde ahora. Este último dato suele utilizar la función time() para contar el tiempo desde ahora, y añadirle los segundos que queramos. Si ponemos 0 o no ponemos nada, durará hasta que el usuario termine su sesión (cierre sesión, o cierre el navegador). Si ponemos un valor negativo o pasado, la cookie se borrará. Esto se usa para borrar a mano las cookies y no esperar a que lo haga el navegador.
+Ahora que ya sabemos un poco más sobre las cookies, veamos cómo crearlas y mantenerlas en {{< g "php" "PHP" >}}. Para crear una cookie se empleará la función `setcookie`, a la que le pasaremos como parámetros el nombre de la cookie, su valor, y el tiempo en que expirará, desde ahora. Este último dato suele utilizar la función time() para contar el tiempo desde ahora, y añadirle los segundos que queramos. Si ponemos 0 o no ponemos nada, durará hasta que el usuario termine su sesión (cierre sesión, o cierre el navegador). Si ponemos un valor negativo o pasado, la cookie se borrará. Esto se usa para borrar a mano las cookies y no esperar a que lo haga el navegador.
 
 Veamos un ejemplo donde creamos una cookie llamada *colorFavorito* con un color hexadecimal que luego podríamos usar, por ejemplo, para establecer ese color de fondo para el usuario. Asignaremos a la cookie una vida de 1 hora (3600 segundos):
 
@@ -42,7 +42,7 @@ echo "<style>body { background-color: " . $color . "; }</style>";
 
 Crea una carpeta **06_cookies_sesiones** para los ejercicios de esta sesión, y dentro una subcarpeta **01_preferencias** con las siguientes páginas PHP:
 
-- **preferencias.php** con un formulario que le pida al usuario su nombre y su color favorito (a elegir de una lista desplegable, o con el control input type=”color” de HTML5). El formulario deberá enviarse a *guarda_prefs.php*.
+- **preferencias.php** con un {{< g "formulario" "formulario" >}} que le pida al usuario su nombre y su color favorito (a elegir de una lista desplegable, o con el control input type=”color” de {{< g "html5" "HTML5" >}}). El formulario deberá enviarse a *guarda_prefs.php*.
 - **guarda_prefs.php** que recogerá los datos del formulario anterior, y los guardará en dos cookies llamadas *nombreusu* y *colorusu*, con 5 minutos de duración. Esta página redirigirá (con *header*) a la página *index.php* una vez almacenadas las cookies.
 - **index.php** que, si hay cookies guardadas del usuario, mostrará una página con el color de fondo preferido y un mensaje personalizado de bienvenida (por ejemplo, “Bienvenido, Nacho”). Si no hay cookies guardadas, mostrará una página con fondo blanco y el mensaje “Página de inicio”. En cualquiera de los dos casos, habrá un enlace para ir al formulario preferencias.php.
 - añade una página **borrar_prefs.php** que elimine las preferencias (cookies) del usuario actual, y redirija a *index.php*. Pon un enlace “Borrar preferencias” en el *index.php* que llame a esta página, pero que se muestre sólo cuando el usuario actual tenga preferencias guardadas.

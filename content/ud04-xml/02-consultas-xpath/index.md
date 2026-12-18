@@ -11,3 +11,5 @@ Navegación de árboles XML, sintaxis de expresiones, selección de nodos y atri
 [Tester XPath](https://www.freeformatter.com/xpath-tester.html) [Pantalla completa](../../xml/ficheros/tema03_xml_xpath.pdf) [PDF](../../xml/ficheros/tema03_xml_xpath.pdf) [ODT](../../xml/ficheros/tema03_xml_xpath.odt)
 
 [Abrir el PDF en una pestaña nueva](../../xml/ficheros/tema03_xml_xpath.pdf)
+
+{{< practicaen "ud04-xml/03-ejercicios-xpath-resueltos" >}}

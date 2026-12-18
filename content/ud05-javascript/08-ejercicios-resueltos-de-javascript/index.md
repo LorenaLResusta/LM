@@ -4,6 +4,8 @@ weight = 8
 aliases = ["/javascript/archivos/07_ejercicios_r.html"]
 +++
 
+{{< repasa "ud05-javascript/01-introduccion-y-programacion-basica" "ud05-javascript/02-funciones-y-modularidad" "ud05-javascript/03-gestion-de-arrays-y-datos-complejos" "ud05-javascript/04-acceso-y-manipulacion-del-dom-y-bom" "ud05-javascript/05-gestion-de-eventos-en-javascript" "ud05-javascript/06-validacion-de-formularios-en-el-cliente" >}}
+
 Solucionario con explicaciones didácticas, código listo y enlaces a archivos ejecutables
 
 ## Solucionario Completo y Comentado
@@ -406,7 +408,7 @@ function calcularLetraDNI(numero) {
 
 #### Exploración y conteo de nodos en el DOM {#ej_4_1}
 
-A partir de una página HTML con enlaces y párrafos, usar JavaScript para contar el número total de enlaces, la dirección a la que apunta el penúltimo enlace y el número de enlaces que apuntan a un dominio específico.
+A partir de una página HTML con enlaces y párrafos, usar {{< g "javascript" "JavaScript" >}} para contar el número total de enlaces, la dirección a la que apunta el penúltimo enlace y el número de enlaces que apuntan a un dominio específico.
 
 Código Fuente de la Solución: [HTML: t4_01_pruebaDOM_js.html](../../javascript/material/ejercicios/aprendizaje/t4_01_pruebaDOM_js.html)
 
@@ -422,7 +424,7 @@ if (enlaces.length >= 2) {
 
 #### Selección moderna con querySelector y querySelectorAll {#ej_4_2}
 
-Reescribir el ejercicio anterior sustituyendo getElementsByTagName por los selectores querySelector y querySelectorAll y aplicando clases CSS dinámicas.
+Reescribir el ejercicio anterior sustituyendo getElementsByTagName por los selectores querySelector y querySelectorAll y aplicando clases {{< g "css" "CSS" >}} dinámicas.
 
 Código Fuente de la Solución: [HTML: t4_02_pruebaDOM2_js.html](../../javascript/material/ejercicios/aprendizaje/t4_02_pruebaDOM2_js.html)
 
@@ -485,7 +487,7 @@ if (seccion.style.display === "none") {
 
 #### Gestión dinámica de filas y celdas en tablas HTML {#ej_4_6}
 
-Añadir nuevas filas (\<tr\>) y celdas (\<td\>) a una tabla de datos mediante botones de formulario y permitir la eliminación de filas seleccionadas.
+Añadir nuevas filas (\<tr\>) y celdas (\<td\>) a una tabla de datos mediante botones de {{< g "formulario" "formulario" >}} y permitir la eliminación de filas seleccionadas.
 
 Código Fuente de la Solución: [HTML: t4_06_pruebaDOM_js.html](../../javascript/material/ejercicios/aprendizaje/t4_06_pruebaDOM_js.html)
 
@@ -502,7 +504,7 @@ c2.textContent = "19.99 €";
 
 #### Interacción de ratón sobre imágenes (mouseenter / mouseleave) {#ej_5_1}
 
-Colocar tres imágenes en la página y asociar manejadores de eventos para aumentar su tamaño o cambiar el borde al situar el ratón encima y restaurarlo al salir.
+Colocar tres imágenes en la página y asociar manejadores de {{< g "evento" "eventos" >}} para aumentar su tamaño o cambiar el borde al situar el ratón encima y restaurarlo al salir.
 
 Código Fuente de la Solución: [HTML: t5_01_eventos_imagenes_js.html](../../javascript/material/ejercicios/aprendizaje/t5_01_eventos_imagenes_js.html)
 
@@ -661,7 +663,7 @@ const regexCP = /^(?:0[1-9]|[1-4]\d|5[0-2])\d{3}$/;
 
 #### Validación completa con HTML5 Constraint Validation y Bootstrap {#ej_6_3}
 
-Construir un formulario profesional con Bootstrap 5, aplicar atributos nativos HTML5 y la Constraint Validation API (setCustomValidity) con feedback visual (.is-invalid).
+Construir un formulario profesional con {{< g "bootstrap" "Bootstrap" >}} 5, aplicar atributos nativos {{< g "html5" "HTML5" >}} y la Constraint Validation API (setCustomValidity) con feedback visual (.is-invalid).
 
 Código Fuente de la Solución: [HTML: t6_03_form_js.html](../../javascript/material/ejercicios/aprendizaje/t6_03_form_js.html)
 

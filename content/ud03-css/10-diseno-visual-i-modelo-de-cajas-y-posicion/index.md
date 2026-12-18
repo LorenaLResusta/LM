@@ -8,7 +8,7 @@ En el motor de renderizado de cualquier navegador web, **absolutamente todo elem
 
 ## 1. El Modelo de Cajas (*Box Model*)
 
-Cada caja de CSS está formada concéntricamente por cuatro áreas diferenciadas, desde el interior hacia el exterior:
+Cada caja de {{< g "css" "CSS" >}} está formada concéntricamente por cuatro áreas diferenciadas, desde el interior hacia el exterior:
 
 ![Esquema del Modelo de Cajas: Content, Padding, Border, Margin](../../css/imagenes/modelo_cajas.png)
 
@@ -75,3 +75,35 @@ La propiedad `position` define la mecánica para desplazar o anclar una caja en 
 Inspecciona el prototipo de estructura básica de cajas dividido en cabecera, navegación lateral y cuerpo principal.
 
 [Abrir Demostración Visual](../../css/archivos/ejemplos/pruebas_visual1.html)
+
+{{< animacion titulo="El modelo de cajas, capa a capa" alto="290" >}}
+nodos:
+  - {id: mar, x: 320, y: 140, t: "", w: 420, h: 230, c: 4}
+  - {id: bor, x: 320, y: 140, t: "", w: 340, h: 170, c: 6}
+  - {id: pad, x: 320, y: 140, t: "", w: 270, h: 120, c: 5}
+  - {id: con, x: 320, y: 140, t: "Contenido", sub: "texto, imagen…", w: 180, h: 62, c: 1}
+  - {id: lm, x: 320, y: 36, t: "margin", forma: etiqueta, w: 90, h: 22, c: 4}
+  - {id: lb, x: 320, y: 66, t: "border", forma: etiqueta, w: 90, h: 22, c: 6}
+  - {id: lp, x: 320, y: 96, t: "padding", forma: etiqueta, w: 90, h: 22, c: 5}
+  - {id: msg, x: 320, y: 272, t: "", forma: etiqueta, w: 600, h: 28, c: 3}
+pasos:
+  - texto: "Para el navegador **todo elemento es una caja rectangular**. En el centro está el **contenido**: el texto o la imagen. Su tamaño lo fijan `width` y `height`."
+    mostrar: [con, msg]
+    cambiar: {msg: "width y height miden solo el contenido"}
+    resaltar: [con]
+  - texto: "Alrededor del contenido va el **relleno** (`padding`): espacio vacío **dentro** de la caja, con el color de fondo del elemento."
+    mostrar: [pad, lp, con]
+    cambiar: {msg: "padding: separa el contenido del borde"}
+    resaltar: [pad]
+  - texto: "Después viene el **borde** (`border`), la línea visible que rodea el relleno y el contenido."
+    mostrar: [bor, lb, pad, lp, con]
+    cambiar: {msg: "border: grosor, estilo y color"}
+    resaltar: [bor]
+  - texto: "Por fuera queda el **margen** (`margin`): espacio **entre** esta caja y las vecinas. Es siempre transparente."
+    mostrar: [mar, lm, bor, lb, pad, lp, con]
+    cambiar: {msg: "margin: separa esta caja de las demás"}
+    resaltar: [mar]
+  - texto: "Ojo con las cuentas: ancho total = contenido + padding + borde + margen (a ambos lados). Con `box-sizing: border-box`, `width` incluye relleno y borde."
+    cambiar: {msg: "ancho total = contenido + 2·padding + 2·borde + 2·margen"}
+    resaltar: [msg]
+{{< /animacion >}}

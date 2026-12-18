@@ -4,7 +4,7 @@ weight = 9
 aliases = ["/css/archivos/10_Ejemplos_Imagenes_bordes.html"]
 +++
 
-El tratamiento de imágenes y el diseño de bordes definen la personalidad visual de una interfaz web. CSS moderno proporciona propiedades de ajuste como `object-fit` y `aspect-ratio`, esquinas redondeadas con `border-radius` y sombras profundas mediante `box-shadow` sin recurrir a trucos de edición de imagen.
+El tratamiento de imágenes y el diseño de bordes definen la personalidad visual de una interfaz web. {{< g "css" "CSS" >}} moderno proporciona propiedades de ajuste como `object-fit` y `aspect-ratio`, esquinas redondeadas con `border-radius` y sombras profundas mediante `box-shadow` sin recurrir a trucos de edición de imagen.
 
 ## 1. Bordes, Sombras y Redondeo
 
@@ -61,4 +61,4 @@ Selecciona uno de los 9 ejemplos de maquetación y formateo de imágenes para in
 
 Resultado Renderizado
 
-Utilidades de Imágenes en Bootstrap 5.3 Aprende a usar clases nativas como `.img-fluid`, `.rounded`, `.rounded-circle` y `.shadow`. [Ver Bootstrap Media](../../ud03-css/14-frameworks-de-diseno-bootstrap-5-3/)
+Utilidades de Imágenes en {{< g "bootstrap" "Bootstrap" >}} 5.3 Aprende a usar clases nativas como `.img-fluid`, `.rounded`, `.rounded-circle` y `.shadow`. [Ver Bootstrap Media](../../ud03-css/14-frameworks-de-diseno-bootstrap-5-3/)

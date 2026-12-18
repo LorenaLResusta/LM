@@ -6,11 +6,11 @@ aliases = ["/php/archivos/04_formularios.html"]
 
 Tema 4: Superglobales \$\_GET, \$\_POST, \$\_REQUEST, arrays en inputs múltiples (checkboxes/select), autoenvíos a la misma página y subida segura de ficheros con \$\_FILES.
 
-El medio principal que tiene el cliente (navegador) para poder enviar información al servidor son los formularios, o mediante enlaces que indican la carga de una determinada página. De cualquiera de las dos formas, se genera una petición al servidor, utilizando el protocolo HTTP, en la que se envían los llamados **datos de formulario**, información adicional que normalmente son los datos que se rellenan en el formulario, de ahí su nombre).
+El medio principal que tiene el cliente (navegador) para poder enviar información al servidor son los {{< g "formulario" "formularios" >}}, o mediante enlaces que indican la carga de una determinada página. De cualquiera de las dos formas, se genera una petición al servidor, utilizando el protocolo HTTP, en la que se envían los llamados **datos de formulario**, información adicional que normalmente son los datos que se rellenan en el formulario, de ahí su nombre).
 
 ## 1. Las variables \$\_GET, \$\_POST y \$\_REQUEST {#sec04-1}
 
-Para recoger los datos que envían los clientes, tenemos predefinidas diferentes variables en PHP. Por ejemplo, si los datos se envían por método GET (cuando vienen de un enlace, o de un formulario con `method="get"`), podemos recogerlos en una variable llamada `$_GET`. Por el contrario, si se envían por método POST (para formularios con `method="post"`), podremos obtenerlos con la variable `$_POST`. Y tenemos una tercera variable, llamada `$_REQUEST`, que nos servirá para tomar los datos de cualquiera de estos dos métodos (y de otros más que no veremos aquí). Así, lo más habitual será utilizar esta tercera variable, a no ser que queramos restringir la recepción de ciertos datos sólo a métodos GET o POST.
+Para recoger los datos que envían los clientes, tenemos predefinidas diferentes variables en {{< g "php" "PHP" >}}. Por ejemplo, si los datos se envían por método GET (cuando vienen de un enlace, o de un formulario con `method="get"`), podemos recogerlos en una variable llamada `$_GET`. Por el contrario, si se envían por método POST (para formularios con `method="post"`), podremos obtenerlos con la variable `$_POST`. Y tenemos una tercera variable, llamada `$_REQUEST`, que nos servirá para tomar los datos de cualquiera de estos dos métodos (y de otros más que no veremos aquí). Así, lo más habitual será utilizar esta tercera variable, a no ser que queramos restringir la recepción de ciertos datos sólo a métodos GET o POST.
 
 Cualquiera de estas tres variables es un array asociativo, es decir, un conjunto de datos enviados a los que se accede por el nombre de cada campo. Para acceder a un dato concreto de ese conjunto, en general, usaremos los corchetes y dentro, entre comillas, el mismo nombre que hayamos puesto en el atributo *name* del formulario que lo envió. Por ejemplo, si tenemos un formulario como este:
 
@@ -55,7 +55,7 @@ Este mecanismo de obtener datos nos servirá para casi todos los campos de formu
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_04_1)
 
-Crea una carpeta llamada **04_formularios** donde colocar los ejercicios de esta sesión. Dentro, crea una subcarpeta llamada **01_libros** con dos páginas PHP:
+Crea una carpeta llamada **04_formularios** donde colocar los ejercicios de esta {{< g "sesion" "sesión" >}}. Dentro, crea una subcarpeta llamada **01_libros** con dos páginas PHP:
 
 - **form_libros.php** con un formulario como el que se muestra a continuación. En la lista desplegable deben aparecer los géneros *Narrativa*, *Libros de texto* y *Guías y mapas*.
 - El formulario debe enviarse a una página llamada **result_libros.php** que muestre un resumen de lo que se ha enviado por el formulario, y tenga un enlace para volver al formulario anterior

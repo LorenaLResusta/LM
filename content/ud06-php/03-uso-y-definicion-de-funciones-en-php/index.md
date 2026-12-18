@@ -6,7 +6,7 @@ aliases = ["/php/archivos/02_funciones.html"]
 
 Tema 2: Declaración, paso de parámetros por valor y referencia (&), valores por defecto, type hinting, funciones anónimas, modularización con include/require y utilidades estándar.
 
-Al igual que en otros lenguajes de programación (como por ejemplo JavaScript), las funciones en PHP nos van a permitir encapsular un conjunto de instrucciones bajo un nombre, y poderlo ejecutar en bloque cada vez que lo necesitemos, simplemente utilizando el nombre que le hayamos puesto a la función.
+Al igual que en otros lenguajes de programación (como por ejemplo {{< g "javascript" "JavaScript" >}}), las funciones en {{< g "php" "PHP" >}} nos van a permitir encapsular un conjunto de instrucciones bajo un nombre, y poderlo ejecutar en bloque cada vez que lo necesitemos, simplemente utilizando el nombre que le hayamos puesto a la función.
 
 ## 1. Definición de funciones {#sec02-1}
 
@@ -72,7 +72,7 @@ suma(3, 2.5);
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_02_1)
 
-Crea una carpeta llamada **02_funciones** en tu carpeta de documentos de Apache, y dentro guarda los ejercicios de esta sesión. Crea una página llamada **01_saludo_funciones.php**. Crea en ella una función llamada `saludo($n)`, y pon dentro el código para que saque un saludo con el nombre que se le pase como parámetro. Por ejemplo, “Hola, Nacho”. Después, llama a esta función desde el código PHP para que muestre un saludo en la página con el nombre que quieras.
+Crea una carpeta llamada **02_funciones** en tu carpeta de documentos de Apache, y dentro guarda los ejercicios de esta {{< g "sesion" "sesión" >}}. Crea una página llamada **01_saludo_funciones.php**. Crea en ella una función llamada `saludo($n)`, y pon dentro el código para que saque un saludo con el nombre que se le pase como parámetro. Por ejemplo, “Hola, Nacho”. Después, llama a esta función desde el código PHP para que muestre un saludo en la página con el nombre que quieras.
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_02_2)
 
@@ -273,7 +273,7 @@ PHP dispone de multitud de funciones para diferentes propósitos: manejo de text
 
 ### 5.1. Funciones para manejo de textos
 
-Veamos algunas funciones predefinidas que pueden sernos útiles para manejar datos de texto, como por ejemplo los que nos pueda enviar el usuario desde un formulario:
+Veamos algunas funciones predefinidas que pueden sernos útiles para manejar datos de texto, como por ejemplo los que nos pueda enviar el usuario desde un {{< g "formulario" "formulario" >}}:
 
 - La función `trim(cadena)` elimina espacios del principio y del final de la cadena, incluyendo tabulaciones o saltos de línea. Es especialmente útil para borrar espacios que se han quedado puestos accidentalmente.
 

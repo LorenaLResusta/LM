@@ -4,6 +4,8 @@ weight = 11
 aliases = ["/php/archivos/10_ejercicios_r.html"]
 +++
 
+{{< repasa "ud06-php/01-primeros-pasos-con-php-y-entorno-de-servidor" "ud06-php/02-elementos-basicos-del-lenguaje-php" "ud06-php/03-uso-y-definicion-de-funciones-en-php" "ud06-php/04-arrays-manejo-de-errores-y-ambito-en-php" "ud06-php/05-procesamiento-de-formularios-web-con-php" "ud06-php/06-redirecciones-http-e-inclusiones-modulares" "ud06-php/07-persistencia-de-estado-cookies-y-sesiones-en-php" "ud06-php/08-comunicacion-asincrona-frontend-backend-ajax-y-jso" "ud06-php/09-programacion-orientada-a-objetos-en-php-poo" "ud06-php/10-acceso-a-bases-de-datos-relacionales-con-pdo" >}}
+
 ## Filtrar por Tema Didáctico
 
 ## Instalación y puesta en marcha del entorno XAMPP {#exercisesContainer}
@@ -34,7 +36,7 @@ sudo systemctl status mariadb
 
 ###### Explicación Didáctica y Buenas Prácticas
 
-El entorno XAMPP empaqueta Apache, MariaDB/MySQL y el intérprete PHP. Una vez iniciado el servidor web, cualquier archivo con extensión `.php` ubicado dentro de la carpeta raíz pública (`htdocs`) será procesado por el servidor antes de enviar el resultado en HTML al cliente.
+El entorno XAMPP empaqueta Apache, MariaDB/MySQL y el intérprete {{< g "php" "PHP" >}}. Una vez iniciado el servidor web, cualquier archivo con extensión `.php` ubicado dentro de la carpeta raíz pública (`htdocs`) será procesado por el servidor antes de enviar el resultado en HTML al cliente.
 
 ## Verificación del intérprete con phpinfo() {#ej_00_2}
 
@@ -61,7 +63,7 @@ phpinfo();
 
 ###### Explicación Didáctica y Buenas Prácticas
 
-La función `phpinfo()` genera una página completa con información exhaustiva sobre la versión de PHP en ejecución, directivas de configuración de `php.ini`, extensiones cargadas (PDO, cURL, mbstring) y variables del entorno del servidor web.
+La función `phpinfo()` genera una página completa con información exhaustiva sobre la versión de PHP en ejecución, directivas de configuración de `php.ini`, extensiones cargadas ({{< g "pdo" "PDO" >}}, cURL, mbstring) y variables del entorno del servidor web.
 
 ## Variables, cálculo de edad y visualización con echo {#ej_01_1}
 
@@ -391,7 +393,7 @@ PHP permite abrir y cerrar etiquetas dentro de un bucle o condicional, dejando e
 
 > **Nota: Enunciado de la Actividad**
 >
-> Crea una carpeta llamada **02_funciones** en tu carpeta de documentos de Apache, y dentro guarda los ejercicios de esta sesión. Crea una página llamada **01_saludo_funciones.php**. Crea en ella una función llamada `saludo($n)`, y pon dentro el código para que saque un saludo con el nombre que se le pase como parámetro. Por ejemplo, “Hola, Nacho”. Después, llama a esta función desde el código PHP para que muestre un saludo en la página con el nombre que quieras.
+> Crea una carpeta llamada **02_funciones** en tu carpeta de documentos de Apache, y dentro guarda los ejercicios de esta {{< g "sesion" "sesión" >}}. Crea una página llamada **01_saludo_funciones.php**. Crea en ella una función llamada `saludo($n)`, y pon dentro el código para que saque un saludo con el nombre que se le pase como parámetro. Por ejemplo, “Hola, Nacho”. Después, llama a esta función desde el código PHP para que muestre un saludo en la página con el nombre que quieras.
 
 ###### Solución Implementada
 
@@ -417,7 +419,7 @@ Encapsular lógica recurrente dentro de funciones `function saludo($nombre) { ..
 
 > **Nota: Enunciado de la Actividad**
 >
-> Crea una página llamada **02_contador_funciones.php** en la carpeta de ejercicios de la sesión. Crea una función llamada `cuenta($a, $b)` que reciba dos parámetros y vaya contando de un número al otro, separando los números por comas. Después, pruébala en el código PHP haciendo que cuente del 10 al 20.
+> Crea una página llamada **02_contador_funciones.php** en la carpeta de ejercicios de la {{< g "sesion" "sesión" >}}. Crea una función llamada `cuenta($a, $b)` que reciba dos parámetros y vaya contando de un número al otro, separando los números por comas. Después, pruébala en el código {{< g "php" "PHP" >}} haciendo que cuente del 10 al 20.
 
 ###### Solución Implementada
 
@@ -910,7 +912,7 @@ Estructuración de datos tabulares mediante arrays multidimensionales donde cada
 
 ###### Explicación Didáctica y Buenas Prácticas
 
-Comparativa de las tres aproximaciones de control de fallos en PHP: el operador de supresión `@` (desaconsejado en PHP moderno), corte inmediato con `or die()`, y el manejo profesional mediante bloques `try { ... } catch (Exception $e) { ... }`.
+Comparativa de las tres aproximaciones de control de fallos en {{< g "php" "PHP" >}}: el operador de supresión `@` (desaconsejado en PHP moderno), corte inmediato con `or die()`, y el manejo profesional mediante bloques `try { ... } catch (Exception $e) { ... }`.
 
 ## Estructura compleja de Currículum con array multidimensional {#ej_03_4}
 
@@ -957,9 +959,9 @@ Diseño de una ficha de presentación curricular renderizada a partir de un arra
 
 > **Nota: Enunciado de la Actividad**
 >
-> Crea una carpeta llamada **04_formularios** donde colocar los ejercicios de esta sesión. Dentro, crea una subcarpeta llamada **01_libros** con dos páginas PHP:
+> Crea una carpeta llamada **04_formularios** donde colocar los ejercicios de esta {{< g "sesion" "sesión" >}}. Dentro, crea una subcarpeta llamada **01_libros** con dos páginas PHP:
 >
-> - **form_libros.php** con un formulario como el que se muestra a continuación. En la lista desplegable deben aparecer los géneros *Narrativa*, *Libros de texto* y *Guías y mapas*.
+> - **form_libros.php** con un {{< g "formulario" "formulario" >}} como el que se muestra a continuación. En la lista desplegable deben aparecer los géneros *Narrativa*, *Libros de texto* y *Guías y mapas*.
 > - El formulario debe enviarse a una página llamada **result_libros.php** que muestre un resumen de lo que se ha enviado por el formulario, y tenga un enlace para volver al formulario anterior
 
 ###### Solución Implementada
@@ -1254,7 +1256,7 @@ El formulario requiere obligatoriamente el atributo `enctype="multipart/form-dat
 
 > **Nota: Enunciado de la Actividad**
 >
-> Crea una carpeta llamada **05_redirecciones** donde ubicar los ejercicios de esta sesión. Copia en ella la carpeta *01_libros* de la sesión anterior, y modifica la página *result_libros.php* para que, si el texto a buscar que le llega del formulario está vacío, o no le han llegado datos del formulario (por ejemplo, porque hemos cargado esta página directamente, sin pasar por el formulario), redirija a la página *form_libros.php* para rellenar los datos.
+> Crea una carpeta llamada **05_redirecciones** donde ubicar los ejercicios de esta {{< g "sesion" "sesión" >}}. Copia en ella la carpeta *01_libros* de la sesión anterior, y modifica la página *result_libros.php* para que, si el texto a buscar que le llega del {{< g "formulario" "formulario" >}} está vacío, o no le han llegado datos del formulario (por ejemplo, porque hemos cargado esta página directamente, sin pasar por el formulario), redirija a la página *form_libros.php* para rellenar los datos.
 >
 > Trata de mostrar un mensaje de error en color rojo, en el formulario, indicando que “Debes rellenar todos los campos antes de enviar el formulario”.
 >
@@ -1328,7 +1330,7 @@ Si un formulario recibe campos vacíos o peticiones no autorizadas, se envía un
 
 > **Nota: Enunciado de la Actividad**
 >
-> Copia la carpeta del ejercicio de libros anterior con el nombre 02_libros. Añade en la carpeta un nuevo archivo llamado *cabecera.inc*, con la cabecera de las dos páginas web (el *html*, *head*, algún estilo CSS como color de fondo o tipo de letra, y algún logo en el body que encuentres por Internet relacionado con el mundo de los libros). Después, haz que las otras dos páginas (*form_libros.php* y *result_libros.php*) incluyan la nueva cabecera y quiten las suyas propias, para compartir cabecera.
+> Copia la carpeta del ejercicio de libros anterior con el nombre 02_libros. Añade en la carpeta un nuevo archivo llamado *cabecera.inc*, con la cabecera de las dos páginas web (el *html*, *head*, algún estilo {{< g "css" "CSS" >}} como color de fondo o tipo de letra, y algún logo en el body que encuentres por Internet relacionado con el mundo de los libros). Después, haz que las otras dos páginas (*form_libros.php* y *result_libros.php*) incluyan la nueva cabecera y quiten las suyas propias, para compartir cabecera.
 
 ###### Solución Implementada
 
@@ -1547,9 +1549,9 @@ Arquitectura modular completa de un formulario con verificación de campos de te
 
 > **Nota: Enunciado de la Actividad**
 >
-> Crea una carpeta **06_cookies_sesiones** para los ejercicios de esta sesión, y dentro una subcarpeta **01_preferencias** con las siguientes páginas PHP:
+> Crea una carpeta **06_cookies_sesiones** para los ejercicios de esta sesión, y dentro una subcarpeta **01_preferencias** con las siguientes páginas {{< g "php" "PHP" >}}:
 >
-> - **preferencias.php** con un formulario que le pida al usuario su nombre y su color favorito (a elegir de una lista desplegable, o con el control input type=”color” de HTML5). El formulario deberá enviarse a *guarda_prefs.php*.
+> - **preferencias.php** con un formulario que le pida al usuario su nombre y su color favorito (a elegir de una lista desplegable, o con el control input type=”color” de {{< g "html5" "HTML5" >}}). El formulario deberá enviarse a *guarda_prefs.php*.
 > - **guarda_prefs.php** que recogerá los datos del formulario anterior, y los guardará en dos cookies llamadas *nombreusu* y *colorusu*, con 5 minutos de duración. Esta página redirigirá (con *header*) a la página *index.php* una vez almacenadas las cookies.
 > - **index.php** que, si hay cookies guardadas del usuario, mostrará una página con el color de fondo preferido y un mensaje personalizado de bienvenida (por ejemplo, “Bienvenido, Nacho”). Si no hay cookies guardadas, mostrará una página con fondo blanco y el mensaje “Página de inicio”. En cualquiera de los dos casos, habrá un enlace para ir al formulario preferencias.php.
 > - añade una página **borrar_prefs.php** que elimine las preferencias (cookies) del usuario actual, y redirija a *index.php*. Pon un enlace “Borrar preferencias” en el *index.php* que llame a esta página, pero que se muestre sólo cuando el usuario actual tenga preferencias guardadas.
@@ -1713,7 +1715,7 @@ Toda página que interactúe con sesiones debe iniciar con `session_start()` ant
 
 > **Nota: Enunciado de la Actividad**
 >
-> Crea una carpeta **03_login** en la carpeta de ejercicios. Dentro vamos a crear un pequeño sistema de login y uso de sesiones. Crea los siguientes archivos:
+> Crea una carpeta **03_login** en la carpeta de ejercicios. Dentro vamos a crear un pequeño sistema de login y uso de {{< g "sesion" "sesiones" >}}. Crea los siguientes archivos:
 >
 > - **usuarios.txt** donde vamos a guardar varios logins y passwords de prueba, separados por “:”, uno por fila, como en este ejemplo:
 >
@@ -1728,7 +1730,7 @@ Toda página que interactúe con sesiones debe iniciar con `session_start()` ant
 > - **cabecera.inc** que hará lo siguiente:
 >   - Comprobará si existe en sesión un atributo llamado *loginusu*. Si no existe, redirigirá a la página *login.php* que haremos después. Si existe, sacará un menú de enlaces a las páginas *pag1.php* y *pag2.php* y a *cerrar_sesión* este enlace llama a la propia página cerrando la sesión
 >   - Crea las páginas **index.php**, **pag1.php** y **pag2.php** que incluyan la cabecera anterior (con *require*), y como contenido, ponles simplemente un mensaje de bienvenida diferente para cada página (para identificarlas).
->   - Finalmente, la página de **login.php** tendrá un formulario para pedirle al usuario su login y password, y se llamará a sí misma. Los datos que reciba del formulario, los comparará con los del fichero *usuarios.txt* para ver si coincide con alguno. Si coincide, creará un atributo *loginusu* en sesión con el login del usuario y redirigirá a *index.php*. Si no coincide con ninguno, se volverá a cargar el propio formulario, con un mensaje de error en rojo indicando que el login o la contraseña son incorrectos.
+>   - Finalmente, la página de **login.php** tendrá un {{< g "formulario" "formulario" >}} para pedirle al usuario su login y password, y se llamará a sí misma. Los datos que reciba del formulario, los comparará con los del fichero *usuarios.txt* para ver si coincide con alguno. Si coincide, creará un atributo *loginusu* en sesión con el login del usuario y redirigirá a *index.php*. Si no coincide con ninguno, se volverá a cargar el propio formulario, con un mensaje de error en rojo indicando que el login o la contraseña son incorrectos.
 
 ###### Solución Implementada
 
@@ -1828,7 +1830,7 @@ El usuario envía sus credenciales; tras comprobar la coincidencia, se almacena 
 >
 > Crea una carpeta 07_ajax para los ejercicios de esta sesión:
 >
-> Dentro de esta carpeta, define una carpeta llamada **01_listacompra** con una página llamada **lista_compra.html** que tenga algún encabezado *h1* que diga “Lista de la compra”, y un espacio para cargar una lista no ordenada de elementos. Cuando pulsemos un botón “Cargar lista” llamaremos por AJAX a una página **listado.php**, . de la misma carpeta, que devolverá una lista de la compra leída de un fichero de texto, y transformada a lista no ordenada en HTML. Al recibirla, se mostrará la lista en el lugar habilitado de la página HTML.
+> Dentro de esta carpeta, define una carpeta llamada **01_listacompra** con una página llamada **lista_compra.html** que tenga algún encabezado *h1* que diga “Lista de la compra”, y un espacio para cargar una lista no ordenada de elementos. Cuando pulsemos un botón “Cargar lista” llamaremos por {{< g "ajax" "AJAX" >}} a una página **listado.php**, . de la misma carpeta, que devolverá una lista de la compra leída de un fichero de texto, y transformada a lista no ordenada en HTML. Al recibirla, se mostrará la lista en el lugar habilitado de la página HTML.
 
 ###### Solución Implementada
 
@@ -1899,7 +1901,7 @@ listado.txt
 
 ###### Explicación Didáctica y Buenas Prácticas
 
-El navegador utiliza el objeto JavaScript `XMLHttpRequest` (o la moderna API `fetch()`) para solicitar un recurso backend sin recargar la página y actualiza dinámicamente el DOM con la respuesta recibida.
+El navegador utiliza el objeto {{< g "javascript" "JavaScript" >}} `XMLHttpRequest` (o la moderna API `fetch()`) para solicitar un recurso backend sin recargar la página y actualiza dinámicamente el {{< g "dom" "DOM" >}} con la respuesta recibida.
 
 ## Intercambio de datos asíncronos en formato JSON {#ej_07_2}
 
@@ -1972,7 +1974,7 @@ listado.php
 
 ###### Explicación Didáctica y Buenas Prácticas
 
-El backend en PHP serializa estructuras de datos con `echo json_encode($datos);` y la cabecera `header('Content-Type: application/json');`. El cliente frontend parsea el resultado con `JSON.parse()` o `response.json()` para crear elementos HTML de forma segura.
+El backend en {{< g "php" "PHP" >}} serializa estructuras de datos con `echo json_encode($datos);` y la cabecera `header('Content-Type: application/json');`. El cliente frontend parsea el resultado con `JSON.parse()` o `response.json()` para crear elementos HTML de forma segura.
 
 ## Envío y actualización asíncrona mediante formularios AJAX {#ej_07_3}
 
@@ -2095,7 +2097,7 @@ nuevo.php
 
 ###### Explicación Didáctica y Buenas Prácticas
 
-El cliente intercepta el evento `submit` del formulario con `e.preventDefault()`, empaqueta los campos con `FormData` y envía una petición POST asíncrona hacia `nuevo.php`, recargando a continuación la lista sin pestañeo.
+El cliente intercepta el {{< g "evento" "evento" >}} `submit` del formulario con `e.preventDefault()`, empaqueta los campos con `FormData` y envía una petición POST asíncrona hacia `nuevo.php`, recargando a continuación la lista sin pestañeo.
 
 ## Modelado de Clases, Herencia y Encapsulamiento en PHP (POO) {#ej_08_1}
 
@@ -2234,7 +2236,7 @@ prueba.php
 
 ###### Explicación Didáctica y Buenas Prácticas
 
-PHP Data Objects (PDO) es la interfaz estándar para interactuar con bases de datos relacionales. Permite definir el DSN de conexión (`mysql:host=localhost;dbname=academia;charset=utf8mb4`), configurar el modo de excepciones con `ATTR_ERRMODE => ERRMODE_EXCEPTION` y recuperar filas como objetos o arrays asociativos.
+{{< g "php" "PHP" >}} Data Objects ({{< g "pdo" "PDO" >}}) es la interfaz estándar para interactuar con bases de datos relacionales. Permite definir el DSN de conexión (`mysql:host=localhost;dbname=academia;charset=utf8mb4`), configurar el modo de excepciones con `ATTR_ERRMODE => ERRMODE_EXCEPTION` y recuperar filas como objetos o arrays asociativos.
 
 ## CRUD de Videojuegos con Inserción y Formularios vinculados a BD {#ej_09_2}
 
@@ -2242,7 +2244,7 @@ PHP Data Objects (PDO) es la interfaz estándar para interactuar con bases de da
 
 > **Nota: Enunciado de la Actividad**
 >
-> Crea una carpeta llamada **02_videojuegos** en tu espacio de trabajo XAMPP. Define dentro una página llamada **form_videojuego.php** que simplemente tenga un formulario para dar de alta un videojuego en la base de datos (con los campos del título, género y precio, siendo el género un desplegable con varias opciones predefinidas). El formulario se enviará a **insertar_videojuego.php**, que realizará la inserción recogiendo los datos del formulario. Si todo ha ido bien, redirigirá a **index.php**, que mostrará un listado de videojuegos actualizado. Si algo ha ido mal, redirigirá a **error.php** con el mensaje *Error insertando videojuego*.
+> Crea una carpeta llamada **02_videojuegos** en tu espacio de trabajo XAMPP. Define dentro una página llamada **form_videojuego.php** que simplemente tenga un {{< g "formulario" "formulario" >}} para dar de alta un videojuego en la base de datos (con los campos del título, género y precio, siendo el género un desplegable con varias opciones predefinidas). El formulario se enviará a **insertar_videojuego.php**, que realizará la inserción recogiendo los datos del formulario. Si todo ha ido bien, redirigirá a **index.php**, que mostrará un listado de videojuegos actualizado. Si algo ha ido mal, redirigirá a **error.php** con el mensaje *Error insertando videojuego*.
 
 ###### Solución Implementada
 

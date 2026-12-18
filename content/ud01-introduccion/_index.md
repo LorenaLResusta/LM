@@ -6,7 +6,7 @@ aliases = ["/introduccion/index.html"]
 
 Tema completo para descargar: [PDF](../tema1_introduccion_lm.pdf) · [ODT editable](../tema1_introduccion_lm.odt)
 
-Codificación de la información (datos binarios, ASCII y Unicode), evolución histórica y clasificación de los lenguajes de marcas, organismos de estandarización (ISO y W3C) y visión general de HTML, XML, XHTML y JSON.
+Codificación de la información (datos binarios, ASCII y {{< g "unicode" "Unicode" >}}), evolución histórica y clasificación de los {{< g "lenguajemarcas" "lenguajes de marcas" >}}, organismos de estandarización (ISO y {{< g "w3c" "W3C" >}}) y visión general de HTML, XML, XHTML y {{< g "ajax" "JSON" >}}.
 
 ## Codificación de la Información {#sec-codificacion}
 
@@ -63,7 +63,7 @@ Las anotaciones incluidas en los documentos de texto han dado lugar a los lengua
 
 ### 2.1 Introducción Histórica {#sec-historia}
 
-**Procesadores de texto:** Primer software en añadir marcas para dar información extra al texto plano. **Charles Goldfarb:** Padre de los lenguajes de marcas. Ayudó a realizar el GML de IBM e ideó posteriormente el SGML. **TeX y LaTeX:** En los 70, Donald Knuth crea TeX para documentos científicos (unos 300 comandos). Leslie Lamport define LaTeX como evolución de TeX. **PostScript:** John Warnock lo inicia en 1976 y en 1985 funda Adobe, donde lo desarrolla. **SGML:** Versión de GML. Estándar de documentos de texto con etiquetas de marcado. Padre del XML y base del HTML. **RTF (Rich Text Format):** Creado por Microsoft en 1987. WordPad lo utiliza como formato nativo; produce documentos de texto que incluyen anotaciones de formato. **HTML:** Creado por Tim Berners-Lee a partir del SGML. Su éxito radica en el de Internet; aparecen los navegadores para mostrar formatos más avanzados y visuales. **XML:** En 1998 el W3C (*World Wide Web Consortium*) publica el XML (*eXtensible Markup Language*). Más sencillo que SGML y más potente que HTML, creado para el intercambio de información.
+**Procesadores de texto:** Primer software en añadir marcas para dar información extra al texto plano. **Charles Goldfarb:** Padre de los lenguajes de marcas. Ayudó a realizar el GML de IBM e ideó posteriormente el SGML. **TeX y LaTeX:** En los 70, Donald Knuth crea TeX para documentos científicos (unos 300 comandos). Leslie Lamport define LaTeX como evolución de TeX. **PostScript:** John Warnock lo inicia en 1976 y en 1985 funda Adobe, donde lo desarrolla. **SGML:** Versión de GML. Estándar de documentos de texto con {{< g "etiqueta" "etiquetas" >}} de marcado. Padre del XML y base del HTML. **RTF (Rich Text Format):** Creado por Microsoft en 1987. WordPad lo utiliza como formato nativo; produce documentos de texto que incluyen anotaciones de formato. **HTML:** Creado por Tim Berners-Lee a partir del SGML. Su éxito radica en el de Internet; aparecen los navegadores para mostrar formatos más avanzados y visuales. **XML:** En 1998 el W3C (*World Wide Web Consortium*) publica el XML (*eXtensible Markup Language*). Más sencillo que SGML y más potente que HTML, creado para el intercambio de información.
 
 #### Ejemplo de código LaTeX
 
@@ -203,11 +203,11 @@ Aunque ambos se basan en el SGML, cada uno ha sido diseñado para cumplir distin
 
 ## XHTML (Extensible HyperText Markup Language) {#sec-xhtml}
 
-*Extensible HyperText Markup Language* fue diseñado para extender HTML y permitir la compatibilidad con nuevos formatos de datos como vídeos, imágenes o lenguajes de scripting. A finales de **2009** se interrumpe el trabajo sobre la versión 2.0 porque el Grupo de Trabajo de Tecnología de Aplicación de Hipertexto Web (**WHATWG**) estaba trabajando en **HTML5** al mismo tiempo, y este último fue el estándar que al final prevaleció. Sin embargo, HTML5 ya no es una aplicación de SGML, sino un lenguaje generalizado compatible con las versiones anteriores.
+*Extensible HyperText Markup Language* fue diseñado para extender HTML y permitir la compatibilidad con nuevos formatos de datos como vídeos, imágenes o lenguajes de scripting. A finales de **2009** se interrumpe el trabajo sobre la versión 2.0 porque el Grupo de Trabajo de Tecnología de Aplicación de Hipertexto Web (**WHATWG**) estaba trabajando en **{{< g "html5" "HTML5" >}}** al mismo tiempo, y este último fue el estándar que al final prevaleció. Sin embargo, HTML5 ya no es una aplicación de SGML, sino un lenguaje generalizado compatible con las versiones anteriores.
 
 ## JSON (JavaScript Object Notation) {#sec-json}
 
-Se trata de una notación de datos procedente del lenguaje JavaScript estándar (concretamente **ECMAScript** de 1999). En el año 2002 se le daba soporte desde muchos de los navegadores y su fama ha sido tal que ahora se ha convertido en una notación independiente de JavaScript que compite claramente con XML.
+Se trata de una notación de datos procedente del lenguaje {{< g "javascript" "JavaScript" >}} estándar (concretamente **ECMAScript** de 1999). En el año 2002 se le daba soporte desde muchos de los navegadores y su fama ha sido tal que ahora se ha convertido en una notación independiente de JavaScript que compite claramente con XML.
 
 Se trata de una notación que realmente no se considera lenguaje de marcas, ya que no hay diferencia en el texto a través de etiquetas, sino que se basa en que el texto se divide en **dato** y **metadato**. De modo que el símbolo de los dos puntos (`:`) separa el metadato del dato. Por otro lado, los símbolos de llave (`{ }`) y corchete (`[ ]`) permiten agrupar de manera correcta los datos.
 

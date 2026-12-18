@@ -4,13 +4,15 @@ weight = 15
 aliases = ["/css/archivos/17_ejercicios.html"]
 +++
 
-Colección progresiva de retos prácticos para dominar la cascada, selectores, modelo de cajas, maquetación adaptativa y Bootstrap 5.
+{{< repasa "ud03-css/03-reglas-y-selectores-en-css" "ud03-css/04-criterios-de-seleccion-y-combinadores" "ud03-css/05-herencia-cascada-y-especificidad-en-css" "ud03-css/07-tipografia-y-estilos-de-texto-en-css" "ud03-css/10-diseno-visual-i-modelo-de-cajas-y-posicion" "ud03-css/11-diseno-visual-ii-flotantes-overflow-y-border-image" "ud03-css/12-maquetacion-de-paginas-web-homepages" "ud03-css/13-diseno-web-adaptativo-y-responsive" >}}
+
+Colección progresiva de retos prácticos para dominar la {{< g "especificidad" "cascada" >}}, {{< g "selector" "selectores" >}}, {{< g "cajas" "modelo de cajas" >}}, maquetación adaptativa y {{< g "bootstrap" "Bootstrap" >}} 5.
 
 [Ver Versión Resuelta](../../ud03-css/16-ejercicios-resueltos-y-explicados/)
 
 ## Estilos en línea (Atributo style) {#ej_01}
 
-Partiendo del documento HTML base, aplica un estilo CSS al primer párrafo utilizando el método de estilo en línea mediante el atributo `style`. El formato consistirá en asignar color verde y un tamaño de fuente de 15 puntos.
+Partiendo del documento HTML base, aplica un estilo {{< g "css" "CSS" >}} al primer párrafo utilizando el método de estilo en línea mediante el atributo `style`. El formato consistirá en asignar color verde y un tamaño de fuente de 15 puntos.
 
 Código CSS / Ejemplo: `ejercicio1.html`
 
@@ -20,7 +22,7 @@ color: green; font-size: 15pt;
 
 > **Nota: Punto clave didáctico**
 >
-> El formato se aplica exclusivamente al primer párrafo porque el atributo `style` tiene ámbito estrictamente local en la etiqueta donde se declara.
+> El formato se aplica exclusivamente al primer párrafo porque el atributo `style` tiene ámbito estrictamente local en la {{< g "etiqueta" "etiqueta" >}} donde se declara.
 
 [codigo_html_base.html](../../css/archivos/codigo_html_base.html) [Resultado esperado](../../css/ejercicios/resueltos/aprendizaje/resultado/01.png) [Ver Solución Comentada](../../ud03-css/16-ejercicios-resueltos-y-explicados/#ej_01)
 
@@ -103,7 +105,7 @@ Código CSS / Ejemplo: `ejercicio5.html / ejercicio5.css`
 
 ## Pseudoclases de Enlace (:link, :visited, :hover, :active) {#ej_06}
 
-Aplica estilos en `ejercicio6.css` a todos los hipervínculos del documento base siguiendo la regla mnemotécnica LVHA: enlaces no visitados en rojo (`red`), visitados en verde (`green`), al situar el ratón encima en azul (`blue`) y en el instante de hacer clic en amarillo (`yellow`).
+Aplica estilos en `ejercicio6.css` a todos los {{< g "hipervinculo" "hipervínculos" >}} del documento base siguiendo la regla mnemotécnica LVHA: enlaces no visitados en rojo (`red`), visitados en verde (`green`), al situar el ratón encima en azul (`blue`) y en el instante de hacer clic en amarillo (`yellow`).
 
 Código CSS / Ejemplo: `ejercicio6.html / ejercicio6.css`
 
@@ -352,7 +354,7 @@ Código CSS / Ejemplo: `16_bootstrap.html`
 
 ## Diseño ergonómico de formularios con componentes Bootstrap 5 {#ej_17}
 
-Descarga la plantilla de formulario HTML sin estilizar y aplícale las clases semánticas de Bootstrap 5 para crear una interfaz limpia y ergonómica:
+Descarga la plantilla de {{< g "formulario" "formulario" >}} HTML sin estilizar y aplícale las clases semánticas de Bootstrap 5 para crear una interfaz limpia y ergonómica:
 
 - Campos de texto, email y contraseña con `form-control` y sus etiquetas correspondientes con `form-label`.
 - Agrupaciones de formulario con rejilla `row g-3`.

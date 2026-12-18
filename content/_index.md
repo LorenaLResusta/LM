@@ -9,7 +9,7 @@ title = "Lenguajes de marcas y sistemas de gestión de información"
 | Módulo profesional | Lenguajes de marcas y sistemas de gestión de información (LMSGI) |
 | Código | 0373 |
 
-El módulo **Lenguajes de marcas y sistemas de gestión de información** recorre los lenguajes con los que se estructura, presenta e intercambia la información en la web: desde la codificación del texto y la historia de los lenguajes de marcas hasta HTML5, las hojas de estilo CSS, XML con su validación y consultas, y la programación en el cliente con JavaScript y en el servidor con PHP.
+El módulo **Lenguajes de marcas y sistemas de gestión de información** recorre los lenguajes con los que se estructura, presenta e intercambia la información en la web: desde la codificación del texto y la historia de los {{< g "lenguajemarcas" "lenguajes de marcas" >}} hasta {{< g "html5" "HTML5" >}}, las hojas de estilo {{< g "css" "CSS" >}}, XML con su validación y consultas, y la programación en el cliente con {{< g "javascript" "JavaScript" >}} y en el servidor con {{< g "php" "PHP" >}}.
 
 Cada unidad combina teoría con ejemplos que puedes abrir en el navegador, boletines de ejercicios y sus soluciones.
 

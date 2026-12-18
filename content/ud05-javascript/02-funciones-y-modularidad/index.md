@@ -4,11 +4,11 @@ weight = 2
 aliases = ["/javascript/archivos/02_funciones.html"]
 +++
 
-Estructuración modular de aplicaciones en JavaScript: creación de funciones, paso de argumentos, valores predeterminados en ES6, retornos de datos, ámbito de variables (local vs global), modo estricto, métodos predefinidos (String, Math, Date), funciones anónimas, expresiones lambda (arrow functions) y carga de múltiples archivos externos.
+Estructuración modular de aplicaciones en {{< g "javascript" "JavaScript" >}}: creación de funciones, paso de argumentos, valores predeterminados en ES6, retornos de datos, ámbito de variables (local vs global), modo estricto, métodos predefinidos (String, Math, Date), funciones anónimas, expresiones lambda (arrow functions) y carga de múltiples archivos externos.
 
 ## Definición de Funciones {#sec2-1}
 
-Si colocamos cualquier instrucción JavaScript suelta en una página, se ejecutará nada más cargar el documento, y habitualmente no es lo deseado. Lo natural es que el código se active o responda a medida que el usuario realiza acciones (por ejemplo, pulsar un botón, validar un formulario o seleccionar un menú).
+Si colocamos cualquier instrucción JavaScript suelta en una página, se ejecutará nada más cargar el documento, y habitualmente no es lo deseado. Lo natural es que el código se active o responda a medida que el usuario realiza acciones (por ejemplo, pulsar un botón, validar un {{< g "formulario" "formulario" >}} o seleccionar un menú).
 
 Para evitar la ejecución inmediata, estructurar la lógica en bloques reutilizables y mantener un código limpio, utilizamos **funciones**. Una función es un fragmento de código con nombre que podemos invocar en cualquier momento tantas veces como sea necesario.
 

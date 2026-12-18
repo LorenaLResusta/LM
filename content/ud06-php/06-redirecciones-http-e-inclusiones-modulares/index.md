@@ -6,7 +6,7 @@ aliases = ["/php/archivos/05_redirecciones.html"]
 
 Tema 5: Cabeceras HTTP con header('Location: ...'), buffer de salida, estructuración en plantillas con cabecera.inc y pie.inc, y control de flujo entre vistas.
 
-PHP también dispone de instrucciones para permitir incluir el contenido de un documento en otro como parte de la respuesta a un cliente, o redirigir a otra página si es necesario.
+{{< g "php" "PHP" >}} también dispone de instrucciones para permitir incluir el contenido de un documento en otro como parte de la respuesta a un cliente, o redirigir a otra página si es necesario.
 
 ## 1. Redirigir a otra página {#sec05-1}
 
@@ -34,7 +34,7 @@ header("Refresh:5; url=index.php");
 echo '<p>En breve le redirigiremos a la página principal.</p>';
 ```
 
-Una de las utilidades prácticas que tiene esta característica es la de poder enviar al usuario a otro recurso si no se cumplen ciertas condiciones. Por ejemplo, si los datos de un formulario no son correctos. Así, podríamos utilizar funciones como `isset` o `empty` (entre otras, como la comprobación de expresiones regulares) para determinar si los datos recibidos son correctos y, en caso contrario, redirigir a una página de error o al propio formulario de nuevo:
+Una de las utilidades prácticas que tiene esta característica es la de poder enviar al usuario a otro recurso si no se cumplen ciertas condiciones. Por ejemplo, si los datos de un {{< g "formulario" "formulario" >}} no son correctos. Así, podríamos utilizar funciones como `isset` o `empty` (entre otras, como la comprobación de expresiones regulares) para determinar si los datos recibidos son correctos y, en caso contrario, redirigir a una página de error o al propio formulario de nuevo:
 
 PHP
 
@@ -48,7 +48,7 @@ if (!isset($_REQUEST['login']) || empty($_REQUEST['login']))
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_05_1)
 
-Crea una carpeta llamada **05_redirecciones** donde ubicar los ejercicios de esta sesión. Copia en ella la carpeta *01_libros* de la sesión anterior, y modifica la página *result_libros.php* para que, si el texto a buscar que le llega del formulario está vacío, o no le han llegado datos del formulario (por ejemplo, porque hemos cargado esta página directamente, sin pasar por el formulario), redirija a la página *form_libros.php* para rellenar los datos.
+Crea una carpeta llamada **05_redirecciones** donde ubicar los ejercicios de esta {{< g "sesion" "sesión" >}}. Copia en ella la carpeta *01_libros* de la sesión anterior, y modifica la página *result_libros.php* para que, si el texto a buscar que le llega del formulario está vacío, o no le han llegado datos del formulario (por ejemplo, porque hemos cargado esta página directamente, sin pasar por el formulario), redirija a la página *form_libros.php* para rellenar los datos.
 
 Trata de mostrar un mensaje de error en color rojo, en el formulario, indicando que “Debes rellenar todos los campos antes de enviar el formulario”.
 
@@ -145,7 +145,7 @@ Si la página incluida no es una página completa por sí misma (sino que necesi
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_05_2)
 
-Copia la carpeta del ejercicio de libros anterior con el nombre 02_libros. Añade en la carpeta un nuevo archivo llamado *cabecera.inc*, con la cabecera de las dos páginas web (el *html*, *head*, algún estilo CSS como color de fondo o tipo de letra, y algún logo en el body que encuentres por Internet relacionado con el mundo de los libros). Después, haz que las otras dos páginas (*form_libros.php* y *result_libros.php*) incluyan la nueva cabecera y quiten las suyas propias, para compartir cabecera.
+Copia la carpeta del ejercicio de libros anterior con el nombre 02_libros. Añade en la carpeta un nuevo archivo llamado *cabecera.inc*, con la cabecera de las dos páginas web (el *html*, *head*, algún estilo {{< g "css" "CSS" >}} como color de fondo o tipo de letra, y algún logo en el body que encuentres por Internet relacionado con el mundo de los libros). Después, haz que las otras dos páginas (*form_libros.php* y *result_libros.php*) incluyan la nueva cabecera y quiten las suyas propias, para compartir cabecera.
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_05_3)
 

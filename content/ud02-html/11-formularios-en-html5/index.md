@@ -12,7 +12,7 @@ Estructura de `<form>`, controles interactivos con `<input>`, tipos modernos (`e
 
 ### 1. Arquitectura de un Formulario Web (\<form\>)
 
-Un formulario HTML es una interfaz interactiva que permite al usuario introducir datos para enviarlos a un servidor web (programado en PHP, Node.js, Python o Java) para su almacenamiento, procesamiento o autenticación.
+Un {{< g "formulario" "formulario" >}} HTML es una interfaz interactiva que permite al usuario introducir datos para enviarlos a un servidor web (programado en {{< g "php" "PHP" >}}, Node.js, Python o Java) para su almacenamiento, procesamiento o autenticación.
 
 Al enviarse, el navegador empaqueta la información en pares **`nombre=valor`** (asociados al atributo `name` de cada control). Por tanto, **cualquier control que carezca de atributo `name` será ignorado por el navegador al enviar los datos**.
 
@@ -74,7 +74,7 @@ Al enviarse, el navegador empaqueta la información en pares **`nombre=valor`** 
 
 ### 2. La etiqueta \<label\> y la Ergonomía Táctil
 
-La etiqueta `<label>` asigna un texto descriptivo a un control del formulario. No es un simple texto informativo: es un **pilar de accesibilidad (WCAG) y ergonomía táctil**:
+La {{< g "etiqueta" "etiqueta" >}} `<label>` asigna un texto descriptivo a un control del formulario. No es un simple texto informativo: es un **pilar de accesibilidad (WCAG) y ergonomía táctil**:
 
 - **Accesibilidad:** Permite que los lectores de pantalla anuncien exactamente qué información debe introducir el usuario al enfocarse en el campo.
 - **Ergonomía móvil:** Al hacer clic o tocar con el dedo sobre el texto del `<label>`, el navegador coloca automáticamente el cursor en el campo de texto o conmuta la casilla/radio, facilitando el uso en smartphones.
@@ -120,7 +120,7 @@ En HTML moderno es preferible utilizar el elemento contenedor **`<button type="s
 
 ### 4. La Revolución de Tipos Nativos en HTML5
 
-Uno de los mayores avances de HTML5 fue la incorporación de tipos de entrada semánticos que aportan validación automática y activan el teclado adecuado en smartphones:
+Uno de los mayores avances de {{< g "html5" "HTML5" >}} fue la incorporación de tipos de entrada semánticos que aportan validación automática y activan el teclado adecuado en smartphones:
 
 | Tipo HTML5 | Teclado / Interfaz en Móviles    | Validación y Características Clave                                                                                           |
 |------------|----------------------------------|------------------------------------------------------------------------------------------------------------------------------|

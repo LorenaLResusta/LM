@@ -4,7 +4,7 @@ weight = 5
 aliases = ["/html/archivos/05_hipervinculos.html"]
 +++
 
-El hipertexto es el pilar fundacional de la World Wide Web. Los hipervínculos permiten a los usuarios saltar de un documento a otro, navegar entre secciones internas, descargar recursos o comunicarse por correo electrónico y teléfono.
+El hipertexto es el pilar fundacional de la World Wide Web. Los {{< g "hipervinculo" "hipervínculos" >}} permiten a los usuarios saltar de un documento a otro, navegar entre secciones internas, descargar recursos o comunicarse por correo electrónico y teléfono.
 
 ## 1. La etiqueta de ancla: `<a>`
 
@@ -14,7 +14,7 @@ Los enlaces se crean con el elemento `<a>` (*Anchor*) y su atributo obligatorio 
 <a href="https://www.w3.org">Visitar el sitio oficial del W3C</a>
 ```
 
-En HTML5, el elemento `<a>` puede envolver no solo texto, sino también imágenes, listas completas o bloques enteros de contenido (tarjetas):
+En {{< g "html5" "HTML5" >}}, el elemento `<a>` puede envolver no solo texto, sino también imágenes, listas completas o bloques enteros de contenido (tarjetas):
 
 ``` html
 <!-- Envolver una tarjeta o imagen completa en un enlace -->
@@ -79,7 +79,7 @@ En el atributo `href`, escribe el carácter `#` seguido del ID:
 
 > **Nota: Nota: El viejo \<a name\> está obsoleto**
 >
-> En HTML 4 era necesario escribir etiquetas vacías como `<a name="ancla"></a>`. En HTML5, **cualquier elemento de la página** (un `<h2>`, `<section>` o `<article>`) con un `id` es automáticamente un ancla accesible.
+> En HTML 4 era necesario escribir {{< g "etiqueta" "etiquetas" >}} vacías como `<a name="ancla"></a>`. En HTML5, **cualquier elemento de la página** (un `<h2>`, `<section>` o `<article>`) con un `id` es automáticamente un ancla accesible.
 
 ## 5. Protocolos especiales: Correo, Teléfono y Descarga forzada
 

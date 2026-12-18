@@ -4,11 +4,13 @@ weight = 7
 aliases = ["/javascript/archivos/07_ejercicios.html"]
 +++
 
+{{< repasa "ud05-javascript/01-introduccion-y-programacion-basica" "ud05-javascript/02-funciones-y-modularidad" "ud05-javascript/03-gestion-de-arrays-y-datos-complejos" "ud05-javascript/04-acceso-y-manipulacion-del-dom-y-bom" "ud05-javascript/05-gestion-de-eventos-en-javascript" "ud05-javascript/06-validacion-de-formularios-en-el-cliente" >}}
+
 Boletín con 43 retos estructurados por temas, con enunciados y código base
 
 ## Boletín Oficial de Retos Prácticos
 
-Colección de 43 ejercicios progresivos para afianzar algoritmos, manipulación del DOM, interactividad por eventos y validación.
+Colección de 43 ejercicios progresivos para afianzar algoritmos, manipulación del {{< g "dom" "DOM" >}}, interactividad por {{< g "evento" "eventos" >}} y validación.
 
 [Ver Versión Resuelta](../../ud05-javascript/08-ejercicios-resueltos-de-javascript/)
 
@@ -406,7 +408,7 @@ Solución interactiva disponible [Ver Solución Comentada](../../ud05-javascript
 
 #### Exploración y conteo de nodos en el DOM {#ej_4_1}
 
-A partir de una página HTML con enlaces y párrafos, usar JavaScript para contar el número total de enlaces, la dirección a la que apunta el penúltimo enlace y el número de enlaces que apuntan a un dominio específico.
+A partir de una página HTML con enlaces y párrafos, usar {{< g "javascript" "JavaScript" >}} para contar el número total de enlaces, la dirección a la que apunta el penúltimo enlace y el número de enlaces que apuntan a un dominio específico.
 
 Ejemplo / Pauta de Código: `t4_01_pruebaDOM_js.html`
 
@@ -422,7 +424,7 @@ Solución interactiva disponible [Ver Solución Comentada](../../ud05-javascript
 
 #### Selección moderna con querySelector y querySelectorAll {#ej_4_2}
 
-Reescribir el ejercicio anterior sustituyendo getElementsByTagName por los selectores querySelector y querySelectorAll y aplicando clases CSS dinámicas.
+Reescribir el ejercicio anterior sustituyendo getElementsByTagName por los selectores querySelector y querySelectorAll y aplicando clases {{< g "css" "CSS" >}} dinámicas.
 
 Ejemplo / Pauta de Código: `t4_02_pruebaDOM2_js.html`
 
@@ -485,7 +487,7 @@ Solución interactiva disponible [Ver Solución Comentada](../../ud05-javascript
 
 #### Gestión dinámica de filas y celdas en tablas HTML {#ej_4_6}
 
-Añadir nuevas filas (\<tr\>) y celdas (\<td\>) a una tabla de datos mediante botones de formulario y permitir la eliminación de filas seleccionadas.
+Añadir nuevas filas (\<tr\>) y celdas (\<td\>) a una tabla de datos mediante botones de {{< g "formulario" "formulario" >}} y permitir la eliminación de filas seleccionadas.
 
 Ejemplo / Pauta de Código: `t4_06_pruebaDOM_js.html`
 
@@ -661,7 +663,7 @@ Solución interactiva disponible [Ver Solución Comentada](../../ud05-javascript
 
 #### Validación completa con HTML5 Constraint Validation y Bootstrap {#ej_6_3}
 
-Construir un formulario profesional con Bootstrap 5, aplicar atributos nativos HTML5 y la Constraint Validation API (setCustomValidity) con feedback visual (.is-invalid).
+Construir un formulario profesional con {{< g "bootstrap" "Bootstrap" >}} 5, aplicar atributos nativos {{< g "html5" "HTML5" >}} y la Constraint Validation API (setCustomValidity) con feedback visual (.is-invalid).
 
 Ejemplo / Pauta de Código: `t6_03_form_js.html`
 

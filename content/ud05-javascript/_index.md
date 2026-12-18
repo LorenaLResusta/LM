@@ -4,7 +4,7 @@ weight = 5
 aliases = ["/javascript/index.html"]
 +++
 
-Temario oficial interactivo de programación en cliente: fundamentos, funciones, arrays, DOM, eventos y formularios.
+Temario oficial interactivo de programación en cliente: fundamentos, funciones, arrays, {{< g "dom" "DOM" >}}, {{< g "evento" "eventos" >}} y {{< g "formulario" "formularios" >}}.
 
 ## Programación en Cliente con JavaScript
 

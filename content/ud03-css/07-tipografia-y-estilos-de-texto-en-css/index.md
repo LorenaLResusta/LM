@@ -4,7 +4,7 @@ weight = 7
 aliases = ["/css/archivos/08_Ejemplos_Text.html"]
 +++
 
-El texto es el medio principal de comunicación en la web. CSS distingue claramente entre las propiedades que definen la **fuente o tipografía** (familia, peso, tamaño) y las propiedades que dan **formato y alineación al texto** (espaciado, interlineado, transformación y decoraciones).
+El texto es el medio principal de comunicación en la web. {{< g "css" "CSS" >}} distingue claramente entre las propiedades que definen la **fuente o tipografía** (familia, peso, tamaño) y las propiedades que dan **formato y alineación al texto** (espaciado, interlineado, transformación y decoraciones).
 
 ###### Propiedades de Fuente (`font-*`)
 
@@ -36,4 +36,4 @@ Selecciona uno de los ejemplos guiados para analizar simultáneamente su código
 
 Resultado Renderizado
 
-Tipografías Web Libres (Google Fonts) Aprende a integrar fuentes personalizadas mediante etiquetas `<link>` y reglas `@import`. [Explorar Google Fonts](https://fonts.google.com/)
+Tipografías Web Libres (Google Fonts) Aprende a integrar fuentes personalizadas mediante {{< g "etiqueta" "etiquetas" >}} `<link>` y reglas `@import`. [Explorar Google Fonts](https://fonts.google.com/)

@@ -6,7 +6,7 @@ aliases = ["/html/archivos/09_marcos.html"]
 
 ## 09. Marcos en la Web: El elemento \<iframe\>
 
-Incrustación de contextos de navegación independientes con `<iframe>`, erradicación de `<frameset>`, accesibilidad con `title`, aislamiento seguro con `sandbox` y diseño adaptativo con Bootstrap.
+Incrustación de contextos de navegación independientes con `<iframe>`, erradicación de `<frameset>`, accesibilidad con `title`, aislamiento seguro con `sandbox` y diseño {{< g "responsive" "adaptativo" >}} con {{< g "bootstrap" "Bootstrap" >}}.
 
 [Índice HTML](../../ud02-html/) [Ejercicios](../../ud02-html/14-ejercicios-de-aprendizaje/)
 
@@ -17,7 +17,7 @@ En las décadas de 1990 y principios de 2000 (HTML 4.01), existían dos formas d
 1.  **Conjuntos de marcos (`<frameset>`, `<frame>`, `<noframes>`):** Dividían la ventana completa del navegador en paneles estáticos independientes sustituyendo al elemento `<body>`.
 2.  **Marcos en línea (`<iframe>` - *inline frames*):** Permiten incrustar un documento web secundario dentro del flujo normal de una página con su propio `<body>`.
 
-> **Cuidado: Erradicación total de \<frameset\> en HTML5**
+> **Cuidado: Erradicación total de \<frameset\> en {{< g "html5" "HTML5" >}}**
 >
 > La especificación moderna de HTML5 **eliminó por completo los elementos `<frameset>` y `<frame>`**. Se consideraron una de las peores tecnologías de la historia web debido a que:
 >
@@ -62,11 +62,11 @@ Modo Restrictivo Máximo: `<iframe sandbox>`
 
 Si se añade `sandbox` sin ningún valor adicional, **se bloquea absolutamente todo**:
 
-- Desactiva la ejecución de JavaScript.
-- Impide enviar formularios.
+- Desactiva la ejecución de {{< g "javascript" "JavaScript" >}}.
+- Impide enviar {{< g "formulario" "formularios" >}}.
 - Bloquea pop-ups o nuevas pestañas.
 - Impide el acceso a cookies, LocalStorage o SessionStorage del navegador.
-- Impide que el iframe redireccione la página principal.
+- Impide que el {{< g "iframe" "iframe" >}} redireccione la página principal.
 
 Permisos Selectivos Controlados
 
@@ -119,7 +119,7 @@ Permite añadir un mapa navegable y táctil en páginas de contacto sin necesida
 
 ##### C. Enlaces que cargan contenido dentro de un \<iframe\>
 
-Mediante el atributo `name` del iframe y el atributo `target` de una etiqueta `<a>`, podemos hacer que al hacer clic en un enlace su destino se abra dentro del marco sin recargar la página entera:
+Mediante el atributo `name` del iframe y el atributo `target` de una {{< g "etiqueta" "etiqueta" >}} `<a>`, podemos hacer que al hacer clic en un enlace su destino se abra dentro del marco sin recargar la página entera:
 
 ###### Código del visor con target:
 

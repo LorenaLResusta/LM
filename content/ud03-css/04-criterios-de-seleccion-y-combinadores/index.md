@@ -4,7 +4,7 @@ weight = 4
 aliases = ["/css/archivos/04_criterios.html"]
 +++
 
-En proyectos web reales, dar estilo a una página requiere apuntar a elementos basándose en **cómo se relacionan en el árbol del DOM** (padres, hijos, hermanos) o en los **valores de sus atributos HTML**. Los combinadores y selectores avanzados proporcionan esta precisión quirúrgica.
+En proyectos web reales, dar estilo a una página requiere apuntar a elementos basándose en **cómo se relacionan en el árbol del {{< g "dom" "DOM" >}}** (padres, hijos, hermanos) o en los **valores de sus atributos HTML**. Los combinadores y {{< g "selector" "selectores" >}} avanzados proporcionan esta precisión quirúrgica.
 
 ## 1. Combinadores de Relación Jerárquica
 
@@ -23,7 +23,7 @@ article p {
 
 Hijo Directo (`>`) `A > B { ... }`
 
-Selecciona solo los elementos B que sean **hijos inmediatos** de A. Si hay una etiqueta intermedia, no se aplica.
+Selecciona solo los elementos B que sean **hijos inmediatos** de A. Si hay una {{< g "etiqueta" "etiqueta" >}} intermedia, no se aplica.
 
 ``` css
 /* Solo los <li> hijos directos de <ul> */
@@ -134,4 +134,4 @@ Simplifica selectores largos y repetitivos en una sola línea legible:
 }
 ```
 
-Taller Práctico de CSS Pon en práctica combinadores y selectores de atributos en el boletín interactivo de ejercicios. [Ir a los Ejercicios](../../ud03-css/15-boletin-de-ejercicios-practicos/)
+Taller Práctico de {{< g "css" "CSS" >}} Pon en práctica combinadores y selectores de atributos en el boletín interactivo de ejercicios. [Ir a los Ejercicios](../../ud03-css/15-boletin-de-ejercicios-practicos/)

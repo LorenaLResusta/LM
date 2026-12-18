@@ -6,7 +6,7 @@ aliases = ["/php/archivos/01_elementos_basicos.html"]
 
 Tema 1: Sintaxis, variables tipadas dinámicamente, tipos primitivos, constantes, operadores aritméticos/lógicos, estructuras de control y mezcla con HTML.
 
-Como hemos visto en el documento anterior, la sintaxis básica para escribir código PHP consiste en un bloque como el siguiente:
+Como hemos visto en el documento anterior, la sintaxis básica para escribir código {{< g "php" "PHP" >}} consiste en un bloque como el siguiente:
 
 PHP
 
@@ -163,7 +163,7 @@ Si tenemos un dato de un tipo y lo queremos convertir a otro, se tienen una seri
 - **doubleval** sirve para convertir un valor a número real.
 - **strval** sirve para convertir un valor a una cadena de texto.
 
-Es habitual usarlas cuando le pedimos datos al usuario en un formulario. Si por ejemplo le pedimos que escriba su edad en un cuadro de texto, este valor se envía como tipo cadena de texto, no como un número, y luego tendríamos que convertirlo a número entero. Realmente, estas conversiones son automáticas con las últimas versiones de PHP, pero conviene saber que estas funciones existen para poderlas utilizar si es el caso. Veamos otro ejemplo más sencillo, con una variable cadena de texto que convertimos al entero correspondiente:
+Es habitual usarlas cuando le pedimos datos al usuario en un {{< g "formulario" "formulario" >}}. Si por ejemplo le pedimos que escriba su edad en un cuadro de texto, este valor se envía como tipo cadena de texto, no como un número, y luego tendríamos que convertirlo a número entero. Realmente, estas conversiones son automáticas con las últimas versiones de PHP, pero conviene saber que estas funciones existen para poderlas utilizar si es el caso. Veamos otro ejemplo más sencillo, con una variable cadena de texto que convertimos al entero correspondiente:
 
 PHP
 
