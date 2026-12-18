@@ -1,9 +1,9 @@
-{{- /* Lista de enlaces a páginas. Uso: {{< repasa "ud01/01-..." "ud01/02-..." >}} */ -}}
+{{- /* Lista de enlaces a apartados. Uso: {{< repasa "ud05-javascript/ud05-teoria#t-01" >}} (varios, separados por espacios) */ -}}
 <aside class="ad-enlace " aria-label="Antes de empezar, repasa la teoría">
   <p class="ad-enlace-t"><span aria-hidden="true">📖</span> Antes de empezar, repasa la teoría</p>
   <ul>
-  {{- range .Params }}{{ with site.GetPage (printf "/%s" .) }}
-    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-  {{- else }}{{ errorf "enlace: no existe la página %q" . }}{{ end }}{{ end }}
+  {{- range .Params }}{{ $a := . }}{{ $parts := split $a "#" }}{{ with site.GetPage (printf "/%s" (index $parts 0)) }}
+    <li><a href="{{ .RelPermalink }}{{ if gt (len $parts) 1 }}#{{ index $parts 1 }}{{ end }}">{{ with index hugo.Data.lm_secciones $a }}{{ . }}{{ else }}{{ .Title }}{{ end }}</a></li>
+  {{- else }}{{ errorf "enlace: no existe la página %q" $a }}{{ end }}{{ end }}
   </ul>
 </aside>

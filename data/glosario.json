@@ -2,121 +2,121 @@
  "lenguajemarcas": {
   "t": "Lenguaje de marcas",
   "d": "Lenguaje que añade «marcas» (etiquetas) al texto para indicar su estructura o su aspecto, como HTML y XML.",
-  "s": "ud01-introduccion"
+  "s": "ud01-introduccion/ud01-teoria"
  },
  "unicode": {
   "t": "Unicode y UTF-8",
   "d": "Unicode da un número a cada carácter de cualquier idioma; UTF-8 es la forma más usada de guardar esos números en bytes.",
-  "s": "ud01-introduccion#sec-codificacion"
+  "s": "ud01-introduccion/ud01-teoria#sec-codificacion"
  },
  "w3c": {
   "t": "W3C",
   "d": "Consorcio que define los estándares de la web: HTML, CSS, XML…",
-  "s": "ud01-introduccion"
+  "s": "ud01-introduccion/ud01-teoria"
  },
  "etiqueta": {
   "t": "Etiqueta y atributo",
   "d": "Una etiqueta (<p>) marca el inicio y el fin de un elemento; el atributo (href=\"…\") le añade información.",
-  "s": "ud02-html/teoria/02-etiquetas-basicas-y-estructura-minima"
+  "s": "ud02-html/ud02-teoria#t-02"
  },
  "html5": {
   "t": "HTML5 semántico",
   "d": "Versión de HTML con etiquetas que describen el significado del contenido (header, nav, main, article, footer) y no solo su aspecto.",
-  "s": "ud02-html/teoria/10-agrupacion-capas-y-semantica-html5"
+  "s": "ud02-html/ud02-teoria#t-10"
  },
  "hipervinculo": {
   "t": "Hipervínculo",
   "d": "Enlace que lleva a otra página o a otra parte de la misma; se escribe con la etiqueta <a>.",
-  "s": "ud02-html/teoria/05-hipervinculos-y-navegacion-web"
+  "s": "ud02-html/ud02-teoria#t-05"
  },
  "formulario": {
   "t": "Formulario",
   "d": "Conjunto de campos (texto, botones, listas) con el que el usuario envía datos a un servidor.",
-  "s": "ud02-html/teoria/11-formularios-en-html5"
+  "s": "ud02-html/ud02-teoria#t-11"
  },
  "iframe": {
   "t": "iframe",
   "d": "Marco que muestra una página web dentro de otra.",
-  "s": "ud02-html/teoria/09-marcos-en-la-web-iframe"
+  "s": "ud02-html/ud02-teoria#t-09"
  },
  "css": {
   "t": "CSS",
   "d": "Lenguaje que define el aspecto de una página HTML: colores, tipos de letra, tamaños y colocación.",
-  "s": "ud03-css/teoria/01-tipos-de-hojas-de-estilo-en-css"
+  "s": "ud03-css/ud03-teoria#t-01"
  },
  "selector": {
   "t": "Selector",
   "d": "Parte de una regla CSS que dice a qué elementos se aplica: una etiqueta, una clase (.menu) o un identificador (#cabecera).",
-  "s": "ud03-css/teoria/03-reglas-y-selectores-en-css"
+  "s": "ud03-css/ud03-teoria#t-03"
  },
  "especificidad": {
   "t": "Cascada y especificidad",
   "d": "Cuando dos reglas CSS chocan, gana la más específica; si empatan, la que aparece después.",
-  "s": "ud03-css/teoria/05-herencia-cascada-y-especificidad-en-css"
+  "s": "ud03-css/ud03-teoria#t-05"
  },
  "cajas": {
   "t": "Modelo de cajas",
   "d": "Cada elemento es una caja formada por contenido, relleno (padding), borde y margen.",
-  "s": "ud03-css/teoria/10-diseno-visual-i-modelo-de-cajas-y-posicion"
+  "s": "ud03-css/ud03-teoria#t-10"
  },
  "responsive": {
   "t": "Diseño responsive",
   "d": "Diseño que se adapta al tamaño de la pantalla (móvil, tablet, ordenador) usando medidas relativas y media queries.",
-  "s": "ud03-css/teoria/13-diseno-web-adaptativo-y-responsive"
+  "s": "ud03-css/ud03-teoria#t-13"
  },
  "bootstrap": {
   "t": "Bootstrap",
   "d": "Framework de CSS con componentes y una rejilla ya preparados para maquetar páginas responsive rápidamente.",
-  "s": "ud03-css/teoria/14-frameworks-de-diseno-bootstrap-5-3"
+  "s": "ud03-css/ud03-teoria#t-14"
  },
  "dtd": {
   "t": "DTD",
   "d": "Documento que define qué elementos y atributos puede tener un XML y en qué orden, para poder validarlo.",
-  "s": "ud04-xml/teoria/01-dtd"
+  "s": "ud04-xml/ud04-teoria#t-01"
  },
  "xpath": {
   "t": "XPath",
   "d": "Lenguaje para localizar nodos de un documento XML con una ruta, como /tienda/producto[@id='3'].",
-  "s": "ud04-xml/teoria/02-consultas-xpath"
+  "s": "ud04-xml/ud04-teoria#t-02"
  },
  "javascript": {
   "t": "JavaScript",
   "d": "Lenguaje de programación que se ejecuta en el navegador y da comportamiento a la página.",
-  "s": "ud05-javascript/teoria/01-introduccion-y-programacion-basica"
+  "s": "ud05-javascript/ud05-teoria#t-01"
  },
  "dom": {
   "t": "DOM",
   "d": "Representación de la página como un árbol de objetos que JavaScript puede leer y modificar.",
-  "s": "ud05-javascript/teoria/04-acceso-y-manipulacion-del-dom-y-bom"
+  "s": "ud05-javascript/ud05-teoria#t-04"
  },
  "evento": {
   "t": "Evento",
   "d": "Cosa que ocurre en la página (un clic, una tecla, el envío de un formulario) a la que JavaScript puede reaccionar.",
-  "s": "ud05-javascript/teoria/05-gestion-de-eventos-en-javascript"
+  "s": "ud05-javascript/ud05-teoria#t-05"
  },
  "validacion": {
   "t": "Validación en el cliente",
   "d": "Comprobar los datos de un formulario en el navegador antes de enviarlos. Mejora la experiencia, pero hay que repetirla en el servidor.",
-  "s": "ud05-javascript/teoria/06-validacion-de-formularios-en-el-cliente"
+  "s": "ud05-javascript/ud05-teoria#t-06"
  },
  "php": {
   "t": "PHP",
   "d": "Lenguaje que se ejecuta en el servidor y genera páginas HTML dinámicas.",
-  "s": "ud06-php/teoria/01-primeros-pasos-con-php-y-entorno-de-servidor"
+  "s": "ud06-php/ud06-teoria#t-01"
  },
  "sesion": {
   "t": "Cookie y sesión",
   "d": "La cookie es un dato que el servidor guarda en el navegador; la sesión guarda datos del usuario en el servidor entre una página y otra.",
-  "s": "ud06-php/teoria/07-persistencia-de-estado-cookies-y-sesiones-en-php"
+  "s": "ud06-php/ud06-teoria#t-07"
  },
  "ajax": {
   "t": "AJAX y JSON",
   "d": "AJAX pide datos al servidor sin recargar la página; JSON es el formato de texto con el que suelen viajar esos datos.",
-  "s": "ud06-php/teoria/08-comunicacion-asincrona-frontend-backend-ajax-y-jso"
+  "s": "ud06-php/ud06-teoria#t-08"
  },
  "pdo": {
   "t": "PDO",
   "d": "Biblioteca de PHP para conectarse a bases de datos con consultas preparadas, que evitan la inyección SQL.",
-  "s": "ud06-php/teoria/10-acceso-a-bases-de-datos-relacionales-con-pdo"
+  "s": "ud06-php/ud06-teoria#t-10"
  }
 }

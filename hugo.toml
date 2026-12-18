@@ -1,25 +1,62 @@
 baseURL = "https://lorenalresusta.github.io/LM/"
+locale = "es-es"
+title = "Lenguajes de marcas y sistemas de gestión de información · 1.º"
+theme = "hugo-book"
+copyright = "Apuntes del módulo 0373 Lenguajes de marcas y sistemas de gestión de información · Curso 2026/27"
+
 defaultContentLanguage = "es"
-locale = "es-ES"
-title = "Lenguajes de marcas y sistemas de gestión de información"
-theme = "hugo-theme-relearn"
+
+[languages]
+  [languages.es]
+    label = "Castellano"
+    weight = 1
+    contentDir = "content.es"
 
 [params]
-  themeVariant = [
-    { identifier = "auto", name = "Automático", auto = ["fp-light", "fp-dark"] },
-    { identifier = "fp-light", name = "Claro" },
-    { identifier = "fp-dark", name = "Oscuro" },
-  ]
-  collapsibleMenu = true
-  alwaysopen = false
-  showVisitedLinks = true
-  disableLandingPageButton = true
-  disableGeneratorVersion = true
-  author.name = "Lorena López Resusta"
+  BookSection = '/'
+  BookToC = true
+  BookSearch = true
+  BookTheme = 'auto'
+  BookComments = false
+  BookPortableLinks = 'warning'
+  BookDateFormat = '02/01/2006'
 
-[markup.goldmark.renderer]
-  unsafe = true
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    style = "github"
+    noClasses = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
 
-[markup.tableOfContents]
-  startLevel = 2
-  endLevel = 3
+[menu]
+  [[menu.after]]
+    name = "MDN Web Docs"
+    url = "https://developer.mozilla.org/es/"
+    weight = 10
+  [[menu.after]]
+    name = "Referencia de PHP"
+    url = "https://www.php.net/manual/es/"
+    weight = 20
+  [[menu.after]]
+    name = "W3C"
+    url = "https://www.w3.org/"
+    weight = 30
+
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.texto]
+  mediaType = "text/plain"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["html", "rss", "llms", "texto"]
+  section = ["html", "rss", "texto"]
+  page = ["html", "texto"]
