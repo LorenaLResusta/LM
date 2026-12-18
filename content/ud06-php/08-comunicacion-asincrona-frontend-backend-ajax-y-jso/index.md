@@ -4,9 +4,9 @@ weight = 8
 aliases = ["/php/archivos/07_ajax.html"]
 +++
 
-Tema 7: Peticiones HTTP asíncronas con XMLHttpRequest y Fetch API, serialización JSON (json_encode, json_decode) y arquitectura de servicios desacoplados.
+Tema 7: Peticiones HTTP asíncronas con XMLHttpRequest y Fetch API, serialización {{< g "ajax" "JSON" >}} (json_encode, json_decode) y arquitectura de servicios desacoplados.
 
-**AJAX** son las siglas de *Asynchronous JavaScript And XML* (JavaScript asíncrono y XML). Hace referencia a una técnica que permite realizar peticiones desde la parte cliente de una web empleando JavaScript, recibir la información de forma asíncrona (es decir, sin quedarse esperando a recibir la respuesta), recoger los datos recibidos y actualizar con ellos una parte de la página, sin necesidad de recargarla en su totalidad.
+**AJAX** son las siglas de *Asynchronous {{< g "javascript" "JavaScript" >}} And XML* (JavaScript asíncrono y XML). Hace referencia a una técnica que permite realizar peticiones desde la parte cliente de una web empleando JavaScript, recibir la información de forma asíncrona (es decir, sin quedarse esperando a recibir la respuesta), recoger los datos recibidos y actualizar con ellos una parte de la página, sin necesidad de recargarla en su totalidad.
 
 Para ello, emitiremos peticiones a un servidor web desde JavaScript, y dejaremos definido un método que se ejecutará cuando se reciba la respuesta. Dentro de ese método, típicamente se recogen los datos recibidos y se muestran en una parte de la página. Veremos a continuación cómo definir cada uno de estos pasos.
 
@@ -15,12 +15,12 @@ Para ello, emitiremos peticiones a un servidor web desde JavaScript, y dejaremos
 Para enviar una petición AJAX desde JavaScript haremos uso de un objeto especial ya predefinido en el lenguaje llamado `XMLHttpRequest`. Debemos inicializarlo, y definir sobre él:
 
 - El recurso del servidor que queremos solicitar, indicando la URL
-- Qué función queremos que se ejecute cuando se reciba la respuesta, a través del evento *onreadystatechange* del propio objeto
+- Qué función queremos que se ejecute cuando se reciba la respuesta, a través del {{< g "evento" "evento" >}} *onreadystatechange* del propio objeto
 - Enviar la petición
 
 Aquí vemos un ejemplo donde llamamos a una página llamada *prueba.php* (alojada en la raíz del servidor donde se encuentra el propio archivo JavaScript). El contenido que se reciba se volcará en el interior del elemento con *id* “contenido”.
 
-PHP
+{{< g "php" "PHP" >}}
 
 ``` php
 const xhttp = new XMLHttpRequest();
@@ -38,7 +38,7 @@ El método `open` es el que se encarga de definir a qué recurso queremos accede
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_07_1)
 
-Crea una carpeta 07_ajax para los ejercicios de esta sesión:
+Crea una carpeta 07_ajax para los ejercicios de esta {{< g "sesion" "sesión" >}}:
 
 Dentro de esta carpeta, define una carpeta llamada **01_listacompra** con una página llamada **lista_compra.html** que tenga algún encabezado *h1* que diga “Lista de la compra”, y un espacio para cargar una lista no ordenada de elementos. Cuando pulsemos un botón “Cargar lista” llamaremos por AJAX a una página **listado.php**, . de la misma carpeta, que devolverá una lista de la compra leída de un fichero de texto, y transformada a lista no ordenada en HTML. Al recibirla, se mostrará la lista en el lugar habilitado de la página HTML.
 
@@ -153,7 +153,7 @@ Haz una copia del ejercicio anterior en otra carpeta llamada **02_listacompraJSO
 
 ### 2.1. Envío de formularios con AJAX[](https://nachoiborraies.github.io/javascript/md/es/03b#21-env%C3%ADo-de-formularios-con-ajax)
 
-También es posible utilizar AJAX para enviar formularios de forma asíncrona desde el cliente, recoger la respuesta y mostrarla en un lugar de la página sin tener que recargarla toda. Supongamos que tenemos un formulario identificado con `name="form1"`, y queremos enviar sus datos por AJAX a `procesar_formulario.php`. Dicho formulario puede tener establecidos sus mecanismos de validación en el cliente, así que lo que haremos será alterar el comportamiento del evento *submit* para deshacer el comportamiento por defecto y enviar el formulario de otro modo. Para ello, crearemos un objeto de tipo `FormData` de JavaScript, con los datos del formulario, y los enviaremos por AJAX a la página destino, recogiendo la respuesta:
+También es posible utilizar AJAX para enviar {{< g "formulario" "formularios" >}} de forma asíncrona desde el cliente, recoger la respuesta y mostrarla en un lugar de la página sin tener que recargarla toda. Supongamos que tenemos un formulario identificado con `name="form1"`, y queremos enviar sus datos por AJAX a `procesar_formulario.php`. Dicho formulario puede tener establecidos sus mecanismos de {{< g "validacion" "validación en el cliente" >}}, así que lo que haremos será alterar el comportamiento del evento *submit* para deshacer el comportamiento por defecto y enviar el formulario de otro modo. Para ello, crearemos un objeto de tipo `FormData` de JavaScript, con los datos del formulario, y los enviaremos por AJAX a la página destino, recogiendo la respuesta:
 
 PHP
 

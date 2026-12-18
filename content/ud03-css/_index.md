@@ -4,7 +4,7 @@ weight = 3
 aliases = ["/css/index.html"]
 +++
 
-Las hojas de estilo en cascada (*Cascading Style Sheets*, CSS) se utilizan en el desarrollo web moderno para dotar de presentación, diseño visual y adaptabilidad a las páginas escritas en HTML.
+Las hojas de estilo en {{< g "especificidad" "cascada" >}} (*Cascading Style Sheets*, {{< g "css" "CSS" >}}) se utilizan en el desarrollo web moderno para dotar de presentación, diseño visual y adaptabilidad a las páginas escritas en HTML.
 
 ## ¿Por qué surgieron las hojas de estilo?
 
@@ -20,7 +20,7 @@ Antes de CSS, los atributos de estilo se incrustaban dentro del HTML, haciendo q
 
 Cambiar el aspecto de un portal de 50 páginas requería modificar manualmente 50 archivos. CSS permite cambiarlo todo con un único archivo externo.
 
-Ante esta situación, el organismo internacional **W3C (World Wide Web Consortium)** promovió la separación radical entre la estructura de contenidos (HTML) y la capa de presentación (CSS).
+Ante esta situación, el organismo internacional **{{< g "w3c" "W3C" >}} (World Wide Web Consortium)** promovió la separación radical entre la estructura de contenidos (HTML) y la capa de presentación (CSS).
 
 > **Nota: El potencial del diseño con CSS: Zen Garden**
 >

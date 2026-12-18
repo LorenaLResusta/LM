@@ -4,7 +4,7 @@ weight = 11
 aliases = ["/css/archivos/12_flotante.html"]
 +++
 
-Históricamente, la propiedad `float` fue el recurso más utilizado para maquetar columnas en la web antes de la llegada de Flexbox y Grid. Comprender el funcionamiento de los flotantes, las soluciones a su colapso (*clearfix*), el control de desbordamiento (`overflow`) y el uso avanzado de `border-image` es fundamental para dominar la arquitectura visual de CSS.
+Históricamente, la propiedad `float` fue el recurso más utilizado para maquetar columnas en la web antes de la llegada de Flexbox y Grid. Comprender el funcionamiento de los flotantes, las soluciones a su colapso (*clearfix*), el control de desbordamiento (`overflow`) y el uso avanzado de `border-image` es fundamental para dominar la arquitectura visual de {{< g "css" "CSS" >}}.
 
 ## 1. Elementos Flotantes (`float`) y Limpieza (`clear`)
 
@@ -48,7 +48,7 @@ Al flotar todos los elementos dentro de un contenedor padre, el contenedor "no d
 
 > **Consejo de arquitectura moderna:**
 >
-> En el desarrollo web profesional de hoy en día, `float` solo se usa para colocar imágenes dentro de párrafos de texto. Para maquetar páginas enteras en columnas o rejillas, se utilizan **CSS Flexbox** o **CSS Grid** (o el sistema Grid de Bootstrap).
+> En el desarrollo web profesional de hoy en día, `float` solo se usa para colocar imágenes dentro de párrafos de texto. Para maquetar páginas enteras en columnas o rejillas, se utilizan **CSS Flexbox** o **CSS Grid** (o el sistema Grid de {{< g "bootstrap" "Bootstrap" >}}).
 
 ## 2. Control de Desbordamiento: La Propiedad `overflow`
 

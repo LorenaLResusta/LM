@@ -4,7 +4,7 @@ weight = 3
 aliases = ["/css/archivos/03_selectores.html"]
 +++
 
-Los **selectores** son el mecanismo que permite a CSS buscar y apuntar a los elementos específicos del documento HTML para aplicarles formato. Conocer su sintaxis, tipología y niveles de especificidad es la base indispensable de la maquetación web.
+Los **{{< g "selector" "selectores" >}}** son el mecanismo que permite a {{< g "css" "CSS" >}} buscar y apuntar a los elementos específicos del documento HTML para aplicarles formato. Conocer su sintaxis, tipología y niveles de {{< g "especificidad" "especificidad" >}} es la base indispensable de la maquetación web.
 
 ## Selectores Básicos: Tipo, Universal y Agrupación
 
@@ -12,13 +12,13 @@ Los **selectores** son el mecanismo que permite a CSS buscar y apuntar a los ele
 
 ###### Selector de Elemento
 
-Afecta a **todas** las etiquetas del tipo indicado presentes en el documento HTML (ej: todos los párrafos `<p>`, encabezados `<h1>` o listas).
+Afecta a **todas** las {{< g "etiqueta" "etiquetas" >}} del tipo indicado presentes en el documento HTML (ej: todos los párrafos `<p>`, encabezados `<h1>` o listas).
 
 `* { ... }`
 
 ###### Comodín Universal
 
-El asterisco selecciona absolutamente **todos los elementos** del DOM. Se emplea en reglas de reseteo inicial, como normalizar el modelo de cajas.
+El asterisco selecciona absolutamente **todos los elementos** del {{< g "dom" "DOM" >}}. Se emplea en reglas de reseteo inicial, como normalizar el {{< g "cajas" "modelo de cajas" >}}.
 
 `h1, h2, p { }`
 
@@ -65,7 +65,7 @@ En HTML, el atributo `id` asigna un **nombre único** a un elemento concreto. En
 
 > **Nota: Buena práctica profesional**
 >
-> Un `id` debe ser único en todo el documento. Debido a que los identificadores tienen una *especificidad muy alta* en la cascada, en maquetación moderna se recomienda usar **clases** para estilizar y reservar los `id` para enlaces ancla (fragmentos URL) y JavaScript.
+> Un `id` debe ser único en todo el documento. Debido a que los identificadores tienen una *especificidad muy alta* en la cascada, en maquetación moderna se recomienda usar **clases** para estilizar y reservar los `id` para enlaces ancla (fragmentos URL) y {{< g "javascript" "JavaScript" >}}.
 
 **Ejercicio CSS 4:** Identificadores Aplica estilos selectivos a elementos HTML mediante identificadores únicos `#id`. [Resolver Ejercicio 4](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_04)
 

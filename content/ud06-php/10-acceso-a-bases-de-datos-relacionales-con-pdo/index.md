@@ -4,9 +4,9 @@ weight = 10
 aliases = ["/php/archivos/09_bd.html"]
 +++
 
-Tema 9: Conexión segura con PDO a MySQL/MariaDB, sentencias preparadas contra SQL Injection, consultas SELECT (fetch/fetchAll), operaciones INSERT/UPDATE/DELETE y transacciones.
+Tema 9: Conexión segura con {{< g "pdo" "PDO" >}} a MySQL/MariaDB, sentencias preparadas contra SQL Injection, consultas SELECT (fetch/fetchAll), operaciones INSERT/UPDATE/DELETE y transacciones.
 
-Existen diferentes alternativas para conectar y acceder a bases de datos desde PHP. El propio lenguaje ya incorpora una serie de funciones específicas que permiten conectar y utilizar directamente distintos SGBD conocidos, como MySQL o PostgreSQL. Sin embargo, en esta sección vamos a aprender a gestionar bases de datos utilizando **PDO** (*PHP Data Objects*), una capa de acceso a bases de datos independiente del SGBD que se vaya a utilizar. De este modo, el código que vamos a definir para conectar, consultar, insertar, etc, va a servirnos para cualquier servidor de base de datos que utilicemos, cambiando únicamente los datos de la conexión.
+Existen diferentes alternativas para conectar y acceder a bases de datos desde {{< g "php" "PHP" >}}. El propio lenguaje ya incorpora una serie de funciones específicas que permiten conectar y utilizar directamente distintos SGBD conocidos, como MySQL o PostgreSQL. Sin embargo, en esta sección vamos a aprender a gestionar bases de datos utilizando **PDO** (*PHP Data Objects*), una capa de acceso a bases de datos independiente del SGBD que se vaya a utilizar. De este modo, el código que vamos a definir para conectar, consultar, insertar, etc, va a servirnos para cualquier servidor de base de datos que utilicemos, cambiando únicamente los datos de la conexión.
 
 ## 1. Preparación de la base de datos {#sec09-1}
 
@@ -107,7 +107,7 @@ $insercion->execute();
 
 ### 3.1. Parametrizar operaciones
 
-Lo normal es que no hagamos operaciones con todos los datos fijos, sino que parte de la *query* dependa de ciertos parámetros externos (datos que nos llegan de un formulario, por ejemplo). En este caso, se prepara la instrucción dejando ciertas partes variables, y luego se le asigna un valor a cada parte con la instrucción `bindParam`:
+Lo normal es que no hagamos operaciones con todos los datos fijos, sino que parte de la *query* dependa de ciertos parámetros externos (datos que nos llegan de un {{< g "formulario" "formulario" >}}, por ejemplo). En este caso, se prepara la instrucción dejando ciertas partes variables, y luego se le asigna un valor a cada parte con la instrucción `bindParam`:
 
 PHP
 
@@ -186,3 +186,5 @@ Copia la carpeta anterior a otra que se llame **03_videojuegos** y modifica el a
 ###### Recursos del Tema
 
 [Soluciones de ejercicios](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/) [Base de datos (SQL)](../../php/material/ficheros/academia.sql) [Manual MySQL (PDF)](../../php/material/php_jaumeII/35-php-mysql.pdf)
+
+{{< practicaen "ud06-php/11-solucionario-de-ejercicios-practicos-de-php" >}}

@@ -4,7 +4,7 @@ weight = 1
 aliases = ["/php/archivos/00_primeros_pasos.html"]
 +++
 
-Tema 0: Arquitectura cliente-servidor web, instalación y configuración de XAMPP (Apache, MySQL, PHP), htdocs, primer script y ciclo de vida de una petición.
+Tema 0: Arquitectura cliente-servidor web, instalación y configuración de XAMPP (Apache, MySQL, {{< g "php" "PHP" >}}), htdocs, primer script y ciclo de vida de una petición.
 
 PHP es un lenguaje de desarrollo web en el lado del servidor. De hecho, es el lenguaje de desarrollo web en el lado del servidor más ampliamente utilizado a día de hoy, y aproximadamente el 80% de las páginas que podamos encontrar en Internet lo utilizan. De ahí la importancia de conocerlo y saberlo utilizar.
 
@@ -143,7 +143,7 @@ En la misma carpeta *htdocs/prueba* del ejercicio anterior, crea una página lla
 
 ¿Cómo hace un servidor web como Apache para, a través de PHP, procesar una petición y generar un contenido para el cliente? Los pasos que se siguen son:
 
-1.  El cliente realiza una petición de un recurso PHP. Típicamente consiste en solicitar una página PHP desde el navegador, a través de un enlace o formulario. Por ejemplo, un formulario que envía sus datos a *pagina.php*
+1.  El cliente realiza una petición de un recurso PHP. Típicamente consiste en solicitar una página PHP desde el navegador, a través de un enlace o {{< g "formulario" "formulario" >}}. Por ejemplo, un formulario que envía sus datos a *pagina.php*
 2.  El servidor recibe la petición, toma el archivo *pagina.php* y lo interpreta, es decir, lanza el intérprete PHP para ejecutar el código PHP de la página
 3.  Se sustituye el código PHP ejecutado por el código HTML que se ha generado en su lugar
 4.  Se envía el código HTML generado como respuesta al cliente.

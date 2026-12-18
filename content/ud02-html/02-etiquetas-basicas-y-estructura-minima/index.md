@@ -4,7 +4,7 @@ weight = 2
 aliases = ["/html/archivos/02_etiquetasbasicas.html"]
 +++
 
-Un documento HTML es un archivo de texto plano estructurado mediante **etiquetas (tags)**. Estas etiquetas delimitan los contenidos, definen su jerarquía semántica y comunican al navegador cómo debe interpretar y renderizar la información.
+Un documento HTML es un archivo de texto plano estructurado mediante **{{< g "etiqueta" "etiquetas" >}} (tags)**. Estas etiquetas delimitan los contenidos, definen su jerarquía semántica y comunican al navegador cómo debe interpretar y renderizar la información.
 
 ## 1. Anatomía de una etiqueta HTML
 
@@ -57,7 +57,7 @@ Todo documento web profesional debe seguir una estructura estandarizada que gara
 
 ##### Nota histórica: La simplificación del DOCTYPE
 
-En las versiones anteriores (HTML 4.01 y XHTML 1.0), los documentos requerían declarar complejas **DTDs (Document Type Definitions)** con URLs externas kilométricas como `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">` o `Strict`. El consorcio WHATWG y el W3C eliminaron toda esta complejidad con la llegada de HTML5, adoptando el universal y directo `<!DOCTYPE html>`, que es reconocido y compatible con el 100% de los navegadores existentes.
+En las versiones anteriores (HTML 4.01 y XHTML 1.0), los documentos requerían declarar complejas **DTDs (Document Type Definitions)** con URLs externas kilométricas como `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">` o `Strict`. El consorcio WHATWG y el {{< g "w3c" "W3C" >}} eliminaron toda esta complejidad con la llegada de {{< g "html5" "HTML5" >}}, adoptando el universal y directo `<!DOCTYPE html>`, que es reconocido y compatible con el 100% de los navegadores existentes.
 
 ## 3. Atributos: Parámetros clave-valor y booleanos
 
@@ -65,7 +65,7 @@ Los atributos proporcionan información adicional a las etiquetas y siempre se d
 
 - **Atributos estándar (Clave = "Valor"):** Asocian un valor entrecomillado a un parámetro. Por ejemplo, `href="index.html"` o `id="menu-principal"`.
 
-- **Atributos booleanos:** Su sola presencia en la etiqueta activa la propiedad, sin necesidad de asignarles valor. Por ejemplo, en un formulario:
+- **Atributos booleanos:** Su sola presencia en la etiqueta activa la propiedad, sin necesidad de asignarles valor. Por ejemplo, en un {{< g "formulario" "formulario" >}}:
 
   ``` html
   <input type="text" name="nombre" required autofocus>
@@ -78,7 +78,7 @@ Los atributos proporcionan información adicional a las etiquetas y siempre se d
 
 Antiguamente, cuando se utilizaban codificaciones limitadas como ASCII o ISO-8859-1, era obligatorio sustituir las letras con acento por códigos especiales (por ejemplo, escribir `&aacute;` para la *á* o `&ntilde;` para la *ñ*).
 
-> **Consejo: Buenas prácticas con UTF-8**
+> **Consejo: Buenas prácticas con {{< g "unicode" "UTF-8" >}}**
 >
 > Al declarar `<meta charset="UTF-8">` y guardar tu archivo en formato UTF-8 (el valor por defecto en editores modernos como VS Code), **puedes y debes escribir las tildes, eñes, diéresis y emojis directamente con tu teclado**. El código resulta mucho más limpio, fácil de leer y editar.
 

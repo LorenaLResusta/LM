@@ -43,16 +43,16 @@ Este comportamiento es una ventaja: permite indentar y tabular el código fuente
 
 ### 3. Párrafos con `<p>`
 
-El párrafo es la unidad semántica básica de texto continuo. Se define con la etiqueta `<p>...</p>`. Cada párrafo crea automáticamente separación visual respecto al siguiente:
+El párrafo es la unidad semántica básica de texto continuo. Se define con la {{< g "etiqueta" "etiqueta" >}} `<p>...</p>`. Cada párrafo crea automáticamente separación visual respecto al siguiente:
 
 ``` html
 <p>HTML5 ofrece elementos semánticos que dan sentido al contenido.</p>
 <p>CSS se encarga de la estética visual, colores, espaciados y tipografía.</p>
 ```
 
-HTML5 ofrece elementos semánticos que dan sentido al contenido.
+{{< g "html5" "HTML5" >}} ofrece elementos semánticos que dan sentido al contenido.
 
-CSS se encarga de la estética visual, colores, espaciados y tipografía.
+{{< g "css" "CSS" >}} se encarga de la estética visual, colores, espaciados y tipografía.
 
 ### 4. Texto preformateado: `<pre>` y `<code>`
 

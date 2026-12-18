@@ -12,7 +12,7 @@ Estructura semántica con `<table>`, `<caption>`, `<thead>`, `<tbody>`, `<tfoot>
 
 > **Cuidado: Regla de Oro: Las tablas son SOLO para Datos Tabulares**
 >
-> En los primeros años de la web (HTML 3.2 y HTML 4), se abusaba de tablas invisibles para colocar columnas, menús y maquetar la interfaz gráfica de los sitios web. **En el desarrollo web moderno, esto es una mala práctica severa.** La maquetación estructural debe realizarse exclusivamente con CSS (Grid y Flexbox). El elemento `<table>` debe reservarse únicamente para información estructurada en filas y columnas bidimensionales (horarios, calendarios, tablas de precios, estadísticas, inventarios).
+> En los primeros años de la web (HTML 3.2 y HTML 4), se abusaba de tablas invisibles para colocar columnas, menús y maquetar la interfaz gráfica de los sitios web. **En el desarrollo web moderno, esto es una mala práctica severa.** La maquetación estructural debe realizarse exclusivamente con {{< g "css" "CSS" >}} (Grid y Flexbox). El elemento `<table>` debe reservarse únicamente para información estructurada en filas y columnas bidimensionales (horarios, calendarios, tablas de precios, estadísticas, inventarios).
 
 ### 1. Estructura básica: \<table\>, \<tr\>, \<td\> y \<caption\>
 
@@ -52,7 +52,7 @@ Horario lectivo matinal - 1º DAW
 
 ###### Atributos visuales obsoletos en HTML5:
 
-Atributos como `border="..."`, `cellspacing="..."`, `cellpadding="..."`, `width="..."`, `height="..."`, `align="..."`, `valign="..."` y `bgcolor="..."` están **totalmente obsoletos** en la especificación HTML5. Todos los márgenes, rellenos, alineaciones y colores deben aplicarse mediante CSS nativo o con las clases de utilidad de Bootstrap 5 (como `.table`, `.table-hover`, `.text-center`, `.align-middle`).
+Atributos como `border="..."`, `cellspacing="..."`, `cellpadding="..."`, `width="..."`, `height="..."`, `align="..."`, `valign="..."` y `bgcolor="..."` están **totalmente obsoletos** en la especificación {{< g "html5" "HTML5" >}}. Todos los márgenes, rellenos, alineaciones y colores deben aplicarse mediante CSS nativo o con las clases de utilidad de {{< g "bootstrap" "Bootstrap" >}} 5 (como `.table`, `.table-hover`, `.text-center`, `.align-middle`).
 
 ##### Ejercicio 11: Horario de clase con tabla básica
 
@@ -167,7 +167,7 @@ Maquetación de tablas organizadas en múltiples bloques de datos utilizando `th
 
 ### 4. Grupos de columnas (\<colgroup\> y \<col\>)
 
-Las etiquetas `<colgroup>` y `<col>` permiten aplicar propiedades y estilos (como anchura en porcentaje o color de fondo) a **columnas enteras** de una sola vez, sin necesidad de repetir clases o estilos celda por celda en cada `<td>`.
+Las {{< g "etiqueta" "etiquetas" >}} `<colgroup>` y `<col>` permiten aplicar propiedades y estilos (como anchura en porcentaje o color de fondo) a **columnas enteras** de una sola vez, sin necesidad de repetir clases o estilos celda por celda en cada `<td>`.
 
 Deben ubicarse siempre **al principio de la tabla**, justo después de `<caption>` y antes de `<thead>` o `<tr>`.
 

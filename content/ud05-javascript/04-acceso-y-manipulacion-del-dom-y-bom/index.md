@@ -4,11 +4,11 @@ weight = 4
 aliases = ["/javascript/archivos/04_dom.html"]
 +++
 
-Interacción con el entorno del navegador (BOM: objeto window, temporizadores setTimeout y setInterval) y control programático de la página web (DOM: árbol de nodos, selectores clásicos y modernos con querySelector/querySelectorAll, creación, clonación, inserción y borrado de elementos dinámicos, y manipulación en tiempo real de clases y estilos CSS).
+Interacción con el entorno del navegador (BOM: objeto window, temporizadores setTimeout y setInterval) y control programático de la página web ({{< g "dom" "DOM" >}}: árbol de nodos, selectores clásicos y modernos con querySelector/querySelectorAll, creación, clonación, inserción y borrado de elementos dinámicos, y manipulación en tiempo real de clases y estilos {{< g "css" "CSS" >}}).
 
 ## Introducción: BOM y DOM {#sec4-1}
 
-JavaScript se ejecuta normalmente incrustado dentro de un navegador sobre una página web. Esta arquitectura le permite interactuar directamente con dos modelos de objetos fundamentales:
+{{< g "javascript" "JavaScript" >}} se ejecuta normalmente incrustado dentro de un navegador sobre una página web. Esta arquitectura le permite interactuar directamente con dos modelos de objetos fundamentales:
 
 ###### BOM (Browser Object Model)
 

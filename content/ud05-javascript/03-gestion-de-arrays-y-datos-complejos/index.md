@@ -4,7 +4,7 @@ weight = 3
 aliases = ["/javascript/archivos/03_arrays.html"]
 +++
 
-Estructuras de datos dinámicas en JavaScript: colecciones indexadas (Arrays), paso por referencia en memoria, bucles iterativos (for, for..in, for..of), operaciones mutadoras (push, unshift, pop, shift, splice), ordenación con sort y comparador personalizado, métodos funcionales (map, filter, every, some, forEach) y objetos literales.
+Estructuras de datos dinámicas en {{< g "javascript" "JavaScript" >}}: colecciones indexadas (Arrays), paso por referencia en memoria, bucles iterativos (for, for..in, for..of), operaciones mutadoras (push, unshift, pop, shift, splice), ordenación con sort y comparador personalizado, métodos funcionales (map, filter, every, some, forEach) y objetos literales.
 
 ## Manipulación Básica de Arrays en JavaScript {#sec3-1}
 

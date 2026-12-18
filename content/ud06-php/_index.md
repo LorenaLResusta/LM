@@ -4,7 +4,7 @@ weight = 6
 aliases = ["/php/index.html"]
 +++
 
-Aprende a construir aplicaciones web dinámicas en el lado del servidor. Domina la sintaxis moderna de PHP 8+, la gestión de peticiones HTTP, el procesamiento de formularios, el control de sesiones y cookies, la comunicación asíncrona mediante AJAX y la conexión segura a bases de datos MySQL mediante PDO.
+Aprende a construir aplicaciones web dinámicas en el lado del servidor. Domina la sintaxis moderna de {{< g "php" "PHP" >}} 8+, la gestión de peticiones HTTP, el procesamiento de {{< g "formulario" "formularios" >}}, el control de {{< g "sesion" "sesiones" >}} y cookies, la comunicación asíncrona mediante {{< g "ajax" "AJAX" >}} y la conexión segura a bases de datos MySQL mediante {{< g "pdo" "PDO" >}}.
 
 [Comenzar con el Tema 0](../ud06-php/01-primeros-pasos-con-php-y-entorno-de-servidor/) [Solucionario (40 Ejercicios)](../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/) [Descargar BD (SQL)](../php/material/ficheros/academia.sql)
 
@@ -70,7 +70,7 @@ Persistencia de estado en el cliente con setcookie(), carritos de compra y auten
 
 ##### Comunicación asíncrona (AJAX)
 
-Intercambio de datos entre JavaScript y PHP sin recarga, serialización con json_encode(), fetch API y actualización del DOM.
+Intercambio de datos entre {{< g "javascript" "JavaScript" >}} y PHP sin recarga, serialización con json_encode(), fetch API y actualización del {{< g "dom" "DOM" >}}.
 
 [Abrir Tema 07](../ud06-php/08-comunicacion-asincrona-frontend-backend-ajax-y-jso/)
 

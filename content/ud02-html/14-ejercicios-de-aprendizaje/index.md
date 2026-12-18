@@ -4,9 +4,11 @@ weight = 14
 aliases = ["/html/archivos/16_ejercicios.html"]
 +++
 
+{{< repasa "ud02-html/02-etiquetas-basicas-y-estructura-minima" "ud02-html/03-estructura-del-texto-y-flujo-de-documento" "ud02-html/04-formato-del-texto-y-semantica-en-linea" "ud02-html/05-hipervinculos-y-navegacion-web" "ud02-html/07-listas-en-html5" "ud02-html/08-tablas-en-html5" "ud02-html/10-agrupacion-capas-y-semantica-html5" "ud02-html/11-formularios-en-html5" >}}
+
 ## 15. Ejercicios de aprendizaje
 
-Colección de 25 ejercicios prácticos guiados para afianzar todos los conceptos de HTML5 semántico.
+Colección de 25 ejercicios prácticos guiados para afianzar todos los conceptos de {{< g "html5" "HTML5" >}} semántico.
 
 [Índice HTML](../../ud02-html/) [Ver Soluciones](../../ud02-html/15-ejercicios-de-aprendizaje-resueltos/)
 
@@ -22,7 +24,7 @@ Realiza una página web aplicando formatos de texto semánticos (negrita, cursiv
 
 [Ver modelo PDF](../../html/ejercicios/ejercicio_2.pdf) [Solución](../../html/ejercicios/resueltos/ejercicio2.html) ejercicio3.html
 
-Crea una página web con hipervínculos a páginas externas y rutas relativas siguiendo el diseño indicado en el documento.
+Crea una página web con {{< g "hipervinculo" "hipervínculos" >}} a páginas externas y rutas relativas siguiendo el diseño indicado en el documento.
 
 [Ver modelo PDF](../../html/ejercicios/ejercicio_3.pdf) [Solución](../../html/ejercicios/resueltos/ejercicio3.html) ejercicio4.html
 
@@ -112,11 +114,11 @@ Diseña una tabla tabular de alta complejidad combinando cabeceras agrupadas mul
 
 [Ver modelo PDF](../../html/ejercicios/ejercicio_18.pdf) [Solución](../../html/ejercicios/resueltos/ejercicio18.html) ejercicio19.html
 
-Crea una carpeta llamada ejercicio19 y reorganiza los ejercicios del 1 al 10 para que sigan una estructura homogénea de capas: contenedor, cabecera, indice, cuerpo y pie. Valida los archivos en el servicio oficial del W3C.
+Crea una carpeta llamada ejercicio19 y reorganiza los ejercicios del 1 al 10 para que sigan una estructura homogénea de capas: contenedor, cabecera, indice, cuerpo y pie. Valida los archivos en el servicio oficial del {{< g "w3c" "W3C" >}}.
 
 [Ver modelo PDF](../../html/ejercicios/ejercicio_19.pdf) [Solución](../../html/ejercicios/resueltos/ejercicio19/ejercicio1.html) ejercicio20.html
 
-Crea el esqueleto base de una página web estructurada en capas y aplica bordes CSS (border: solid 2px black; margin: 5px; padding: 10px) para verificar visualmente la maquetación en cajas.
+Crea el esqueleto base de una página web estructurada en capas y aplica bordes {{< g "css" "CSS" >}} (border: solid 2px black; margin: 5px; padding: 10px) para verificar visualmente la maquetación en cajas.
 
 ``` html
 <style type="text/css">
@@ -130,7 +132,7 @@ div {
 
 [Ver esquema de capas (capas.png)](../../html/imagenes/capas.png) [Solución](../../html/ejercicios/resueltos/ejercicio20.html) ejercicio21.html
 
-Crea una página HTML con un formulario de selección y matriculación académica conforme a la captura visual propuesta.
+Crea una página HTML con un {{< g "formulario" "formulario" >}} de selección y matriculación académica conforme a la captura visual propuesta.
 
 [Ver captura modelo (ejercicio_21.png)](../../html/ejercicios/ejercicio_21.png) [Solución](../../html/ejercicios/resueltos/ejercicio21.html) ejercicio22.html
 
@@ -150,6 +152,6 @@ Crea una página con un mensaje informativo y el logotipo escolar que se redirij
 
 [Solución](../../html/ejercicios/resueltos/ejercicio24.html) ejercicio25.html
 
-Diseña una página web temática que integre un reproductor de vídeo nativo HTML5 con controles, una pista de audio y un documento PDF embebido mediante la etiqueta object.
+Diseña una página web temática que integre un reproductor de vídeo nativo HTML5 con controles, una pista de audio y un documento PDF embebido mediante la {{< g "etiqueta" "etiqueta" >}} object.
 
 [Solución](../../html/ejercicios/resueltos/ejercicio25.html)

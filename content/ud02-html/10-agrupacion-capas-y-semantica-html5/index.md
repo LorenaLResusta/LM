@@ -6,20 +6,20 @@ aliases = ["/html/archivos/10_capas.html"]
 
 ## 10. Agrupación, Capas y Semántica HTML5
 
-Identificación con `id` y `class`, contenedores genéricos (`<div>` y `<span>`) y la evolución desde las "capas clásicas" hacia las etiquetas semánticas estructurales de HTML5.
+Identificación con `id` y `class`, contenedores genéricos (`<div>` y `<span>`) y la evolución desde las "capas clásicas" hacia las {{< g "etiqueta" "etiquetas" >}} semánticas estructurales de {{< g "html5" "HTML5" >}}.
 
 [Índice HTML](../../ud02-html/) [Ejercicios](../../ud02-html/14-ejercicios-de-aprendizaje/)
 
 ### 1. Identificación de elementos: Atributos `id` y `class`
 
-Para que las hojas de estilo (CSS) y los scripts (JavaScript) puedan localizar, estilizar o manipular elementos específicos del documento, HTML proporciona dos atributos universales:
+Para que las hojas de estilo ({{< g "css" "CSS" >}}) y los scripts ({{< g "javascript" "JavaScript" >}}) puedan localizar, estilizar o manipular elementos específicos del documento, HTML proporciona dos atributos universales:
 
 El atributo `id` (Identificador Único)
 
 - Asigna un nombre que debe ser **estrictamente único** dentro de todo el documento HTML (no pueden existir dos elementos con el mismo `id`).
-- Permite crear destinos de hipervínculos ancla (p. ej. `<a href="#contacto">` enlaza con `<section id="contacto">`).
+- Permite crear destinos de {{< g "hipervinculo" "hipervínculos" >}} ancla (p. ej. `<a href="#contacto">` enlaza con `<section id="contacto">`).
 - Es la vía más rápida para seleccionar un elemento en JavaScript: `document.getElementById("miElemento")`.
-- Asocia etiquetas con campos en formularios mediante `<label for="email">` e `<input id="email">`.
+- Asocia etiquetas con campos en {{< g "formulario" "formularios" >}} mediante `<label for="email">` e `<input id="email">`.
 
 ``` html
 <!-- id: único e irrepetible -->
@@ -30,7 +30,7 @@ El atributo `class` (Clasificador Reutilizable)
 
 - Asigna una categoría o clase que puede ser **compartida por múltiples elementos** del documento.
 - Un mismo elemento puede pertenecer a **múltiples clases simultáneamente**, separando sus nombres con un espacio.
-- Es la base fundamental del diseño web modular y de frameworks como Bootstrap (p. ej. `class="btn btn-primary shadow-sm"`).
+- Es la base fundamental del diseño web modular y de frameworks como {{< g "bootstrap" "Bootstrap" >}} (p. ej. `class="btn btn-primary shadow-sm"`).
 - En CSS se selecciona con un punto (`.tarjeta`) y en JavaScript con `querySelectorAll(".tarjeta")`.
 
 ``` html

@@ -8,7 +8,7 @@ En el motor de renderizado de cualquier navegador web, **absolutamente todo elem
 
 ## 1. El Modelo de Cajas (*Box Model*)
 
-Cada caja de CSS está formada concéntricamente por cuatro áreas diferenciadas, desde el interior hacia el exterior:
+Cada caja de {{< g "css" "CSS" >}} está formada concéntricamente por cuatro áreas diferenciadas, desde el interior hacia el exterior:
 
 ![Esquema del Modelo de Cajas: Content, Padding, Border, Margin](../../css/imagenes/modelo_cajas.png)
 

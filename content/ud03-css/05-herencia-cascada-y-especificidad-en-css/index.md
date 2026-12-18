@@ -4,7 +4,7 @@ weight = 5
 aliases = ["/css/archivos/06_herencia.html"]
 +++
 
-La letra **«C»** de CSS significa *Cascading* (en cascada). Comprender cómo se heredan las propiedades entre elementos padres e hijos y cómo calcula el navegador el peso exacto de cada regla (especificidad) es el conocimiento técnico más determinante para escribir código limpio y predecible.
+La letra **«C»** de {{< g "css" "CSS" >}} significa *Cascading* (en {{< g "especificidad" "cascada" >}}). Comprender cómo se heredan las propiedades entre elementos padres e hijos y cómo calcula el navegador el peso exacto de cada regla (especificidad) es el conocimiento técnico más determinante para escribir código limpio y predecible.
 
 ## 1. El Principio de Herencia (*Inheritance*)
 
@@ -30,7 +30,7 @@ Afectan a la caja física, fondo y disposición espacial:
 
 ###### Control Explícito de Herencia: Valores Universales
 
-**`inherit`** Fuerza al elemento a tomar el mismo valor que tenga su contenedor padre directo (incluso en propiedades no heredables como `border: inherit;`). **`initial`** Restablece la propiedad al valor por defecto fijado en la especificación oficial de la W3C. **`unset`** Si la propiedad es heredable actúa como `inherit`; en caso contrario, actúa como `initial`. **Ejercicio CSS 8:** Herencia en el Cuerpo del Documento Aplica estilos al elemento `<body>` y comprueba cómo se propagan a los párrafos y enlaces internos. [Resolver Ejercicio 8](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_08)
+**`inherit`** Fuerza al elemento a tomar el mismo valor que tenga su contenedor padre directo (incluso en propiedades no heredables como `border: inherit;`). **`initial`** Restablece la propiedad al valor por defecto fijado en la especificación oficial de la {{< g "w3c" "W3C" >}}. **`unset`** Si la propiedad es heredable actúa como `inherit`; en caso contrario, actúa como `initial`. **Ejercicio CSS 8:** Herencia en el Cuerpo del Documento Aplica estilos al elemento `<body>` y comprueba cómo se propagan a los párrafos y enlaces internos. [Resolver Ejercicio 8](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_08)
 
 ## 2. Cálculo Riguroso de la Especificidad
 
@@ -70,7 +70,7 @@ Comprueba la demostración interactiva: [Ver demo de herencia en navegador](../.
 
 ###### La Solución Moderna en CSS3+: Capas de Cascada (`@layer`)
 
-Las capas de cascada permiten estructurar las reglas en niveles lógicos de prioridad independiente (por ejemplo: reseteo, componentes y utilidades). Las reglas de una capa superior siempre vencen a una inferior, sin importar la especificidad interna de sus selectores:
+Las capas de cascada permiten estructurar las reglas en niveles lógicos de prioridad independiente (por ejemplo: reseteo, componentes y utilidades). Las reglas de una capa superior siempre vencen a una inferior, sin importar la especificidad interna de sus {{< g "selector" "selectores" >}}:
 
 ``` css
 /* Definición del orden de prioridad de capas (de menor a mayor) */

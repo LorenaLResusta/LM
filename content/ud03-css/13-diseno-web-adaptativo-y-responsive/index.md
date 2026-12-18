@@ -22,7 +22,7 @@ El **Diseño Web Adaptativo y Responsive** es la disciplina que garantiza que un
 
 ###### Gestión del *Viewport*
 
-Sin esta etiqueta obligatoria en el `<head>`, los navegadores móviles asumen una resolución de escritorio de 980px y alejan la página haciéndola ilegible:
+Sin esta {{< g "etiqueta" "etiqueta" >}} obligatoria en el `<head>`, los navegadores móviles asumen una resolución de escritorio de 980px y alejan la página haciéndola ilegible:
 
 `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
 
@@ -31,7 +31,7 @@ Sin esta etiqueta obligatoria en el `<head>`, los navegadores móviles asumen un
 
 ## 2. Media Queries (`@media`) y Filosofía *Mobile-First*
 
-Las *Media Queries* permiten aplicar bloques de reglas CSS condicionales cuando la pantalla del dispositivo cumple ciertos requisitos de resolución o tipo de medio:
+Las *Media Queries* permiten aplicar bloques de reglas {{< g "css" "CSS" >}} condicionales cuando la pantalla del dispositivo cumple ciertos requisitos de resolución o tipo de medio:
 
 ``` css
 /* 1. Estilos base (Mobile-First: para móviles pequeños) */
@@ -56,7 +56,7 @@ Las *Media Queries* permiten aplicar bloques de reglas CSS condicionales cuando 
 }
 ```
 
-![Ejemplo de cajas adaptadas con media queries](../../css/archivos/15_disenyo_adaptativo2_files/03_ejemplo_media_queries.png) **Ejercicio CSS 14:** Media Queries Crea un diseño responsive que pase de una a dos columnas según el ancho del dispositivo mediante `@media`. [Resolver Ejercicio 14](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_14)
+![Ejemplo de cajas adaptadas con media queries](../../css/archivos/15_disenyo_adaptativo2_files/03_ejemplo_media_queries.png) **Ejercicio CSS 14:** Media Queries Crea un diseño {{< g "responsive" "responsive" >}} que pase de una a dos columnas según el ancho del dispositivo mediante `@media`. [Resolver Ejercicio 14](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_14)
 
 ## 3. Maquetación Unidimensional con Flexbox
 

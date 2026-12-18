@@ -6,13 +6,13 @@ aliases = ["/html/archivos/13_xhtml_html5.html"]
 
 ## 13. De XHTML al Estándar Vivo HTML5
 
-Evolución de los lenguajes de marcas en la web: la reformulación estricta en XHTML, la bifurcación histórica del W3C y WHATWG, la semántica estructural y las buenas prácticas modernas.
+Evolución de los {{< g "lenguajemarcas" "lenguajes de marcas" >}} en la web: la reformulación estricta en XHTML, la bifurcación histórica del {{< g "w3c" "W3C" >}} y WHATWG, la semántica estructural y las buenas prácticas modernas.
 
 [Índice HTML](../../ud02-html/) [Ejercicios](../../ud02-html/14-ejercicios-de-aprendizaje/)
 
 ### 1. ¿Qué fue XHTML? La convergencia entre HTML y XML
 
-A finales de los años 90, el lenguaje **HTML 4.01** era extremadamente permisivo: los navegadores interpretaban código lleno de errores sintácticos (etiquetas sin cerrar, mayúsculas y minúsculas mezcladas, comillas ausentes).
+A finales de los años 90, el lenguaje **HTML 4.01** era extremadamente permisivo: los navegadores interpretaban código lleno de errores sintácticos ({{< g "etiqueta" "etiquetas" >}} sin cerrar, mayúsculas y minúsculas mezcladas, comillas ausentes).
 
 En enero del año 2000, el consorcio W3C publicó **XHTML 1.0** (*Extensible Hypertext Markup Language*). Su objetivo fue **reformular HTML aplicando las reglas sintácticas estrictas de XML**, permitiendo integrar tecnologías como MathML (fórmulas matemáticas) y SVG (gráficos vectoriales).
 
@@ -53,10 +53,10 @@ El Enfoque Pragmático: El nacimiento del WHATWG
 En 2004, ingenieros de **Apple, Mozilla y Opera** crearon el **WHATWG** (*Web Hypertext Application Technology Working Group*) para diseñar un estándar basado en la realidad de la Web:
 
 - **"Don't break the Web":** Compatibilidad absoluta hacia atrás.
-- **Plataforma de aplicaciones:** Vídeo nativo, almacenamiento local, APIs interactivas y formularios avanzados.
+- **Plataforma de aplicaciones:** Vídeo nativo, almacenamiento local, APIs interactivas y {{< g "formulario" "formularios" >}} avanzados.
 - **Tolerancia de errores estandarizada:** Especificar cómo deben reaccionar los navegadores ante fallos de sintaxis.
 
-Este proyecto se convirtió en la base de HTML5.
+Este proyecto se convirtió en la base de {{< g "html5" "HTML5" >}}.
 
 > **Consejo: La Unificación: WHATWG HTML Living Standard (2019 - Presente)**
 >
@@ -122,3 +122,5 @@ La mejor guía de referencia, tutoriales y compatibilidad de navegadores manteni
 El servicio oficial Nu Html Checker para auditar la validez sintáctica de tus documentos.
 
 [Abrir Validador W3C](https://validator.w3.org/nu/)
+
+{{< practicaen "ud02-html/14-ejercicios-de-aprendizaje" "ud02-html/15-ejercicios-de-aprendizaje-resueltos" >}}

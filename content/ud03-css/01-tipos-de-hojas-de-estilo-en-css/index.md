@@ -4,7 +4,7 @@ weight = 1
 aliases = ["/css/archivos/01_tipos_hojas.html"]
 +++
 
-El lenguaje **CSS** (*Cascading Style Sheets*) fue diseñado con un principio clave de la arquitectura web: **separar el contenido y la estructura semántica (HTML) de la presentación y el diseño visual (CSS)**. Para aplicar reglas de estilo a un documento web existen tres métodos fundamentales, además de directivas modulares de importación.
+El lenguaje **{{< g "css" "CSS" >}}** (*Cascading Style Sheets*) fue diseñado con un principio clave de la arquitectura web: **separar el contenido y la estructura semántica (HTML) de la presentación y el diseño visual (CSS)**. Para aplicar reglas de estilo a un documento web existen tres métodos fundamentales, además de directivas modulares de importación.
 
 > **Nota: Principio de separación de responsabilidades**
 >
@@ -14,7 +14,7 @@ El lenguaje **CSS** (*Cascading Style Sheets*) fue diseñado con un principio cl
 
 Estilo en línea (*Inline style*)
 
-Se define directamente dentro de la etiqueta HTML deseada mediante el atributo global `style`. El valor del atributo contiene una o más declaraciones CSS separadas por punto y coma.
+Se define directamente dentro de la {{< g "etiqueta" "etiqueta" >}} HTML deseada mediante el atributo global `style`. El valor del atributo contiene una o más declaraciones CSS separadas por punto y coma.
 
 ``` html
 <p style="color: #0d6efd; margin-left: 20px; font-weight: bold;">
@@ -22,7 +22,7 @@ Se define directamente dentro de la etiqueta HTML deseada mediante el atributo g
 </p>
 ```
 
-**Ventaja:** Inmediatez para pruebas rápidas y maquetación de correos electrónicos (HTML emails). **Desventaja:** Rompe la separación de código, no es reutilizable y tiene una especificidad muy alta difícil de sobrescribir. Hoja de estilo interna o incrustada (*Embedded*)
+**Ventaja:** Inmediatez para pruebas rápidas y maquetación de correos electrónicos (HTML emails). **Desventaja:** Rompe la separación de código, no es reutilizable y tiene una {{< g "especificidad" "especificidad" >}} muy alta difícil de sobrescribir. Hoja de estilo interna o incrustada (*Embedded*)
 
 Las reglas CSS se escriben dentro del elemento `<style>` ubicado en la cabecera (`<head>`) del documento HTML. Afectan a todos los elementos coincidentes de esa página en particular.
 
@@ -63,7 +63,7 @@ index.html
 </head>
 ```
 
-*En HTML5 el atributo `type="text/css"` es obsoleto y redundante, pues CSS es el estándar por defecto.* css/estilos.css
+*En {{< g "html5" "HTML5" >}} el atributo `type="text/css"` es obsoleto y redundante, pues CSS es el estándar por defecto.* css/estilos.css
 
 ``` css
 body {
@@ -120,7 +120,7 @@ Aplica los estilos generales de todo el sitio web. Es la base de diseño corpora
 
 Hoja Interna
 
-Sobrescribe a la hoja externa si está declarada después en el `<head>` o tiene selectores más específicos.
+Sobrescribe a la hoja externa si está declarada después en el `<head>` o tiene {{< g "selector" "selectores" >}} más específicos.
 
 Estilo en Línea
 
@@ -128,7 +128,7 @@ El estilo en línea dentro de la etiqueta HTML sobrescribe tanto a hojas interna
 
 > **Nota: Regla del orden en el documento**
 >
-> Entre hojas de estilo externas e internas, en caso de igualdad de especificidad, **la última que aparezca leída en el código HTML prevalecerá sobre las anteriores**. Por este motivo, siempre enlazamos librerías externas como Bootstrap antes que nuestro propio archivo `estilos.css`.
+> Entre hojas de estilo externas e internas, en caso de igualdad de especificidad, **la última que aparezca leída en el código HTML prevalecerá sobre las anteriores**. Por este motivo, siempre enlazamos librerías externas como {{< g "bootstrap" "Bootstrap" >}} antes que nuestro propio archivo `estilos.css`.
 
 ## Actividades Prácticas Guiadas
 

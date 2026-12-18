@@ -6,7 +6,7 @@ aliases = ["/php/archivos/03_arrays.html"]
 
 Tema 3: Matrices indexadas, asociativas y multidimensionales, foreach, funciones de array, supresión con @, php.ini, die() y excepciones estructuradas (try-catch).
 
-En este documento veremos algunos aspectos adicionales y básicos del uso de PHP, como la gestión de arrays y errores.
+En este documento veremos algunos aspectos adicionales y básicos del uso de {{< g "php" "PHP" >}}, como la gestión de arrays y errores.
 
 ## 1. Uso de arrays en PHP {#sec03-1}
 
@@ -361,7 +361,7 @@ Existen algunas cuestiones algo más avanzadas sobre el uso de variables en PHP 
 
 ### 3.1. Variables globales y locales
 
-Veremos más adelante que existen unas variables predefinidas en PHP para ciertas tareas. Por ejemplo, la variable \$\_REQUEST nos permitirá acceder a los datos que el usuario nos envía desde un formulario.
+Veremos más adelante que existen unas variables predefinidas en PHP para ciertas tareas. Por ejemplo, la variable \$\_REQUEST nos permitirá acceder a los datos que el usuario nos envía desde un {{< g "formulario" "formulario" >}}.
 
 Otras variables que podamos crear nosotros, tendrán su ámbito según la zona donde las creemos. Por ejemplo, si creamos una variable dentro de una función, esa variable no existirá fuera de la misma, y no podremos utilizarla. Sin embargo, si creamos una variable fuera de una función, e intentamos acceder a ella dentro, podría parecer que sí es una variable global o externa a la función, pero no es así. Veamos este ejemplo:
 

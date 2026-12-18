@@ -12,7 +12,7 @@ Inserción con `<img>`, formatos web modernos (JPEG, PNG, WebP, SVG, AVIF), acce
 
 ### 1. Inserción básica: La etiqueta \<img\>
 
-La etiqueta `<img>` permite incrustar recursos gráficos en una página web. Es un **elemento vacío** (*void element*) que **no tiene etiqueta de cierre** (no existe `</img>`).
+La {{< g "etiqueta" "etiqueta" >}} `<img>` permite incrustar recursos gráficos en una página web. Es un **elemento vacío** (*void element*) que **no tiene etiqueta de cierre** (no existe `</img>`).
 
 En el modelo de maquetación HTML, se clasifica tradicionalmente como un **elemento de reemplazo en línea** (*inline replaced element*): fluye en el texto como una palabra, pero sus dimensiones intrínsecas (ancho y alto) determinan su caja visual.
 
@@ -99,7 +99,7 @@ En el desarrollo web moderno, declarar **los atributos `width` y `height` con el
      class="img-fluid">
 ```
 
-En CSS responsivo (o con la clase `.img-fluid` de Bootstrap), la imagen se adaptará al ancho del contenedor mediante `max-width: 100%; height: auto;` sin deformarse.
+En {{< g "css" "CSS" >}} responsivo (o con la clase `.img-fluid` de {{< g "bootstrap" "Bootstrap" >}}), la imagen se adaptará al ancho del contenedor mediante `max-width: 100%; height: auto;` sin deformarse.
 
 ###### Carga diferida con `loading="lazy"`
 
@@ -132,13 +132,13 @@ Inserción de imágenes con diferentes rutas, formatos y dimensiones en un docum
 
 ##### Ejercicio 6: Imágenes con enlace
 
-Transformación de imágenes en hipervínculos que redirigen a sitios externos.
+Transformación de imágenes en {{< g "hipervinculo" "hipervínculos" >}} que redirigen a sitios externos.
 
 [Ver enunciado del Ejercicio 6](../../ud02-html/14-ejercicios-de-aprendizaje/#ej_06)
 
 ### 6. Semántica HTML5: \<figure\> y \<figcaption\>
 
-Tradicionalmente, para poner un pie de foto a una imagen se recurría a tablas o divisiones con clases manuales. HTML5 introdujo dos elementos semánticos dedicados:
+Tradicionalmente, para poner un pie de foto a una imagen se recurría a tablas o divisiones con clases manuales. {{< g "html5" "HTML5" >}} introdujo dos elementos semánticos dedicados:
 
 - `<figure>`: Representa contenido autocontenido (fotos, esquemas, fragmentos de código, citas) que se referencia desde el flujo principal del documento.
 - `<figcaption>`: Define la leyenda, título o pie explicativo de la figura (debe ser el primer o último hijo dentro de `<figure>`).
@@ -217,7 +217,7 @@ Un **mapa de imágenes** permite definir diferentes zonas geométricas activas (
 
 > **Atención: Consideración profesional contemporánea**
 >
-> Los mapas de imágenes tradicionales con `<map>` y coordenadas fijas en píxeles fueron concebidos para pantallas de escritorio estáticas. En el diseño web responsive moderno, al encogerse una imagen para adaptarse a una pantalla móvil, las coordenadas fijas dejan de encajar con el gráfico. Por ello, en proyectos actuales se suelen utilizar **gráficos vectoriales interactivos SVG** o capas CSS posicionadas en porcentaje.
+> Los mapas de imágenes tradicionales con `<map>` y coordenadas fijas en píxeles fueron concebidos para pantallas de escritorio estáticas. En el diseño web {{< g "responsive" "responsive" >}} moderno, al encogerse una imagen para adaptarse a una pantalla móvil, las coordenadas fijas dejan de encajar con el gráfico. Por ello, en proyectos actuales se suelen utilizar **gráficos vectoriales interactivos SVG** o capas CSS posicionadas en porcentaje.
 
 ##### Ejercicio 6_2
 

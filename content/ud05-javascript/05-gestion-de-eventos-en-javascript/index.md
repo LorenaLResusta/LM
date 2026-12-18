@@ -4,7 +4,7 @@ weight = 5
 aliases = ["/javascript/archivos/05_eventos.html"]
 +++
 
-Programación reactiva en el cliente: tipos de eventos (ratón, teclado, formulario, carga de ventana), las 4 estrategias de manejadores (atributos inline, funciones HTML, propiedades DOM y escuchadores addEventListener), el modelo de propagación jerárquica (Bubbling vs Capturing), el objeto event (coordenadas, teclas modificadoras, preventDefault, stopPropagation), la API Drag and Drop y la encapsulación modular con IIFE.
+Programación reactiva en el cliente: tipos de {{< g "evento" "eventos" >}} (ratón, teclado, {{< g "formulario" "formulario" >}}, carga de ventana), las 4 estrategias de manejadores (atributos inline, funciones HTML, propiedades {{< g "dom" "DOM" >}} y escuchadores addEventListener), el modelo de propagación jerárquica (Bubbling vs Capturing), el objeto event (coordenadas, teclas modificadoras, preventDefault, stopPropagation), la API Drag and Drop y la encapsulación modular con IIFE.
 
 ## Eventos y Programación Tradicional {#sec5-1}
 
@@ -34,7 +34,7 @@ A continuación se clasifican los eventos nativos más relevantes según su ámb
 
 ## Estrategias para Vincular Manejadores de Eventos {#sec5-3}
 
-A lo largo de la historia de JavaScript se han utilizado cuatro métodos para asociar código a un evento:
+A lo largo de la historia de {{< g "javascript" "JavaScript" >}} se han utilizado cuatro métodos para asociar código a un evento:
 
 ###### 1. Atributo HTML Directo
 
@@ -131,7 +131,7 @@ En `04_info_eventos_js.html`, capturar las coordenadas de ratón en tiempo real 
 
 ## API Nativa de Arrastrar y Soltar (Drag & Drop) {#sec5-4-3}
 
-HTML5 y JavaScript proporcionan una API nativa para arrastrar elementos en la pantalla sin librerías externas:
+{{< g "html5" "HTML5" >}} y JavaScript proporcionan una API nativa para arrastrar elementos en la pantalla sin librerías externas:
 
 1.  El elemento arrastrable debe tener el atributo `draggable="true"`.
 2.  En el evento `dragstart`, guardamos el identificador del elemento en `e.dataTransfer.setData("id", e.target.id)`.

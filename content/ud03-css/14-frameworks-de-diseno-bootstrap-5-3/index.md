@@ -6,11 +6,11 @@ aliases = ["/css/archivos/16_bootstrap.html"]
 
 [Diapositivas](https://nachoiborraies.github.io/htmlcss/md/es/slides/03e.html) [PDF](https://nachoiborraies.github.io/htmlcss/md/es/03e.pdf)
 
-**Bootstrap** es el framework frontend más popular y consolidado del mundo para diseñar sitios web ergonómicos, rápidos y 100% responsivos (*mobile-first*). Proporciona un completo sistema de rejilla, clases de utilidad y componentes interactivos accesibles.
+**{{< g "bootstrap" "Bootstrap" >}}** es el framework frontend más popular y consolidado del mundo para diseñar sitios web ergonómicos, rápidos y 100% responsivos (*mobile-first*). Proporciona un completo sistema de rejilla, clases de utilidad y componentes interactivos accesibles.
 
 ## 1. Integración en Proyectos Web
 
-Para utilizar Bootstrap 5.3 en cualquier proyecto web, basta con vincular su hoja de estilos compilada en el `<head>` y su archivo JavaScript al final del `<body>` (a través de un CDN de alta velocidad o descargando los archivos locales):
+Para utilizar Bootstrap 5.3 en cualquier proyecto web, basta con vincular su hoja de estilos compilada en el `<head>` y su archivo {{< g "javascript" "JavaScript" >}} al final del `<body>` (a través de un CDN de alta velocidad o descargando los archivos locales):
 
 ``` html
 <!-- 1. CSS de Bootstrap en el <head> -->
@@ -53,7 +53,7 @@ Separación automática entre filas y columnas de la rejilla:
 - `gy-4` (espacio vertical) y `gx-3` (espacio horizontal).
 - `gap-*`: Espaciado directo para contenedores `d-flex`.
 
-**Ejercicio CSS 16:** Rejilla y Espaciados de Bootstrap Diseña una cuadrícula adaptable a móviles y escritorios utilizando `.container`, `.row` y `.col-*`. [Resolver Ejercicio 16](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_16)
+**Ejercicio {{< g "css" "CSS" >}} 16:** Rejilla y Espaciados de Bootstrap Diseña una cuadrícula adaptable a móviles y escritorios utilizando `.container`, `.row` y `.col-*`. [Resolver Ejercicio 16](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_16)
 
 ## 3. Formularios y Botones Ergonómicos
 
@@ -77,7 +77,7 @@ Bootstrap transforma los controles toscos de HTML en elementos modernos y accesi
 
 ###### Paleta Semántica de Botones (`.btn-*`)
 
-**Ejercicio CSS 17:** Formularios en Bootstrap Construye un formulario con validaciones, controles estilizados y botones de acción. [Resolver Ejercicio 17](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_17)
+**Ejercicio CSS 17:** Formularios en Bootstrap Construye un {{< g "formulario" "formulario" >}} con validaciones, controles estilizados y botones de acción. [Resolver Ejercicio 17](../../ud03-css/15-boletin-de-ejercicios-practicos/#ej_17)
 
 ## 4. Componentes Interactivos Clave
 
@@ -89,10 +89,12 @@ Soporte completo para menú hamburguesa desplegable (`navbar-toggler`), listas c
 
 ###### Alertas e Insignias (`.alert` / `.badge`)
 
-Mensajes informativos contextuales y etiquetas numéricas o de estado visualmente atractivas.
+Mensajes informativos contextuales y {{< g "etiqueta" "etiquetas" >}} numéricas o de estado visualmente atractivas.
 
 > **Consejo:**
 >
 > Operación completada con éxito.
 
 Bandeja de entrada
+
+{{< practicaen "ud03-css/15-boletin-de-ejercicios-practicos" "ud03-css/16-ejercicios-resueltos-y-explicados" >}}

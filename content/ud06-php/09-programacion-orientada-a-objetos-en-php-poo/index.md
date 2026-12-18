@@ -6,7 +6,7 @@ aliases = ["/php/archivos/08_poo.html"]
 
 Tema 8: Clases, propiedades y métodos, constructor \_\_construct, modificadores de visibilidad (public, private, protected), getters/setters y herencia con parent::.
 
-La Programación Orientada a Objetos es una forma de programar relativamente reciente (en PHP existe desde su versión 5), si la comparamos con la forma convencional de programar que hemos visto hasta ahora en los apartados previos, llamada programación estructurada y modular, que utiliza simplemente estructuras de control de flujo (*if*, *while*, *for*) y funciones para estructurar y dividir el código de un programa.
+La Programación Orientada a Objetos es una forma de programar relativamente reciente (en {{< g "php" "PHP" >}} existe desde su versión 5), si la comparamos con la forma convencional de programar que hemos visto hasta ahora en los apartados previos, llamada programación estructurada y modular, que utiliza simplemente estructuras de control de flujo (*if*, *while*, *for*) y funciones para estructurar y dividir el código de un programa.
 
 Mediante la Programación Orientada a Objetos, se pretende identificar cada uno de los tipos de objeto que componen un programa. A cada uno de esos tipos se le llama **clase**, y está compuesto por una serie de propiedades o **atributos**, y una serie de operaciones que puede realizar (**métodos**). Cada variable que creemos de ese tipo será un **objeto** de esa clase, con sus propios valores para sus propiedades o atributos.
 
@@ -212,7 +212,7 @@ public function __construct($c, $t, $v, $p)
 
 [Ver Solución](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/#ej_08_1)
 
-Crea una carpeta **08_poo** para los ejercicios de esta sesión. Dentro crea una página llamada **clases.php** con una clase llamada **Persona** que tenga como atributos un DNI, un nombre y un email. Crea un constructor que permita rellenar esos tres atributos, y los *getters* y *setters* correspondientes. Define también un método *Mostrar* para sacar por la página los datos de la persona (en un párrafo, separados por guiones). Define adecuadamente la visibilidad (pública o privada) de cada atributo o método.
+Crea una carpeta **08_poo** para los ejercicios de esta {{< g "sesion" "sesión" >}}. Dentro crea una página llamada **clases.php** con una clase llamada **Persona** que tenga como atributos un DNI, un nombre y un email. Crea un constructor que permita rellenar esos tres atributos, y los *getters* y *setters* correspondientes. Define también un método *Mostrar* para sacar por la página los datos de la persona (en un párrafo, separados por guiones). Define adecuadamente la visibilidad (pública o privada) de cada atributo o método.
 
 Crea una segunda clase llamada **Estudiante** que herede de *Persona*, y añada un atributo llamado *numExpediente*. Crea su constructor, sus *getters* y *setters* y su correspondiente método *Mostrar*.
 

@@ -4,17 +4,17 @@ weight = 6
 aliases = ["/javascript/archivos/06_formularios.html"]
 +++
 
-Control de integridad de datos en el navegador antes del envío al servidor: acceso a controles mediante nombres o ID, comprobación de campos de texto, casillas de verificación (checkbox), grupos de radio y listas desplegables (select), expresiones regulares avanzadas (RegEx), interceptación de envíos con preventDefault, la API nativa Constraint Validation de HTML5 (setCustomValidity, validity object) y feedback visual con pseudo-clases CSS y Bootstrap 5.
+Control de integridad de datos en el navegador antes del envío al servidor: acceso a controles mediante nombres o ID, comprobación de campos de texto, casillas de verificación (checkbox), grupos de radio y listas desplegables (select), expresiones regulares avanzadas (RegEx), interceptación de envíos con preventDefault, la API nativa Constraint Validation de {{< g "html5" "HTML5" >}} (setCustomValidity, validity object) y feedback visual con pseudo-clases {{< g "css" "CSS" >}} y {{< g "bootstrap" "Bootstrap" >}} 5.
 
 ## Validación Tradicional en el Cliente {#sec6-1}
 
-Una de las razones históricas fundamentales que motivaron la creación de JavaScript fue la necesidad de **validar la información de los formularios directamente en el navegador** antes de enviarla a través de la red al servidor.
+Una de las razones históricas fundamentales que motivaron la creación de {{< g "javascript" "JavaScript" >}} fue la necesidad de **validar la información de los {{< g "formulario" "formularios" >}} directamente en el navegador** antes de enviarla a través de la red al servidor.
 
 Al validar en el cliente evitamos enviar peticiones erróneas que sobrecarguen el backend, ahorramos ancho de banda y ofrecemos una respuesta instantánea al usuario sin recargar la página.
 
 > **Nota: Regla de oro de seguridad web**
 >
-> La validación en el cliente con JavaScript y HTML5 está orientada a la *experiencia de usuario (UX)*. Sin embargo, un usuario malintencionado puede saltársela fácilmente desactivando JavaScript o enviando peticiones directas vía cURL/Postman. Por tanto, **todo dato debe ser revalidado obligatoriamente en el servidor (backend)** antes de guardarlo en base de datos.
+> La {{< g "validacion" "validación en el cliente" >}} con JavaScript y HTML5 está orientada a la *experiencia de usuario (UX)*. Sin embargo, un usuario malintencionado puede saltársela fácilmente desactivando JavaScript o enviando peticiones directas vía cURL/Postman. Por tanto, **todo dato debe ser revalidado obligatoriamente en el servidor (backend)** antes de guardarlo en base de datos.
 
 ## Acceso a los Datos del Formulario {#sec6-1-1}
 
@@ -31,7 +31,7 @@ let inputEmail = f.email;
 
 ###### 2. Mediante getElementById o querySelector
 
-Acceso unificado por identificador único del elemento en el DOM:
+Acceso unificado por identificador único del elemento en el {{< g "dom" "DOM" >}}:
 
 ``` javascript
 let inputEmail = document.getElementById("email");
@@ -126,7 +126,7 @@ let regexEmail = /^[\w.-]+@([\w-]+\.)+[\w-]{2,4}$/;
 
 ## Interceptación del Envío Global (Evento submit) {#sec6-1-4}
 
-Para validar todo el formulario en bloque antes de enviarlo, escuchamos el evento `submit` sobre la etiqueta `<form>`. Si detectamos cualquier error, invocamos `e.preventDefault()` para cancelar el envío y detener la petición:
+Para validar todo el formulario en bloque antes de enviarlo, escuchamos el {{< g "evento" "evento" >}} `submit` sobre la etiqueta `<form>`. Si detectamos cualquier error, invocamos `e.preventDefault()` para cancelar el envío y detener la petición:
 
 ``` javascript
 let formulario = document.getElementById("miFormulario");
@@ -235,3 +235,5 @@ Integración con HTML5 y Constraint Validation: validación de contraseñas dobl
 ###### En esta página
 
 [Ver PDF Original](../../javascript/material/t6_formularios.pdf)
+
+{{< practicaen "ud05-javascript/07-ejercicios-practicos-de-javascript" "ud05-javascript/08-ejercicios-resueltos-de-javascript" >}}
