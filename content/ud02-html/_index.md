@@ -8,7 +8,7 @@ aliases = ["/html/index.html"]
 
 Aparición histórica de HTML, normalización de navegadores ante el consorcio {{< g "w3c" "W3C" >}}, sintaxis de marcado, anidamiento de {{< g "etiqueta" "etiquetas" >}} y atributos.
 
-[Guía rápida (PDF)](../html/archivos/14_guia_html.pdf) [Ejercicios](../ud02-html/14-ejercicios-de-aprendizaje/)
+[Guía rápida (PDF)](../html/archivos/14_guia_html.pdf) [Ejercicios](../ud02-html/practicas/14-ejercicios-de-aprendizaje/)
 
 ### Introducción histórica
 
