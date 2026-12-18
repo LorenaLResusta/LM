@@ -205,3 +205,37 @@ Añadir dinámicamente nuevos elementos `<li>` numerados a una lista existente c
 ###### En esta página
 
 [Ver PDF Original](../../javascript/material/t4_dom.pdf)
+
+{{< animacion titulo="El DOM: la página como un árbol" alto="290" >}}
+nodos:
+  - {id: html, x: 320, y: 32, t: "html", w: 90, h: 34, c: 1}
+  - {id: head, x: 190, y: 92, t: "head", w: 90, h: 34, c: 4}
+  - {id: body, x: 450, y: 92, t: "body", w: 90, h: 34, c: 4}
+  - {id: ttl, x: 190, y: 152, t: "title", w: 90, h: 34, c: 5}
+  - {id: h1, x: 370, y: 152, t: "h1", w: 80, h: 34, c: 5}
+  - {id: p, x: 530, y: 152, t: "p", w: 80, h: 34, c: 5}
+  - {id: tx, x: 530, y: 212, t: "\"Hola\"", forma: etiqueta, w: 110, h: 28, c: 6}
+  - {id: cod, x: 320, y: 262, t: "", forma: etiqueta, w: 620, h: 28, c: 3}
+flechas:
+  - {id: f1, de: html, a: head, sin: true}
+  - {id: f2, de: html, a: body, sin: true}
+  - {id: f3, de: head, a: ttl, sin: true}
+  - {id: f4, de: body, a: h1, sin: true}
+  - {id: f5, de: body, a: p, sin: true}
+  - {id: f6, de: p, a: tx, sin: true}
+pasos:
+  - texto: "El navegador convierte el HTML en un **árbol de nodos** llamado DOM. La raíz es `html`."
+    mostrar: [html]
+    resaltar: [html]
+  - texto: "Cada etiqueta es un nodo **hijo** de la que la contiene: `head` y `body` cuelgan de `html`."
+    mostrar: [head, body, f1, f2]
+  - texto: "Y así hacia abajo: `title` dentro de `head`; `h1` y `p` dentro de `body`. El texto también es un nodo."
+    mostrar: [ttl, h1, p, tx, f3, f4, f5, f6]
+  - texto: "JavaScript **busca** un nodo del árbol con `document.querySelector(\"p\")`."
+    mostrar: [cod]
+    cambiar: {cod: "let nodo = document.querySelector(\"p\");"}
+    resaltar: [p]
+  - texto: "Al modificar el nodo, **la página cambia al momento**, sin recargarla: `nodo.textContent = \"Adiós\"`."
+    cambiar: {cod: "nodo.textContent = \"Adiós\";", tx: "\"Adiós\""}
+    resaltar: [tx]
+{{< /animacion >}}

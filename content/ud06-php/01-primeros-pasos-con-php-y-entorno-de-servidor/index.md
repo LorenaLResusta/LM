@@ -173,3 +173,35 @@ Como podemos ver e imaginar, en el navegador NO se puede ver el código PHP del 
 ###### Recursos del Tema
 
 [Soluciones de ejercicios](../../ud06-php/11-solucionario-de-ejercicios-practicos-de-php/) [Base de datos (SQL)](../../php/material/ficheros/academia.sql) [Manual MySQL (PDF)](../../php/material/php_jaumeII/35-php-mysql.pdf)
+
+{{< animacion titulo="Qué ocurre cuando pides una página PHP" alto="270" >}}
+nodos:
+  - {id: nav, x: 85, y: 120, t: "Navegador", sub: "tú", forma: pc, w: 120, h: 64, c: 1}
+  - {id: web, x: 255, y: 120, t: "Apache", sub: "servidor web", w: 110, h: 64, c: 4}
+  - {id: php, x: 410, y: 120, t: "Intérprete PHP", sub: "ejecuta el código", w: 130, h: 64, c: 5}
+  - {id: bd, x: 560, y: 120, t: "MariaDB", sub: "datos", forma: cilindro, w: 100, h: 74, c: 2}
+  - {id: msg, x: 320, y: 225, t: "", forma: etiqueta, w: 600, h: 30, c: 3}
+flechas:
+  - {id: f1, de: nav, a: web}
+  - {id: f2, de: web, a: php}
+  - {id: f3, de: php, a: bd}
+pasos:
+  - texto: "Escribes `http://localhost/index.php` y el navegador envía una **petición HTTP** al servidor."
+    mostrar: [nav, web, f1, msg]
+    cambiar: {msg: "GET /index.php"}
+    viaje: [{de: nav, a: web, t: "GET", c: 1}]
+  - texto: "Apache ve que el fichero acaba en `.php` y **se lo pasa al intérprete PHP**. Apache solo no sabe ejecutarlo."
+    mostrar: [php, f2]
+    cambiar: {msg: "Apache delega en PHP los ficheros .php"}
+    viaje: [{de: web, a: php, t: "index.php", c: 5}]
+  - texto: "PHP ejecuta el código. Si hace falta, **consulta la base de datos**."
+    mostrar: [bd, f3]
+    cambiar: {msg: "PHP pregunta a MariaDB lo que necesita"}
+    viaje: [{de: php, a: bd, t: "SELECT", c: 6}, {de: bd, a: php, t: "datos", c: 2, tras: 800}]
+  - texto: "El resultado de ejecutar el código es **solo HTML**. El código PHP se queda en el servidor."
+    cambiar: {msg: "PHP devuelve HTML puro: el código no sale del servidor"}
+    viaje: [{de: php, a: web, t: "HTML", c: 3}, {de: web, a: nav, t: "HTML", c: 3, tras: 800}]
+    resaltar: [nav]
+  - texto: "El navegador solo recibe HTML y lo dibuja. Por eso **no puedes ver el PHP** con «Ver código fuente»: ya se ejecutó."
+    resaltar: [nav, msg]
+{{< /animacion >}}
