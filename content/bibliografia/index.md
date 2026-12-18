@@ -22,4 +22,4 @@ El texto, los ejemplos, los ejercicios y sus soluciones proceden de esa fuente. 
 - [Documentación de Bootstrap](https://getbootstrap.com/docs/5.3/).
 - [Validador de HTML del W3C](https://validator.w3.org/) y [validador de CSS](https://jigsaw.w3.org/css-validator/).
 
-La unidad de HTML incluye además su propia [bibliografía y enlaces de referencia]({{% relref "/ud02-html/16-bibliografia-y-enlaces-de-referencia" %}}).
+La unidad de HTML incluye además su propia [bibliografía y enlaces de referencia]({{% relref "/ud02-html/teoria/16-bibliografia-y-enlaces-de-referencia" %}}).
