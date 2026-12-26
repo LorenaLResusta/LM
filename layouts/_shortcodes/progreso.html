@@ -5,7 +5,7 @@
   <ul>
   {{- range $u, $_ := hugo.Data.misiones -}}
     {{- range where site.RegularPages "File.ContentBaseName" (printf "%s-juego" $u) }}
-    <li><a href="{{ .RelPermalink }}" data-u="{{ $web }}/{{ $u }}"><b>{{ $u | upper }}</b><span data-fpj-med>Sin jugar</span></a></li>
+    <li><a href="{{ .RelPermalink }}" data-u="{{ $web }}/{{ $u }}"><b>{{ if hasPrefix $u "tema" }}Tema {{ strings.TrimPrefix "tema" $u }}{{ else }}{{ $u | upper }}{{ end }}</b><span data-fpj-med>Sin jugar</span></a></li>
     {{- end -}}
   {{- end }}
   </ul>

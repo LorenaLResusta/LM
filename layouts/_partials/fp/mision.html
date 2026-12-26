@@ -56,7 +56,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var app = document.createElement('div'); caja.replaceChildren(app);
     function todos(s) { return [].slice.call(app.querySelectorAll(s)); }
     function pinta(h, foco) { app.innerHTML = h; if (foco) { var t = app.querySelector('.fpj-t'); t.tabIndex = -1; t.focus({ preventScroll: true }); if (caja.getBoundingClientRect().top < 0) caja.scrollIntoView(); } }
-    function repaso(ref) { return ref && D.teoria ? ' <a href="' + esc(D.teoria + '#' + ref) + '">Repasar en la teoría</a>' : ''; }
+    function repaso(ref) { var otra = ref && ref.indexOf('#') > -1; return ref && (otra || D.teoria) ? ' <a href="' + esc(otra ? ref : D.teoria + '#' + ref) + '">Repasar en la teoría</a>' : ''; }
 
     function menu(foco) {
       var u = leer()[D.id] || {};

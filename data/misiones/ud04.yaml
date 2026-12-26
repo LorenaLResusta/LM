@@ -2,7 +2,7 @@ quiz:
 - q: "¿Qué es un documento XML «bien formado»?"
   o: ["El que respeta las reglas de sintaxis de XML", "El que cumple una DTD", "El que se ve bonito en el navegador", "El que tiene atributos"]
   e: "Si además cumple las reglas de una DTD, es un documento válido."
-  ref: t-01
+  ref: t-00
 - q: "En una DTD, ¿qué significa `<!ELEMENT libro (titulo, autor+)>`?"
   o: ["Un título y uno o más autores", "Un título y como mucho un autor", "Título y autor en cualquier orden", "Autores opcionales"]
   e: "+ es uno o más, * es cero o más y ? es cero o uno."

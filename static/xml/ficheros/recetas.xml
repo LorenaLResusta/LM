@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE Recetas [
+  <!ELEMENT Recetas (Receta+)>
+  <!ELEMENT Receta (Nombre, Descripcion?, Ingredientes, Instrucciones?)>
+  <!ELEMENT Nombre (#PCDATA)>
+  <!ELEMENT Descripcion (#PCDATA)>
+  <!ELEMENT Ingredientes (Ingrediente+)>
+  <!ELEMENT Ingrediente (Cantidad, Item)>
+  <!ELEMENT Cantidad (#PCDATA)>
+  <!ATTLIST Cantidad unidad CDATA #REQUIRED>
+  <!ELEMENT Item (#PCDATA)>
+  <!ATTLIST Item opcional (si|no) "no" vegetariano (si|no) "si">
+  <!ELEMENT Instrucciones (Paso+)>
+  <!ELEMENT Paso (#PCDATA)>
+]>
+<Recetas>
+  <Receta>
+    <Nombre>Tortilla francesa</Nombre>
+    <Ingredientes>
+      <Ingrediente>
+        <Cantidad unidad="pieza">1</Cantidad>
+        <Item>Huevos</Item>
+      </Ingrediente>
+      <Ingrediente>
+        <Cantidad unidad="litro">0.1</Cantidad>
+        <Item>Aceite</Item>
+      </Ingrediente>
+    </Ingredientes>
+  </Receta>
+  <Receta>
+    <Nombre>Tortilla de patatas</Nombre>
+    <Descripcion>La tortilla de toda la vida.</Descripcion>
+    <Ingredientes>
+      <Ingrediente>
+        <Cantidad unidad="pieza">3</Cantidad>
+        <Item>Patata</Item>
+      </Ingrediente>
+      <Ingrediente>
+        <Cantidad unidad="pieza">2</Cantidad>
+        <Item>Huevos</Item>
+      </Ingrediente>
+      <Ingrediente>
+        <Cantidad unidad="litro">0.1</Cantidad>
+        <Item>Aceite</Item>
+      </Ingrediente>
+    </Ingredientes>
+    <Instrucciones>
+      <Paso>Pelar y cortar la patata en rodajas</Paso>
+      <Paso>Poner aceite en una sartén</Paso>
+      <!-- Y así seguimos... -->
+    </Instrucciones>
+  </Receta>
+</Recetas>

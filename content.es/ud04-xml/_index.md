@@ -5,21 +5,16 @@ weight: 40
 
 # UD4 · XML
 
-## Tema 1: Introducción a XML
+Aprendes a guardar datos en XML, a ponerles reglas con una DTD y a buscarlos con XPath. Word, muchas facturas electrónicas y los lectores de noticias RSS usan XML por dentro.
 
-Sintaxis fundamental de XML, estructura jerárquica de elementos, definición de atributos, comentarios, secciones CDATA y reglas de buena formación (well-formed).
+**Al terminar sabrás:**
 
-[Pantalla completa](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.pdf) [PDF](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.pdf) [ODT](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.odt)
-
-[Abrir el PDF en una pestaña nueva](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.pdf)
+- Escribir un documento XML bien formado y decidir qué es elemento y qué es atributo.
+- Crear una DTD y validar con ella un documento.
+- Sacar los datos que necesitas con consultas XPath.
 
 | Página | Contenido |
 |---|---|
-| [Teoría](/ud04-xml/ud04-teoria/) | Apartados de la unidad |
-| [Prácticas](/ud04-xml/ud04-practicas/) | Boletines de ejercicios y soluciones |
+| [Teoría](/ud04-xml/ud04-teoria/) | El lenguaje XML, DTD y consultas XPath |
+| [Prácticas](/ud04-xml/ud04-practicas/) | Ejercicios de los tres temas, con soluciones |
 | [Juego](/ud04-xml/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla de la unidad |
-
-## Material descargable
-
-[Pantalla completa](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.pdf) [PDF](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.pdf) [ODT](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.odt)
-[Abrir el PDF en una pestaña nueva](https://lorenalresusta.github.io/LM/xml/ficheros/tema01_xml_xml.pdf)
