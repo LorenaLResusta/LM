@@ -13,7 +13,8 @@ Apartados de teoría de la unidad, en orden. Las prácticas de cada apartado est
 
 El lenguaje **{{< g "css" "CSS" >}}** (*Cascading Style Sheets*) fue diseñado con un principio clave de la arquitectura web: **separar el contenido y la estructura semántica (HTML) de la presentación y el diseño visual (CSS)**. Para aplicar reglas de estilo a un documento web existen tres métodos fundamentales, además de directivas modulares de importación.
 
-> **Nota: Principio de separación de responsabilidades**
+> [!NOTE]
+> **Principio de separación de responsabilidades**
 >
 > Mantener el diseño en archivos independientes no solo hace el código más limpio y legible, sino que acelera notablemente la carga de las páginas web gracias a la memoria caché de los navegadores.
 
@@ -133,7 +134,8 @@ Estilo en Línea
 
 El estilo en línea dentro de la etiqueta HTML sobrescribe tanto a hojas internas como externas para esa propiedad concreta.
 
-> **Nota: Regla del orden en el documento**
+> [!NOTE]
+> **Regla del orden en el documento**
 >
 > Entre hojas de estilo externas e internas, en caso de igualdad de especificidad, **la última que aparezca leída en el código HTML prevalecerá sobre las anteriores**. Por este motivo, siempre enlazamos librerías externas como {{< g "bootstrap" "Bootstrap" >}} antes que nuestro propio archivo `estilos.css`.
 
@@ -224,7 +226,8 @@ Los comentarios permiten documentar el código, organizar secciones o desactivar
 }
 ```
 
-> **Atención: ¡Atención con los comentarios!**
+> [!WARNING]
+> **¡Atención con los comentarios!**
 >
 > En CSS nativo **no existe** el comentario de doble barra (`//`) de {{< g "javascript" "JavaScript" >}} o C++. Usar `//` en un archivo CSS es un error de sintaxis que provocará que el navegador ignore esa regla o la siguiente.
 
@@ -338,7 +341,8 @@ En HTML, el atributo `id` asigna un **nombre único** a un elemento concreto. En
 }
 ```
 
-> **Nota: Buena práctica profesional**
+> [!NOTE]
+> **Buena práctica profesional**
 >
 > Un `id` debe ser único en todo el documento. Debido a que los identificadores tienen una *especificidad muy alta* en la cascada, en maquetación moderna se recomienda usar **clases** para estilizar y reservar los `id` para enlaces ancla (fragmentos URL) y {{< g "javascript" "JavaScript" >}}.
 
@@ -392,7 +396,8 @@ li:first-child { font-weight: bold; }
 li:last-child  { border-bottom: none; }
 ```
 
-> **Nota: Regla mnemotécnica del orden de enlaces (LVHA)**
+> [!NOTE]
+> **Regla mnemotécnica del orden de enlaces (LVHA)**
 >
 > Para que los estilos respondan correctamente en todos los navegadores, las pseudoclases deben escribirse en este orden exacto: **L**ink → **V**isited → **H**over → **A**ctive (fácil de recordar como *«**L**o**V**e **HA**te»*).
 
@@ -516,7 +521,8 @@ li:first-child { font-weight: bold; }
 li:last-child  { color: #dc3545; }
 ```
 
-> **Nota: Diferencia entre :nth-child() y :nth-of-type()**
+> [!NOTE]
+> **Diferencia entre :nth-child() y :nth-of-type()**
 >
 > `:nth-child(2)` selecciona el elemento si es el *segundo hijo en total* de su padre (sin importar la etiqueta). En cambio, `p:nth-of-type(2)` busca específicamente el *segundo párrafo*, ignorando encabezados o imágenes intermedias.
 
@@ -642,7 +648,8 @@ Comprueba la demostración interactiva: [Ver demo de herencia en navegador](http
 
 ### 3. Arquitectura Limpia: `!important` y `@layer`
 
-> **Cuidado: ¡Regla de oro profesional — Evita !important !**
+> [!WARNING]
+> **¡Regla de oro profesional — Evita !important !**
 >
 > Agregar `!important` al final de una declaración anula por la fuerza el cálculo natural de la especificidad. Aunque parece una solución rápida para sobrescribir estilos rebeldes, rompe el principio de cascada y hace que el mantenimiento a largo plazo sea una pesadilla. En su lugar, aumenta la especificidad del selector o reordena los archivos CSS.
 
@@ -698,6 +705,9 @@ pasos:
   - texto: "Si dos reglas tuviesen **igual especificidad**, ganaría la que aparece **más tarde** en la hoja de estilos (la cascada). `!important` rompe todo esto: úsalo solo como último recurso."
     resaltar: [msg]
 {{< /animacion >}}
+
+> [!TIP]
+> **¿Tu estilo no se aplica?** Pulsa F12, selecciona el elemento y mira el panel de estilos: las reglas tachadas han perdido frente a otra más específica. Es más rápido que probar con `!important`.
 
 ## 6. Fondos en CSS ( Backgrounds ) {#t-06}
 
@@ -784,7 +794,8 @@ El texto es el medio principal de comunicación en la web. {{< g "css" "CSS" >}}
 - **`line-height`:** Interlineado vertical. Se recomienda valor sin unidad (ej: `1.6`).
 - **`letter-spacing`:** Espaciado horizontal entre letras individuales.
 
-> **Nota: Pauta de accesibilidad WCAG para lectura ergonómica**
+> [!NOTE]
+> **Pauta de accesibilidad WCAG para lectura ergonómica**
 >
 > Para garantizar una óptima legibilidad en pantallas digitales, se recomienda un `line-height` de entre **1.5 y 1.7**, contrastes de color texto/fondo con ratio mínimo de 4.5:1 y una longitud máxima de línea de aproximadamente **65 a 75 caracteres** (`max-width: 65ch;`).
 
@@ -1034,6 +1045,9 @@ pasos:
     resaltar: [msg]
 {{< /animacion >}}
 
+> [!TIP]
+> **Empieza tus hojas de estilo con** `* { box-sizing: border-box; }`. Así el ancho que escribes es el que mide la caja, con el relleno y el borde incluidos.
+
 ## 11. Diseño Visual II: Flotantes, Overflow y Border-Image {#t-11}
 
 Históricamente, la propiedad `float` fue el recurso más utilizado para maquetar columnas en la web antes de la llegada de Flexbox y Grid. Comprender el funcionamiento de los flotantes, las soluciones a su colapso (*clearfix*), el control de desbordamiento (`overflow`) y el uso avanzado de `border-image` es fundamental para dominar la arquitectura visual de {{< g "css" "CSS" >}}.
@@ -1078,6 +1092,7 @@ Al flotar todos los elementos dentro de un contenedor padre, el contenedor "no d
 
 3.  **Uso de Overflow:** Aplicar al contenedor `overflow: hidden;` (aunque puede recortar sombras o menús desplegables).
 
+> [!TIP]
 > **Consejo de arquitectura moderna:**
 >
 > En el desarrollo web profesional de hoy en día, `float` solo se usa para colocar imágenes dentro de párrafos de texto. Para maquetar páginas enteras en columnas o rejillas, se utilizan **CSS Flexbox** o **CSS Grid** (o el sistema Grid de {{< g "bootstrap" "Bootstrap" >}}).
@@ -1351,10 +1366,12 @@ Soporte completo para menú hamburguesa desplegable (`navbar-toggler`), listas c
 
 Mensajes informativos contextuales y {{< g "etiqueta" "etiquetas" >}} numéricas o de estado visualmente atractivas.
 
-> **Consejo:**
->
+> [!TIP]
 > Operación completada con éxito.
 
 Bandeja de entrada
 
 {{< practicaen "ud03-css/ud03-practicas#p-15" "ud03-css/ud03-practicas#p-16" >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego de la UD3](/ud03-css/ud03-juego/): quiz, parejas y caza de errores.

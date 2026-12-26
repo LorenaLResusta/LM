@@ -19,7 +19,8 @@ Boletines de ejercicios y sus soluciones. Cada página indica qué apartados de 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Descarga e instala XAMPP en tu ordenador. Abre el *manager* y pon en marcha Apache y MySQL para comprobar que arrancan satisfactoriamente. Intenta acceder a la página de inicio (típicamente *http://localhost*, si no has tenido que cambiar el puerto por defecto).
 >
@@ -49,7 +50,8 @@ El entorno XAMPP empaqueta Apache, MariaDB/MySQL y el intérprete {{< g "php" "P
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > En la misma carpeta *htdocs/prueba* del ejercicio anterior, crea una página llamada `informacion.php` y, utilizando la instrucción `echo` de PHP que hemos visto en el ejemplo anterior, muestra algo de información sobre tí, generando algunos párrafos con formato HTML: nombre, aficiones, estudios, etc. Prueba a cargar la página (con el servidor Apache en marcha) y comprueba que el contenido se genera con el formato esperado.
 
@@ -76,7 +78,8 @@ La función `phpinfo()` genera una página completa con información exhaustiva 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta llamada **01_elementos_basicos** en tu carpeta de documentos de Apache. En esta carpeta guardarás este ejercicio y los siguientes, ya que serán muchos y así evitamos llenar la carpeta de documentos de demasiadas subcarpetas con ejercicios cortos.
 >
@@ -121,7 +124,8 @@ Declara variables con el prefijo `$`. Calcula la edad restando el año de nacimi
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página en la carpeta de ejercicios llamada **02_area_circulo.php**. En ella, crea una variable `$radio` y ponle el valor 3.5. Según esa variable, calcula en otra variable el área del círculo (PI \* radio<sup>2</sup>, deberás definir la constante PI), y muestra por pantalla el texto “El área del círculo es XX.XX”, donde XX.XX será el resultado de calcular el área.
 
@@ -156,7 +160,8 @@ Para definir constantes globales se utiliza `define('PI', 3.14159)` o la constan
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Copia el código de abajo y crea la página 03_echo.php e intenta predecir qué resultado va a sacar por pantalla cada instrucción cho de este código PHP. Luego podrás comprobar si estabas en lo cierto probándolo en un navegador.
 
@@ -202,7 +207,8 @@ En PHP, cuando se envía un valor booleano a `echo`, el valor `true` se conviert
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **04_prueba_if.php** en la carpeta de ejercicios del tema. Crea en ella dos variables llamadas `$nota1` y `$nota2`, y dales el valor de dos notas de examen cualesquiera (con decimales si quieres). Después, utiliza expresiones *if..else* para determinar qué nota es la mayor de las dos.
 
@@ -240,7 +246,8 @@ La estructura de control `if..else` bifurca el flujo en función de la condició
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Modifica el ejercicio anterior en uno nuevo llamado **05_prueba_if.php** añadiendo una tercera nota `$nota3`, y determinando cuál de las 3 notas es ahora la mayor. Para ello, deberás ayudarte esta vez de la estructura *if..elseif..else*.
 
@@ -281,7 +288,8 @@ Con `elseif` podemos encadenar múltiples condiciones consecutivas. Alternativam
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **06_contador.php** en la carpeta de ejercicios del tema. Utiliza una estructura *for* para contar los números del 1 al 100 (separados por comas), y luego una estructura *while* para contar los números del 10 al 0 (una cuenta atrás, separada por guiones). Al final debe quedarte algo como esto:
 >
@@ -335,7 +343,8 @@ Demuestra el uso clásico de bucles `for ($i = 1; $i <= 100; $i++)` y bucles reg
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Modifica el ejercicio anterior y crea una página llamada 07_contador_intercalar.php añade un encabezado *h1* y párrafos explicativos sobre lo que hace la página, intercalando código HTML y PHP  
 > Por ejemplo, que te quede algo así:
@@ -398,7 +407,8 @@ PHP permite abrir y cerrar etiquetas dentro de un bucle o condicional, dejando e
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta llamada **02_funciones** en tu carpeta de documentos de Apache, y dentro guarda los ejercicios de esta {{< g "sesion" "sesión" >}}. Crea una página llamada **01_saludo_funciones.php**. Crea en ella una función llamada `saludo($n)`, y pon dentro el código para que saque un saludo con el nombre que se le pase como parámetro. Por ejemplo, “Hola, Nacho”. Después, llama a esta función desde el código PHP para que muestre un saludo en la página con el nombre que quieras.
 
@@ -424,7 +434,8 @@ Encapsular lógica recurrente dentro de funciones `function saludo($nombre) { ..
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **02_contador_funciones.php** en la carpeta de ejercicios de la {{< g "sesion" "sesión" >}}. Crea una función llamada `cuenta($a, $b)` que reciba dos parámetros y vaya contando de un número al otro, separando los números por comas. Después, pruébala en el código {{< g "php" "PHP" >}} haciendo que cuente del 10 al 20.
 
@@ -454,7 +465,8 @@ La función acepta el valor límite como parámetro formal, permitiendo invocar 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **03_intercambia.php** en la carpeta de ejercicios. Añade dentro una función llamada `intercambia` que reciba 2 parámetros numéricos por referencia, y lo que haga sea intercambiar sus valores. Es decir, si recibe el parámetro `$a` y el `$b`, debe hacer que `$a` tome el valor de `$b`, y `$b` tome el valor de `$a`.
 
@@ -488,7 +500,8 @@ Al anteponer el ampersand `&` en la declaración de parámetros (`function inter
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **04_descuento.php** en la carpeta de ejercicios. Crea una función llamada `calculaDescuento` que reciba un parámetro `$precio` con el precio de una compra, y un parámetro opcional llamado `$descuento` con el porcentaje de descuento a aplicar. Si no se pone este segundo parámetro, el valor por defecto será 0. La función devolverá con un *return* el precio con el descuento aplicado. Utiliza después la función desde el código PHP para calcular el descuento de un precio de 250 euros con un 10% de descuento, y el de un precio de 85 euros sin indicar descuento.
 
@@ -526,7 +539,8 @@ Los parámetros por defecto (`function calculaPrecio($precio, $descuento = 0.10)
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > A partir del ejercicio anterior divide el código entre dos ficheros, uno llamado **05_funciones.php** donde pondremos todo el código menos la función y el otro **05_funciones.inc** donde pondremos la función. Añade el código necesario para que funcione
 
@@ -580,7 +594,8 @@ Separar bibliotecas de funciones en archivos auxiliares (`.inc` o `.php`) y carg
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **06_manejo_textos.php**. Realiza en ella las siguientes operaciones:
 >
@@ -646,7 +661,8 @@ PHP ofrece funciones nativas potentes para manipulación de strings: `strlen()` 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **07_ahora.php** en tu carpeta de ejercicios. Saca en la página la fecha y hora actuales en un formato como este: *07 Mar 2022 - 21:55:12*
 
@@ -676,7 +692,8 @@ La función `date('d/m/Y H:i:s')` formatea marcas de tiempo UNIX según los espe
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **08_comprueba_hora.php** en tu carpeta de ejercicios. Crea una variable de texto con una hora en ella (por ejemplo, “21:30:12”), y luego procésala para extraer por separado la hora, el minuto y el segundo, y comprobar si es una hora válida. Por ejemplo, la hora anterior sí debería ser válida, pero si ponemos “12:63:11” no debería serlo, porque 63 no es un minuto válido.
 
@@ -716,7 +733,8 @@ Valida que los valores de hora, minuto y segundo se encuentren dentro de los ran
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **09_copia_seguridad.php**. En la misma carpeta, crea un archivo llamado *datos.txt* con tus datos personales en varias líneas (Nombre, Dirección, Teléfono y E-mail, tuyos o inventados). Haz que la página php lea el archivo y lo guarde en otro llamado *copia_datos.txt*, en la misma carpeta.
 
@@ -761,7 +779,8 @@ Operaciones básicas con el sistema de ficheros: `file_exists()` para verificar 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta llamada **03_arrays** donde colocar los ejercicios de esta sección. Define dentro una página llamada **01_tabla_multiplicar.php** en tu carpeta de ejercicios. Crea en ella un array numérico bidimensional donde en cada fila almacenes la tabla de multiplicar de un número del 0 al 9. Para rellenar el array de dos dimensiones debes utlizar un bucle anidado, no lo rellenes a mano. debería quedarte un array como éste (sin sacar nada por pantalla):
 
@@ -799,7 +818,8 @@ Uso de arrays indexados numéricamente para almacenar resultados y generación d
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página llamada **02_coches.php**. Define dentro un array bidimensional mixto donde:
 >
@@ -853,7 +873,8 @@ Estructuración de datos tabulares mediante arrays multidimensionales donde cada
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Haz tres copias del *Ejercicio 9* del tema anterior y las llamas, **03_copia_seguridad_arroba.php**, **03_copia_seguridad_die.php** y **03_copia_seguridad_excepciones.php**. En todas ellas, cambia el nombre del fichero *datos.txt* por uno que no exista en la carpeta (por ejemplo, *aa.txt*), y controla el error que puede producirse en cada caso usando una arroba, la instrucción `die` o las excepciones, para ver cómo se controla en cada caso el error y qué hace la página.
 
@@ -925,7 +946,8 @@ Comparativa de las tres aproximaciones de control de fallos en {{< g "php" "PHP"
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una página en la carpeta de ejercicios llamada **04_curriculum.php** donde, utilizando variables variables, muestres parte de tu currículum (por ejemplo, un párrafo con tus estudios y otro con los idiomas que hablas), tanto en español como en otro idioma que elijas.
 
@@ -964,7 +986,8 @@ Diseño de una ficha de presentación curricular renderizada a partir de un arra
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta llamada **04_formularios** donde colocar los ejercicios de esta {{< g "sesion" "sesión" >}}. Dentro, crea una subcarpeta llamada **01_libros** con dos páginas PHP:
 >
@@ -1031,7 +1054,8 @@ El formulario HTML envía los campos hacia la página de procesamiento mediante 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una subcarpeta llamada **02_departamentos** en tu carpeta de ejercicios. Dentro, crea estas dos páginas PHP:
 >
@@ -1108,7 +1132,8 @@ Procesamiento de menús desplegables `<select>` e inputs numéricos. El script d
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Copia el ejercicio anterior a una carpeta llamada **03_form_depto** Modifica el ejercicio anterior, creando una página más llamada **form_dep2.php** que, en lugar de un formulario con la lista desplegable, muestre al usuario 4 enlaces con los 4 nombres de departamento. Los enlaces deben enviar (todos) a la página presupuesto.php, indicando cuál es el departamento seleccionado, para que obtengamos el mismo resultado que con el formulario anterior.
 
@@ -1151,7 +1176,8 @@ Al nombrar los checkboxes con corchetes en HTML (`name="servicios[]"`), PHP reco
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta y la llamas **04_presupuesto**, crea dentro una página llamada **04_presupuesto.php** que tenga el formulario con la lista desplegable de departamentos, y se llame a sí misma para calcular el presupuesto según lo que se envíe por su propio formulario.
 
@@ -1205,7 +1231,8 @@ Patrón clásico de auto-procesamiento donde la página detecta si ha recibido u
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea en tu carpeta de ejercicios una subcarpeta llamada **05_ficheros**. Dentro, crea un formulario llamado **form_imagen.php** que permita seleccionar un archivo y subirlo a una página llamada **subir_imagen.php**. Además del campo para la imagen, añadiremos un campo de texto para indicar el título de la imagen. En la página *subir_imagen.php* comprobaremos que el fichero subido es una imagen, y si lo es, lo copiaremos a una subcarpeta *imgs* y mostraremos la imagen subida en la misma página *subir_imagen.php*, junto con su título.
 
@@ -1261,7 +1288,8 @@ El formulario requiere obligatoriamente el atributo `enctype="multipart/form-dat
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta llamada **05_redirecciones** donde ubicar los ejercicios de esta {{< g "sesion" "sesión" >}}. Copia en ella la carpeta *01_libros* de la sesión anterior, y modifica la página *result_libros.php* para que, si el texto a buscar que le llega del {{< g "formulario" "formulario" >}} está vacío, o no le han llegado datos del formulario (por ejemplo, porque hemos cargado esta página directamente, sin pasar por el formulario), redirija a la página *form_libros.php* para rellenar los datos.
 >
@@ -1335,7 +1363,8 @@ Si un formulario recibe campos vacíos o peticiones no autorizadas, se envía un
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Copia la carpeta del ejercicio de libros anterior con el nombre 02_libros. Añade en la carpeta un nuevo archivo llamado *cabecera.inc*, con la cabecera de las dos páginas web (el *html*, *head*, algún estilo {{< g "css" "CSS" >}} como color de fondo o tipo de letra, y algún logo en el body que encuentres por Internet relacionado con el mundo de los libros). Después, haz que las otras dos páginas (*form_libros.php* y *result_libros.php*) incluyan la nueva cabecera y quiten las suyas propias, para compartir cabecera.
 
@@ -1427,7 +1456,8 @@ Estructurar la aplicación web separando la barra de navegación, la cabecera HT
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una subcarpeta llamada **03_formulario**. Dentro, crea un formulario llamado **formulario.php** que permita introducir un nombre, un email y subir un fichero con una imagen a la misma página *formulario.php*.
 >
@@ -1554,7 +1584,8 @@ Arquitectura modular completa de un formulario con verificación de campos de te
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta **06_cookies_sesiones** para los ejercicios de esta sesión, y dentro una subcarpeta **01_preferencias** con las siguientes páginas {{< g "php" "PHP" >}}:
 >
@@ -1628,7 +1659,8 @@ Uso de `setcookie('nombre', $valor, time() + 3600*24*30)` para persistir prefere
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta llamada **02_carro** con una página llamada **carro.php** con una lista de enlaces de diferentes artículos y su precio. Por ejemplo:
 >
@@ -1720,7 +1752,8 @@ Toda página que interactúe con sesiones debe iniciar con `session_start()` ant
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta **03_login** en la carpeta de ejercicios. Dentro vamos a crear un pequeño sistema de login y uso de {{< g "sesion" "sesiones" >}}. Crea los siguientes archivos:
 >
@@ -1833,7 +1866,8 @@ El usuario envía sus credenciales; tras comprobar la coincidencia, se almacena 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta 07_ajax para los ejercicios de esta sesión:
 >
@@ -1914,7 +1948,8 @@ El navegador utiliza el objeto {{< g "javascript" "JavaScript" >}} `XMLHttpReque
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Haz una copia del ejercicio anterior en otra carpeta llamada **02_listacompraJSON** y añade estos cambios:
 >
@@ -1987,7 +2022,8 @@ El backend en {{< g "php" "PHP" >}} serializa estructuras de datos con `echo jso
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Haz una copia del ejercicio anterior en otra carpeta llamada **03_listacompraJSONForm** y haz que el fichero **lista_compra.html** tenga ahora, además de lo anterior, un formulario para poder dar de alta nuevos títulos de artículos en la lista de la compra. Cuando enviemos el formulario, desde AJAX crearemos un `FormData` con sus datos y lo enviaremos a otra página **nuevo.php**, que lo añadirá al fichero con la lista de la compra, y redirigirá a **listado.php** para que devuelva la lista actualizada en formato JSON. Al recibir la lista JSON (tras enviar el formulario) se actualizará en *lista_compra.html*. De este modo, la lista se actualizará tanto al pulsar el botón de “Cargar lista” como al enviar el formulario.
 
@@ -2110,7 +2146,8 @@ El cliente intercepta el {{< g "evento" "evento" >}} `submit` del formulario con
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta **08_poo** para los ejercicios de esta sesión. Dentro crea una página llamada **clases.php** con una clase llamada **Persona** que tenga como atributos un DNI, un nombre y un email. Crea un constructor que permita rellenar esos tres atributos, y los *getters* y *setters* correspondientes. Define también un método *Mostrar* para sacar por la página los datos de la persona (en un párrafo, separados por guiones). Define adecuadamente la visibilidad (pública o privada) de cada atributo o método.
 >
@@ -2201,7 +2238,8 @@ Demostración de los principios de Programación Orientada a Objetos: clase base
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una base de datos llamada *videojuegos* con una tabla *videojuegos* como la del ejemplo anterior, usando *phpMyAdmin*.
 
@@ -2249,7 +2287,8 @@ prueba.php
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Crea una carpeta llamada **02_videojuegos** en tu espacio de trabajo XAMPP. Define dentro una página llamada **form_videojuego.php** que simplemente tenga un {{< g "formulario" "formulario" >}} para dar de alta un videojuego en la base de datos (con los campos del título, género y precio, siendo el género un desplegable con varias opciones predefinidas). El formulario se enviará a **insertar_videojuego.php**, que realizará la inserción recogiendo los datos del formulario. Si todo ha ido bien, redirigirá a **index.php**, que mostrará un listado de videojuegos actualizado. Si algo ha ido mal, redirigirá a **error.php** con el mensaje *Error insertando videojuego*.
 
@@ -2385,7 +2424,8 @@ Aplicación web conectada a MySQL con listado general de registros y formulario 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
-> **Nota: Enunciado de la Actividad**
+> [!NOTE]
+> **Enunciado de la Actividad**
 >
 > Copia la carpeta anterior a otra que se llame **03_videojuegos** y modifica el archivo **index.php** del ejercicio anterior para añadir un formulario de búsqueda que permita filtrar videojuegos por precio. Si especificamos un precio, se mostrarán sólo los videojuegos que sean más baratos que el precio indicado.
 

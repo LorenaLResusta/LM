@@ -15,6 +15,7 @@ Aparición histórica de HTML, normalización de navegadores ante el consorcio {
 |---|---|
 | [Teoría](/ud02-html/ud02-teoria/) | Apartados de la unidad |
 | [Prácticas](/ud02-html/ud02-practicas/) | Boletines de ejercicios y soluciones |
+| [Juego](/ud02-html/ud02-juego/) | Quiz, parejas y caza de errores para ganar la medalla de la unidad |
 
 ## Material descargable
 

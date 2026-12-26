@@ -17,6 +17,7 @@ Sintaxis fundamental de XML, estructura jerárquica de elementos, definición de
 |---|---|
 | [Teoría](/ud04-xml/ud04-teoria/) | Apartados de la unidad |
 | [Prácticas](/ud04-xml/ud04-practicas/) | Boletines de ejercicios y soluciones |
+| [Juego](/ud04-xml/ud04-juego/) | Quiz, parejas y caza de errores para ganar la medalla de la unidad |
 
 ## Material descargable
 

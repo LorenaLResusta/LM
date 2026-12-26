@@ -1,0 +1,48 @@
+quiz:
+- q: "¿Dónde se ejecuta el código PHP?"
+  o: ["En el servidor", "En el navegador", "En la base de datos", "En el router"]
+  e: "El navegador solo recibe el HTML resultante: el código PHP nunca se ve."
+  ref: t-01
+- q: "¿Cómo empieza el nombre de una variable en PHP?"
+  o: ["Con $", "Con @", "Con var", "Con #"]
+  e: "Por ejemplo, $nombre. Para unir textos se usa el punto."
+  ref: t-02
+- q: "¿Qué método conviene para enviar una contraseña desde un formulario?"
+  o: ["POST", "GET", "LINK", "SEND"]
+  e: "GET la dejaría a la vista en la dirección y en el historial. Además, hace falta HTTPS."
+  ref: t-05
+- q: "¿Qué diferencia hay entre cookies y sesiones?"
+  o: ["Los datos de sesión se guardan en el servidor y los de la cookie, en el navegador", "Las cookies son más seguras", "Las sesiones duran para siempre", "Son lo mismo"]
+  e: "Por eso lo importante, como quién ha iniciado sesión, va en la sesión."
+  ref: t-07
+- q: "¿Qué función evita que lo escrito por un usuario se ejecute como HTML?"
+  o: ["htmlspecialchars()", "strlen()", "echo()", "trim()"]
+  e: "Protege frente a ataques XSS, que cuelan scripts en la página."
+  ref: t-05
+- q: "¿Qué consigue PDO con `prepare()` y `execute()`?"
+  o: ["Evitar la inyección SQL", "Crear tablas más rápido", "No necesitar contraseña", "Traducir la página"]
+  e: "Los datos viajan separados de la consulta y nunca se interpretan como SQL."
+  ref: t-10
+- q: "¿Qué hay que hacer antes de usar `$_SESSION`?"
+  o: ["Llamar a session_start()", "Crear una cookie a mano", "Conectar a MySQL", "Nada"]
+  e: "Y antes de enviar ningún HTML, porque trabaja con las cabeceras."
+  ref: t-07
+parejas:
+- ["$_POST", "Datos de un formulario enviado con POST"]
+- ["include", "Mete otro fichero en la página"]
+- ["header(\"Location: ...\")", "Redirige a otra página"]
+- ["PDO", "Acceso a bases de datos"]
+- ["AJAX", "Pide datos sin recargar la página"]
+- ["foreach", "Recorre un array"]
+caza:
+  titulo: "Página de saludo"
+  lineas:
+  - ["<html><body>"]
+  - ["<?php"]
+  - ["session_start();", "Debe ir antes de cualquier HTML, en la primera línea del fichero."]
+  - ["if (isset($_POST[\"nombre\"])) {"]
+  - ["    nombre = $_POST[\"nombre\"];", "Falta el $ delante de la variable."]
+  - ["    echo \"<p>Hola, \" . $_POST[\"nombre\"] . \"</p>\";", "Muestra lo que escribe el usuario sin protegerlo: usa htmlspecialchars()."]
+  - ["}"]
+  - ["?>"]
+  - ["</body></html>"]

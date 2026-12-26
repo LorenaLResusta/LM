@@ -1,0 +1,49 @@
+# Misión de la unidad (shortcode mision). En cada pregunta, la PRIMERA opción es la correcta: el juego las baraja.
+# ref = ancla del apartado de teoría que se recomienda repasar si se falla.
+quiz:
+- q: "¿Qué diferencia un fichero de texto de uno binario?"
+  o: ["El de texto se puede leer con cualquier editor", "El binario siempre ocupa menos", "El de texto no usa bits", "El binario no se puede copiar"]
+  e: "Los dos son bits, pero en el de texto cada grupo de bits representa un carácter."
+  ref: sec-texto
+- q: "¿Qué aporta Unicode frente a ASCII?"
+  o: ["Caracteres de todos los idiomas, y también emojis", "Colores en el texto", "Ficheros comprimidos", "Más velocidad"]
+  e: "ASCII solo tiene 128 caracteres y no incluye ni la ñ ni las tildes."
+  ref: sec-texto
+- q: "¿Qué es un lenguaje de marcas?"
+  o: ["Una forma de añadir etiquetas a un texto para dar información sobre él", "Un lenguaje para hacer cálculos", "Un sistema operativo", "Un tipo de base de datos"]
+  e: "Las marcas indican la estructura, el significado o el aspecto del contenido."
+  ref: sec-lenguajes-marcas
+- q: "¿Quién publica los estándares de la web como CSS?"
+  o: ["W3C", "NASA", "Microsoft", "La Unión Europea"]
+  e: "El World Wide Web Consortium, fundado por Tim Berners-Lee en 1994."
+  ref: sec-organizaciones
+- q: "En `<a href=\"index.html\">Inicio</a>`, ¿qué es `href`?"
+  o: ["Un atributo", "Una etiqueta", "El contenido", "Un comentario"]
+  e: "Los atributos dan información extra y se escriben en la etiqueta de apertura."
+  ref: sec-etiquetas
+- q: "¿Para qué se pensó XML?"
+  o: ["Para guardar e intercambiar datos con etiquetas propias", "Para dar color a las webs", "Para programar juegos", "Para sustituir a los navegadores"]
+  e: "En XML inventas tú las etiquetas. En HTML ya están definidas."
+  ref: sec-xml
+- q: "¿Cuál de estos es un fragmento de JSON?"
+  o: ["{\"nombre\": \"Ana\"}", "<nombre>Ana</nombre>", "nombre = Ana;", "# Ana"]
+  e: "JSON usa parejas de clave y valor entre llaves."
+  ref: sec-json
+parejas:
+- ["HTML", "Páginas web"]
+- ["XML", "Datos con etiquetas propias"]
+- ["JSON", "Datos con llaves y claves"]
+- ["LaTeX", "Documentos científicos"]
+- ["ASCII", "Código de 128 caracteres"]
+- ["W3C", "Organización de los estándares web"]
+caza:
+  titulo: "Un XML mal formado"
+  lineas:
+  - ["<?xml version=\"1.0\" encoding=\"UTF-8\"?>"]
+  - ["<biblioteca>"]
+  - ["  <libro isbn=9788401>", "El valor de un atributo siempre va entre comillas."]
+  - ["    <titulo>El Quijote</Titulo>", "XML distingue mayúsculas y minúsculas: el cierre debe ser </titulo>."]
+  - ["    <paginas>863</paginas>"]
+  - ["  </libro>"]
+  - ["</biblioteca>"]
+  - ["<autor>Cervantes</autor>", "Solo puede haber un elemento raíz: todo debe ir dentro de biblioteca."]

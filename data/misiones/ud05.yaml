@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué diferencia hay entre `let` y `const`?"
+  o: ["Con const no se puede reasignar la variable", "const es más rápida", "let es solo para números", "Ninguna"]
+  e: "Usa const por defecto y let solo cuando el valor vaya a cambiar."
+  ref: t-01
+- q: "¿Qué da `\"5\" + 3` en JavaScript?"
+  o: ["\"53\"", "8", "Un error", "\"8\""]
+  e: "Si uno de los dos es un texto, + los une. Convierte antes con Number()."
+  ref: t-01
+- q: "¿Qué da `5 === \"5\"`?"
+  o: ["false", "true", "Un error", "undefined"]
+  e: "=== compara también el tipo. Con == daría true, y por eso se recomienda ===."
+  ref: t-01
+- q: "¿Qué devuelve `[1, 2, 3].map(n => n * 2)`?"
+  o: ["[2, 4, 6]", "12", "[1, 2, 3, 2]", "6"]
+  e: "map crea un array nuevo aplicando la función a cada elemento."
+  ref: t-03
+- q: "¿Qué instrucción busca el elemento con `id=\"menu\"`?"
+  o: ["document.querySelector(\"#menu\")", "document.find(\"menu\")", "window.id(\"menu\")", "document.querySelector(\"menu\")"]
+  e: "querySelector usa selectores CSS: # para id y . para clase. También sirve getElementById(\"menu\")."
+  ref: t-04
+- q: "¿Cómo se reacciona a una pulsación sobre un botón?"
+  o: ["boton.addEventListener(\"click\", funcion)", "boton.onPress(funcion)", "boton.click = funcion()", "while (boton.pulsado)"]
+  e: "Se pasa el nombre de la función sin paréntesis: el navegador la llamará cuando toque."
+  ref: t-05
+- q: "¿Qué hace `event.preventDefault()` en el envío de un formulario?"
+  o: ["Evita que se envíe por su cuenta", "Borra los campos", "Lo envía más rápido", "Lo cifra"]
+  e: "Así puedes validar los datos antes. El servidor debe validarlos igualmente."
+  ref: t-06
+parejas:
+- ["DOM", "Árbol de elementos de la página"]
+- ["push()", "Añade al final de un array"]
+- ["filter()", "Se queda con los que cumplen una condición"]
+- ["textContent", "Texto de un elemento"]
+- ["submit", "Evento de envío de un formulario"]
+- ["console.log()", "Escribe en la consola del navegador"]
+caza:
+  titulo: "Contador de pulsaciones"
+  lineas:
+  - ["const boton = document.querySelector(\"#sumar\");"]
+  - ["const salida = document.querySelector(\"#total\");"]
+  - ["const total = 0;", "total va a cambiar: debe declararse con let."]
+  - ["function sumar() {"]
+  - ["  total = total + 1;"]
+  - ["  salida.textcontent = total;", "Es textContent, con C mayúscula. Así no se vería ningún cambio ni ningún error."]
+  - ["}"]
+  - ["boton.addEventListener(\"click\", sumar());", "Con paréntesis se ejecuta al cargar la página. Debe pasarse sumar, sin paréntesis."]
