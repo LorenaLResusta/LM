@@ -11,6 +11,7 @@ Las hojas de estilo en {{< g "especificidad" "cascada" >}} (*Cascading Style She
 |---|---|
 | [Teoría](/ud03-css/ud03-teoria/) | Apartados de la unidad |
 | [Prácticas](/ud03-css/ud03-practicas/) | Boletines de ejercicios y soluciones |
+| [Juego](/ud03-css/ud03-juego/) | Quiz, parejas y caza de errores para ganar la medalla de la unidad |
 
 ## Material descargable
 

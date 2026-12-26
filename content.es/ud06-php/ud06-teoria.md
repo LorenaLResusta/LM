@@ -102,8 +102,7 @@ En el caso de Windows la apariencia es algo diferente, aunque igualmente funcion
 
 Por defecto, Apache estará escuchando en el puerto 80 (o 443 para conexiones SSL), y MySQL en el 3306. Podemos modificar estos puertos en los respectivos archivos de configuración (“*httpd.conf*” y “*my.cnf*”), dentro de las carpetas de la instalación de XAMPP (la ubicación concreta de estos archivos varía entre versiones y entre sistemas operativos).
 
-> **IMPORTANTE:**
->
+> [!IMPORTANT]
 > : en el caso de Windows, es posible que tengamos que dar permisos de *Control total* al archivo *xampp-control.ini*, que se creará en la carpeta de instalación de XAMPP la primera vez que ejecutemos el *manager*. Esto deberá hacerse para evitar el mensaje de error que puede aparecer al intentar acceder a ese archivo sin permisos por parte de la aplicación.
 
 #### Ubicación de las webs
@@ -212,6 +211,9 @@ pasos:
   - texto: "El navegador solo recibe HTML y lo dibuja. Por eso **no puedes ver el PHP** con «Ver código fuente»: ya se ejecutó."
     resaltar: [nav, msg]
 {{< /animacion >}}
+
+> [!TIP]
+> **¿Página en blanco?** Mientras aprendes, pon `ini_set('display_errors', 1); error_reporting(E_ALL);` al principio del fichero para ver los errores. Quítalo al publicar la web.
 
 ## 2. Elementos Básicos del Lenguaje PHP {#t-02}
 
@@ -1553,8 +1555,7 @@ Crea una carpeta llamada **03_arrays** donde colocar los ejercicios de esta secc
 | 0   | 2   | 4   | 6   | 8   | 10  | 12  | 14  | 16  | 18  | 20  |
 | ... |     |     |     |     |     |     |     |     |     |     |
 
-> **Atención:**
->
+> [!WARNING]
 > Después, recorre la tabla mostrando en la página la tabla de multiplicar de cada número, de forma que te quede algo así:
 
 Terminal / Texto
@@ -1981,8 +1982,7 @@ PHP
 header("Location:login.php");
 ```
 
-> **NOTA:**
->
+> [!NOTE]
 > : es importante recalcar que las redirecciones deben hacerse *antes* de escribir cualquier contenido por el buffer de salida, es decir, antes de generar cualquier tipo de contenido HTML que enviar al navegador.
 
 También podemos añadir algo más de información con la redirección. Por ejemplo, redirigir pasados X segundos, para así mostrar algún mensaje de advertencia en la página, y que el usuario sepa que va a ser redirigido. Para ello se utiliza la cabecera *Refresh*, indicando el tiempo en segundos a esperar, y un atributo *url* con la página a la que redirigir (si no se pone esto, se recarga la misma página pasado ese tiempo, lo que puede ser útil, por ejemplo, para actualizar resultados deportivos). El siguiente código redirige a *index.php* pasados 5 segundos, mostrando un mensaje de redirección.
@@ -2123,6 +2123,9 @@ Si se han rellenado todos los campos, debes mostrar el valor de los campos envia
 ##### Recursos del Tema
 
 [Soluciones de ejercicios](/ud06-php/ud06-practicas/#p-11) [Base de datos (SQL)](https://lorenalresusta.github.io/LM/php/material/ficheros/academia.sql) [Manual MySQL (PDF)](https://lorenalresusta.github.io/LM/php/material/php_jaumeII/35-php-mysql.pdf)
+
+> [!WARNING]
+> **Error típico:** `headers already sent`. Has enviado algo, aunque sea un espacio o una línea vacía antes de `<?php`, y ya no se puede redirigir ni crear la cookie. Las cabeceras siempre van primero.
 
 ## 7. Persistencia de Estado: Cookies y Sesiones en PHP {#t-07}
 
@@ -2737,8 +2740,7 @@ Existen diferentes alternativas para conectar y acceder a bases de datos desde {
 
 Antes de conectar con una base de datos, evidentemente tenemos que tenerla creada y lista. Si utilizamos XAMPP, este paso puede hacerse fácilmente a través de la herramienta **phpMyAdmin** que ya viene instalada. Para usarla, accedemos a su URL predeterminada, que suele ser *http://localhost/phpmyadmin*.
 
-> **NOTA:**
->
+> [!NOTE]
 > : en el *manager* de XAMPP, tendremos que tener en marcha tanto el servidor Apache como el servidor MySQL para poder conectar con *phpMyAdmin*.
 
 <figure>
@@ -2809,8 +2811,7 @@ El objeto *PDO* anterior se construye usando tres parámetros:
 - URL de conexión, donde indicamos el tipo de base de datos que vamos a usar (MySQL, en este caso), dirección del servidor, nombre de la base de datos y codificación. Notar que simplemente cambiando el tipo de base de datos (PostgreSQL, Oracle…) esta misma línea nos va a servir para conectar con distintos SGBD.
 - Usuario y contraseña de acceso
 
-> **NOTA:**
->
+> [!NOTE]
 > : estas líneas de conexión van a resultar muy frecuentes en nuestras aplicaciones si accedemos a la base de datos desde distintas páginas PHP, por lo que convendría definirlas en un archivo *.inc* e incluirlo en las páginas que necesiten esa conexión.
 
 ### 3. Ejecución de instrucciones SQL {#sec09-3}
@@ -2912,4 +2913,10 @@ Copia la carpeta anterior a otra que se llame **03_videojuegos** y modifica el a
 
 [Soluciones de ejercicios](/ud06-php/ud06-practicas/#p-11) [Base de datos (SQL)](https://lorenalresusta.github.io/LM/php/material/ficheros/academia.sql) [Manual MySQL (PDF)](https://lorenalresusta.github.io/LM/php/material/php_jaumeII/35-php-mysql.pdf)
 
+> [!CAUTION]
+> **Nunca unas lo que escribe el usuario a una consulta SQL.** Usa `prepare()` y `execute()` con parámetros. Es la defensa contra la inyección SQL.
+
 {{< practicaen "ud06-php/ud06-practicas#p-11" >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego de la UD6](/ud06-php/ud06-juego/): quiz, parejas y caza de errores.

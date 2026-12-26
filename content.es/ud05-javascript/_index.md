@@ -11,6 +11,7 @@ Temario oficial interactivo de programación en cliente: fundamentos, funciones,
 |---|---|
 | [Teoría](/ud05-javascript/ud05-teoria/) | Apartados de la unidad |
 | [Prácticas](/ud05-javascript/ud05-practicas/) | Boletines de ejercicios y soluciones |
+| [Juego](/ud05-javascript/ud05-juego/) | Quiz, parejas y caza de errores para ganar la medalla de la unidad |
 
 ## Material descargable
 

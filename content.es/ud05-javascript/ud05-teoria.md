@@ -19,11 +19,13 @@ Fundamentos de {{< g "javascript" "JavaScript" >}} en la web, métodos de inclus
 
 Una página web dinámica es aquella que incorpora efectos interactivos como textos que aparecen y desaparecen, animaciones visuales, acciones que se activan al pulsar botones, galerías multimedia y ventanas emergentes con mensajes de aviso al usuario.
 
-> **Nota: Lenguaje Interpretado**
+> [!NOTE]
+> **Lenguaje Interpretado**
 >
 > Técnicamente, JavaScript es un lenguaje de programación **interpretado** en tiempo de ejecución por el motor del navegador (como V8 en Chrome/Edge o SpiderMonkey en Firefox). Por tanto, no es necesario compilar los programas antes de probarlos: se ejecutan de forma inmediata al abrir o refrescar el documento HTML.
 
-> **Nota: Aclaración: JavaScript no es Java**
+> [!NOTE]
+> **Aclaración: JavaScript no es Java**
 >
 > A pesar de su nombre, JavaScript **no guarda ninguna relación directa con el lenguaje de programación Java**. Legalmente, JavaScript es una marca registrada originaria de la empresa Sun Microsystems (actualmente Oracle).
 
@@ -77,7 +79,8 @@ Documento HTML (index.html)
 </html>
 ```
 
-> **Consejo: Ventajas clave**
+> [!TIP]
+> **Ventajas clave**
 >
 > - Simplifica y limpia la estructura del documento HTML.
 > - Permite reutilizar y cachear el mismo archivo JavaScript en todas las páginas de la aplicación.
@@ -114,7 +117,8 @@ Adecuado si el script **únicamente contiene definiciones de funciones** que se 
 
 **Altamente recomendado** si el script contiene instrucciones que necesitan ejecutarse inmediatamente al cargar o si manipula elementos del {{< g "dom" "DOM" >}}. Así se garantiza que todo el HTML ya ha sido renderizado antes de que el script intente buscarlo.
 
-> **Nota: Atributos modernos de carga asíncrona**
+> [!NOTE]
+> **Atributos modernos de carga asíncrona**
 >
 > En HTML5 también disponemos de los atributos `defer` (descarga en segundo plano y ejecuta en orden una vez procesado el DOM) y `async` (descarga y ejecuta inmediatamente sin orden garantizado), colocados dentro de `<script src="..." defer>`.
 
@@ -389,7 +393,8 @@ let doble = parseInt(numeroTexto) * 2;
 alert("El doble es " + doble);
 ```
 
-> **Cuidado: El Valor Especial: NaN (Not a Number)**
+> [!WARNING]
+> **El Valor Especial: NaN (Not a Number)**
 >
 > Si intentamos convertir a número una cadena incompatible o realizamos una operación matemática inválida (como operar con `undefined`), JavaScript produce el valor especial `NaN`.
 >
@@ -531,7 +536,8 @@ if (mostrarMensaje === true) {
 }
 ```
 
-> **Atención: ¡Cuidado!**
+> [!WARNING]
+> **¡Cuidado!**
 >
 > El fallo más recurrente en principiantes es confundir el operador de asignación (`=`) con el de comparación (`==` o `===`).
 
@@ -687,6 +693,9 @@ Cálculo del factorial de un número entero (\$n! = n imes (n-1) imes \dots imes
 
 [Ver PDF Original](https://lorenalresusta.github.io/LM/javascript/material/t1_introduccion.pdf)
 
+> [!TIP]
+> **La consola es tu mejor amiga.** Pulsa F12 y mira la pestaña Consola antes de tocar nada: un error en rojo detiene el resto del script e indica el fichero y la línea.
+
 ## 2. Funciones y Modularidad {#t-02}
 
 Estructuración modular de aplicaciones en {{< g "javascript" "JavaScript" >}}: creación de funciones, paso de argumentos, valores predeterminados en ES6, retornos de datos, ámbito de variables (local vs global), modo estricto, métodos predefinidos (String, Math, Date), funciones anónimas, expresiones lambda (arrow functions) y carga de múltiples archivos externos.
@@ -714,7 +723,8 @@ Para activar este bloque cuando el usuario interactúa (por ejemplo al hacer cli
 <p onclick="sumaVariables()">Haz clic aquí para sumar variables</p>
 ```
 
-> **Nota: Hoisting de funciones**
+> [!NOTE]
+> **Hoisting de funciones**
 >
 > En JavaScript tradicional con declaraciones `function`, el orden en el que se definen las funciones es indiferente: el motor las eleva (hoisting) en la fase de análisis, por lo que pueden invocarse antes o después de la línea donde están declaradas.
 
@@ -736,7 +746,8 @@ Al llamarla, le pasamos los datos concretos que se asignarán en orden a `num1` 
 sumaDatos(3, 5); // Muestra 8
 ```
 
-> **Nota: Nomenclatura Camel Case**
+> [!NOTE]
+> **Nomenclatura Camel Case**
 >
 > En JavaScript es convención estándar que tanto los nombres de funciones como de variables comiencen en minúscula y cada palabra sucesiva inicie en mayúscula (ejemplo: `sumaDatos`, `calcularPrecioTotal`, `nombreUsuario`).
 
@@ -768,7 +779,8 @@ sumaDatos(3, 2); // Resultado: 5 (num2 toma 2)
 sumaDatos(3);    // Resultado: 3 (num2 adopta automáticamente el valor por defecto 0)
 ```
 
-> **Atención: Regla de diseño**
+> [!WARNING]
+> **Regla de diseño**
 >
 > Los parámetros con valores por defecto deben colocarse siempre **al final de la lista** de parámetros, para no alterar la correspondencia de los argumentos obligatorios.
 
@@ -812,7 +824,8 @@ Una variable declarada con `let` o `const` dentro de una función o bloque `{ ..
 
 Una variable declarada en el cuerpo principal del script (fuera de cualquier función) es global y accesible por todas las funciones de la página.
 
-> **Nota: Modo Estricto ('use strict')**
+> [!NOTE]
+> **Modo Estricto ('use strict')**
 >
 > Si en JavaScript estándar asignamos un valor a una variable que nunca fue declarada con `let`, `const` o `var`, el motor crea automáticamente una variable global, lo que provoca fugas de memoria y errores sutiles. Para evitarlo, activamos el modo estricto al inicio del archivo:
 >
@@ -922,7 +935,8 @@ En proyectos grandes es una buena práctica modularizar el código dividiéndolo
 <script src="aplicacion.js"></script>
 ```
 
-> **Atención: Conflicto de nombres**
+> [!WARNING]
+> **Conflicto de nombres**
 >
 > Si dos archivos definen una función con el mismo nombre, **prevalece siempre la del último script cargado** en el documento HTML.
 
@@ -986,7 +1000,8 @@ mixto[0] = 20;          // Modifica el primer elemento
 mixto.push("Buenas");   // Añade un nuevo elemento al final del array
 ```
 
-> **Nota: Posiciones no correlativas y huecos vacíos**
+> [!NOTE]
+> **Posiciones no correlativas y huecos vacíos**
 >
 > Si asignamos un valor a un índice muy superior (por ejemplo `a[10] = "Fin"` en un array vacío), JavaScript crea las posiciones intermedias asignándoles el valor `undefined`.
 
@@ -1016,7 +1031,8 @@ datos2[0] = 10;
 console.log(datos);  // [10, 2, 3, 4] ¡Afectado!
 ```
 
-> **Nota: Clonación real (Shallow Copy)**
+> [!NOTE]
+> **Clonación real (Shallow Copy)**
 >
 > Para crear una copia independiente de un array y evitar mutaciones no deseadas, podemos usar el operador spread de ES6: `let copia = [...datos];` o el método `datos.slice()`.
 
@@ -1451,6 +1467,9 @@ pasos:
     resaltar: [tx]
 {{< /animacion >}}
 
+> [!WARNING]
+> **Error típico:** `Cannot read properties of null`. El script se ejecuta antes de que exista el elemento, o el selector está mal escrito. Carga el script con `defer` y revisa el `#` o el `.`.
+
 ## 5. Gestión de Eventos en JavaScript {#t-05}
 
 Programación reactiva en el cliente: tipos de {{< g "evento" "eventos" >}} (ratón, teclado, {{< g "formulario" "formulario" >}}, carga de ventana), las 4 estrategias de manejadores (atributos inline, funciones HTML, propiedades {{< g "dom" "DOM" >}} y escuchadores addEventListener), el modelo de propagación jerárquica (Bubbling vs Capturing), el objeto event (coordenadas, teclas modificadoras, preventDefault, stopPropagation), la API Drag and Drop y la encapsulación modular con IIFE.
@@ -1660,6 +1679,9 @@ Acordeón de contenidos interactivo: alternar visibilidad (mostrar/ocultar) al p
 
 [Ver PDF Original](https://lorenalresusta.github.io/LM/javascript/material/t5_eventos.pdf)
 
+> [!WARNING]
+> **Error típico:** `addEventListener("click", saludar())`. Con paréntesis, la función se ejecuta al cargar la página. Pásala sin ellos: `saludar`.
+
 ## 6. Validación de Formularios en el Cliente {#t-06}
 
 Control de integridad de datos en el navegador antes del envío al servidor: acceso a controles mediante nombres o ID, comprobación de campos de texto, casillas de verificación (checkbox), grupos de radio y listas desplegables (select), expresiones regulares avanzadas (RegEx), interceptación de envíos con preventDefault, la API nativa Constraint Validation de {{< g "html5" "HTML5" >}} (setCustomValidity, validity object) y feedback visual con pseudo-clases {{< g "css" "CSS" >}} y {{< g "bootstrap" "Bootstrap" >}} 5.
@@ -1670,7 +1692,8 @@ Una de las razones históricas fundamentales que motivaron la creación de {{< g
 
 Al validar en el cliente evitamos enviar peticiones erróneas que sobrecarguen el backend, ahorramos ancho de banda y ofrecemos una respuesta instantánea al usuario sin recargar la página.
 
-> **Nota: Regla de oro de seguridad web**
+> [!NOTE]
+> **Regla de oro de seguridad web**
 >
 > La {{< g "validacion" "validación en el cliente" >}} con JavaScript y HTML5 está orientada a la *experiencia de usuario (UX)*. Sin embargo, un usuario malintencionado puede saltársela fácilmente desactivando JavaScript o enviando peticiones directas vía cURL/Postman. Por tanto, **todo dato debe ser revalidado obligatoriamente en el servidor (backend)** antes de guardarlo en base de datos.
 
@@ -1866,7 +1889,8 @@ if (input.checkValidity()) {
 }
 ```
 
-> **Consejo: Contenedores de feedback de Bootstrap**
+> [!TIP]
+> **Contenedores de feedback de Bootstrap**
 >
 > Junto a cada control podemos situar `<div class="invalid-feedback">Mensaje de error claro</div>` para una experiencia visual limpia, accesible y ergonómica.
 
@@ -1895,3 +1919,6 @@ Integración con HTML5 y Constraint Validation: validación de contraseñas dobl
 [Ver PDF Original](https://lorenalresusta.github.io/LM/javascript/material/t6_formularios.pdf)
 
 {{< practicaen "ud05-javascript/ud05-practicas#p-07" "ud05-javascript/ud05-practicas#p-08" >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego de la UD5](/ud05-javascript/ud05-juego/): quiz, parejas y caza de errores.

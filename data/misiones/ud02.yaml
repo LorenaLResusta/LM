@@ -1,0 +1,51 @@
+quiz:
+- q: "¿Qué etiqueta indica el título principal de la página?"
+  o: ["<h1>", "<title>", "<header>", "<strong>"]
+  e: "title es el nombre de la pestaña; h1, el encabezado principal que se ve en la página."
+  ref: t-03
+- q: "¿Para qué sirve el atributo `alt` de una imagen?"
+  o: ["Describe la imagen a quien no puede verla", "Cambia su tamaño", "La convierte en enlace", "Le pone un marco"]
+  e: "Lo leen los lectores de pantalla y aparece si la imagen no carga."
+  ref: t-06
+- q: "¿Qué enlace lleva a la carpeta superior y abre `index.html`?"
+  o: ["../index.html", "/index.html", "./index.html", "index.html/.."]
+  e: "Los dos puntos seguidos significan «sube una carpeta». Las rutas relativas siguen funcionando al publicar la web."
+  ref: t-05
+- q: "¿Qué lista usarías para los pasos de una receta?"
+  o: ["<ol>", "<ul>", "<dl>", "<table>"]
+  e: "ol es una lista ordenada y numerada. ul se usa cuando el orden no importa."
+  ref: t-07
+- q: "¿Qué hace `colspan=\"2\"` en una celda?"
+  o: ["Ocupa dos columnas", "Ocupa dos filas", "Crea dos tablas", "Duplica el texto"]
+  e: "Para ocupar filas se usa rowspan."
+  ref: t-08
+- q: "¿Qué une un `<label>` con su campo de formulario?"
+  o: ["El for del label igual al id del campo", "Que estén en la misma línea", "El mismo color", "El atributo name del label"]
+  e: "Al pulsar el texto se activa el campo, y el lector de pantalla sabe qué se pide."
+  ref: t-11
+- q: "¿Qué etiqueta es la adecuada para el menú de navegación?"
+  o: ["<nav>", "<div class=\"menu\">", "<menu-web>", "<aside>"]
+  e: "Las etiquetas semánticas explican qué es cada zona de la página, tanto a personas como a buscadores."
+  ref: t-10
+parejas:
+- ["<strong>", "Texto importante"]
+- ["<em>", "Texto con énfasis"]
+- ["<main>", "Contenido principal, uno por página"]
+- ["<iframe>", "Incrusta otra página"]
+- ["<br>", "Salto de línea"]
+- ["target=\"_blank\"", "Abre en una pestaña nueva"]
+caza:
+  titulo: "Una página con fallos"
+  lineas:
+  - ["<!DOCTYPE html>"]
+  - ["<html lang=\"es\">"]
+  - ["<head>"]
+  - ["  <title>Mi cafetería</title>"]
+  - ["  <h1>Bienvenidos</h1>", "h1 es contenido visible: va dentro de body, no de head."]
+  - ["</head>"]
+  - ["<body>"]
+  - ["  <img src=\"cafe.jpg\">", "Falta alt: sin él, una persona ciega no sabe qué hay en la imagen."]
+  - ["  <p>Abrimos <strong>todos los días</p></strong>", "Las etiquetas están mal cerradas: se cierra primero la última que se abrió."]
+  - ["  <a href=\"carta.html\">Ver la carta</a>"]
+  - ["</body>"]
+  - ["</html>"]

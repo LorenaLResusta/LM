@@ -1,1 +1,100 @@
-{"paginas": {}}
+{
+ "paginas": {
+  "ud01-introduccion/ud01-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "GML son tres apellidos",
+    "texto": "El primer lenguaje de marcas de IBM se llamó GML, de Generalized Markup Language. Las letras también son las iniciales de sus autores: Goldfarb, Mosher y Lorie. De GML salió SGML, y de ahí HTML y XML.",
+    "fuente": "Wikipedia · IBM Generalized Markup Language",
+    "url": "https://en.wikipedia.org/wiki/IBM_Generalized_Markup_Language"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un carácter que bloqueaba el iPhone",
+    "texto": "En febrero de 2018, recibir un mensaje con cierto carácter del idioma telugu cerraba las aplicaciones de iPhone y Mac. El sistema no sabía dibujar esa combinación de Unicode. Apple tuvo que publicar una actualización.",
+    "fuente": "MacRumors · Apple releases iOS 11.2.6",
+    "url": "https://www.macrumors.com/2018/02/19/apple-releases-ios-11-2-6/"
+   }
+  ],
+  "ud02-html/ud02-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La primera web sigue publicada",
+    "texto": "El CERN conserva en internet la primera página web, creada por Tim Berners-Lee. Mira su código fuente: ya hay títulos, enlaces y listas como los que escribes tú.",
+    "fuente": "CERN · Restoring the first website",
+    "url": "https://first-website.web.cern.ch"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Pedir una pizza sin ver la pantalla",
+    "texto": "Guillermo Robles, una persona ciega, denunció a Domino's porque su lector de pantalla no podía usar la web para hacer un pedido. En 2019 el Tribunal Supremo de Estados Unidos rechazó el recurso de la empresa y el caso siguió adelante. La accesibilidad también es una obligación legal.",
+    "fuente": "CNBC · Domino's y el Tribunal Supremo",
+    "url": "https://www.cnbc.com/2019/10/07/dominos-supreme-court.html"
+   }
+  ],
+  "ud03-css/ud03-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "CSS empezó como un mensaje de correo",
+    "texto": "Håkon Wium Lie propuso las hojas de estilo en cascada el 10 de octubre de 1994, cuando la web casi no tenía forma de cambiar colores ni letras. La propuesta original todavía se puede leer.",
+    "fuente": "W3C · Cascading HTML style sheets, a proposal",
+    "url": "https://www.w3.org/People/howcome/p/cascade.html"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un mismo HTML, cientos de diseños",
+    "texto": "En 2003 Dave Shea creó CSS Zen Garden: todos sus diseños comparten el mismo HTML y solo cambia el CSS. Convenció a muchos profesionales de separar contenido y aspecto. Ábrelo y prueba varios diseños.",
+    "fuente": "CSS Zen Garden",
+    "url": "https://csszengarden.com/"
+   }
+  ],
+  "ud04-xml/ud04-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Tus trabajos de Word son XML",
+    "texto": "Un fichero .docx es un ZIP con documentos XML dentro. Haz una copia, cambia la extensión a .zip, ábrela y busca word/document.xml: verás tu texto entre etiquetas.",
+    "fuente": "FileFormat · What is a DOCX file?",
+    "url": "https://docs.fileformat.com/word-processing/docx"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "El ataque de los mil millones de risas",
+    "texto": "Un XML de menos de 1 KB puede ocupar casi 3 GB de memoria: define una entidad con «lol» y otras que la repiten diez veces cada una, una dentro de otra. Por eso muchos programas desactivan las DTD en los ficheros que reciben.",
+    "fuente": "Wikipedia · Billion laughs attack",
+    "url": "https://en.wikipedia.org/wiki/Billion_laughs_attack"
+   }
+  ],
+  "ud05-javascript/ud05-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Diez días de mayo de 1995",
+    "texto": "Brendan Eich escribió el prototipo de JavaScript en diez días para el navegador Netscape. Se llamó Mocha y después LiveScript. El nombre final fue marketing: Java estaba de moda, pero son lenguajes distintos.",
+    "fuente": "IEEE Computer Society · JavaScript: designing a language in 10 days",
+    "url": "https://www.computer.org/publications/tech-news/computing-conversations/javascript-designing-a-language-in-10-days"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Once líneas que rompieron internet",
+    "texto": "En marzo de 2016 un programador retiró del repositorio npm su paquete left-pad, que solo añadía espacios a la izquierda de un texto. Miles de proyectos dependían de él, directa o indirectamente, y dejaron de funcionar.",
+    "fuente": "Wikipedia · npm left-pad incident",
+    "url": "https://en.wikipedia.org/wiki/Npm_left-pad_incident"
+   }
+  ],
+  "ud06-php/ud06-teoria.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "PHP nació para un currículum",
+    "texto": "Rasmus Lerdorf creó PHP para saber cuánta gente visitaba su currículum en la web. Las siglas eran Personal Home Page. Hoy significan PHP: Hypertext Preprocessor.",
+    "fuente": "php.net · History of PHP",
+    "url": "https://www.php.net/manual/en/history.php.php"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Alguien intentó colar una puerta trasera en PHP",
+    "texto": "En marzo de 2021 aparecieron dos cambios maliciosos en el código oficial de PHP, firmados con el nombre de sus propios autores. Se detectaron en pocas horas, antes de publicarse, y el proyecto trasladó su código a GitHub.",
+    "fuente": "WeLiveSecurity · Backdoor added to PHP source code",
+    "url": "https://welivesecurity.com/2021/03/30/backdoor-php-source-code-git-server-breach"
+   }
+  ]
+ }
+}

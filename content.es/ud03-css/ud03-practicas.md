@@ -27,7 +27,8 @@ Código CSS / Ejemplo: `ejercicio1.html`
 color: green; font-size: 15pt;
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > El formato se aplica exclusivamente al primer párrafo porque el atributo `style` tiene ámbito estrictamente local en la {{< g "etiqueta" "etiqueta" >}} donde se declara.
 
@@ -46,7 +47,8 @@ p {
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > Todos los párrafos se colorean de rojo con tamaño 8pt excepto el primero, que sigue siendo verde y de 15pt. Esto demuestra que los estilos en línea tienen mayor especificidad y prevalecen sobre las reglas de etiqueta de una hoja interna.
 
@@ -66,7 +68,8 @@ p {
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > A igualdad de especificidad de selector (ambas reglas usan el selector de etiqueta `p`), prevalece la última regla leída por el navegador según el orden del código HTML.
 
@@ -85,7 +88,8 @@ Código CSS / Ejemplo: `ejercicio4.html / ejercicio4.css`
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > El selector de identificador (prefijo `#`) se aplica únicamente al elemento cuyo atributo `id` coincide exactamente. Cada ID debe ser único por documento HTML.
 
@@ -104,7 +108,8 @@ Código CSS / Ejemplo: `ejercicio5.html / ejercicio5.css`
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > Las clases permiten reutilizar el mismo formato en múltiples elementos a lo largo de una página. Como alternativa moderna, `:nth-child(odd)` permite automatizar la selección impar sin alterar el marcado HTML.
 
@@ -123,7 +128,8 @@ a:hover { color: blue; } /* Cursor encima */
 a:active { color: yellow; } /* Al hacer clic */
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > El orden LVHA (Link, Visited, Hover, Active) es imprescindible. Si `:hover` se situara antes de `:visited`, un enlace visitado nunca mostraría el efecto hover al pasar el cursor.
 
@@ -144,7 +150,8 @@ h3::first-letter {
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > Los pseudoelementos (sintaxis estándar CSS3 con doble dos puntos `::`) permiten formatear partes virtuales del texto sin necesidad de añadir etiquetas `<span>` adicionales en el código HTML.
 
@@ -166,7 +173,8 @@ p {
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > Las propiedades de fuente y texto son heredables por defecto. Las propiedades del modelo de caja (`border`, `margin`, `padding`, `background`) no son heredables de forma natural; deben forzarse explícitamente mediante el valor `inherit`.
 
@@ -185,7 +193,8 @@ Código CSS / Ejemplo: `ejercicio9.html / ejercicio9a.css ... ejercicio9d.css`
 /* 9d */ #capa1 { float: left; } #capa2 { clear: both; }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > `clear: both` interrumpe el flujo flotante anterior obligando a la caja a posicionarse verticalmente por debajo de cualquier elemento flotado previo.
 
@@ -209,7 +218,8 @@ Código CSS / Ejemplo: `ejercicio10.txt`
 .footer { clear: both; }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > En la maquetación clásica basada en flotantes, el pie de página siempre debe incluir `clear: both;` para evitar colapsar con las columnas flotantes superiores.
 
@@ -230,7 +240,8 @@ Código CSS / Ejemplo: `ejercicio11.html / ejercicio11.css`
 </div>
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > El uso de un contenedor central centrado horizontalmente con `margin: 0 auto;` proporciona una lectura óptima y un diseño ordenado.
 
@@ -252,7 +263,8 @@ Código CSS / Ejemplo: `ejercicio12.html / ejercicio12.css`
 </nav>
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > Los menús horizontales y verticales se construyen semánticamente a partir de listas desordenadas eliminando la viñeta con `list-style: none;` y transformando los enlaces en bloques con `display: block;`.
 
@@ -271,7 +283,8 @@ Código CSS / Ejemplo: `13_adaptativo.html / 13_adaptativo.css`
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > La directiva `@media (min-width: ...)` sigue la filosofía *mobile-first*: se define primero el diseño fluido para móviles y se añaden capas de complejidad según aumenta el ancho de la pantalla.
 
@@ -296,7 +309,8 @@ Código CSS / Ejemplo: `14_media_queries_grid.html`
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > CSS Grid permite controlar filas y columnas de manera bidimensional y reordenar áreas visuales con `grid-template-areas` sin tocar el marcado HTML.
 
@@ -325,7 +339,8 @@ Código CSS / Ejemplo: `15_flexbox.html`
 }
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > Flexbox es ideal para layouts unidimensionales donde los elementos deben encogerse, crecer y saltar de línea automáticamente según el espacio libre.
 
@@ -353,7 +368,8 @@ Código CSS / Ejemplo: `16_bootstrap.html`
 </div>
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > El sistema de 12 columnas de Bootstrap es aditivo y móvil-primero. Si omites el breakpoint \`xs\`, \`col-12\` es el comportamiento predeterminado implícito.
 
@@ -378,7 +394,8 @@ Código CSS / Ejemplo: `17_bootstrap_formularios.html`
 </div>
 ```
 
-> **Nota: Punto clave didáctico**
+> [!NOTE]
+> **Punto clave didáctico**
 >
 > Las clases de formulario de Bootstrap normalizan el tamaño de fuente, alturas de línea, esquinas redondeadas y el resaltado activo de foco (`focus-ring`) en todos los navegadores.
 

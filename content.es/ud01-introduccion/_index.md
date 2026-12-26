@@ -10,6 +10,7 @@ Codificación de la información (datos binarios, ASCII y {{< g "unicode" "Unico
 | Página | Contenido |
 |---|---|
 | [Teoría](/ud01-introduccion/ud01-teoria/) | Apartados de la unidad |
+| [Juego](/ud01-introduccion/ud01-juego/) | Quiz, parejas y caza de errores para ganar la medalla de la unidad |
 
 ## Material descargable
 

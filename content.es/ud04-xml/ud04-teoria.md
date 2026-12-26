@@ -19,6 +19,9 @@ Estructura de reglas {{< g "dtd" "DTD" >}}, declaración de elementos simples y 
 
 [Abrir el PDF en una pestaña nueva](https://lorenalresusta.github.io/LM/xml/ficheros/tema02_xml_dtd.pdf)
 
+> [!TIP]
+> **Para recordar los símbolos:** `?` es la duda (quizá uno), `+` es sumar (al menos uno) y `*` lo admite todo (cero o los que sean). Son los mismos que en las expresiones regulares.
+
 ## 2. Consultas XPath {#t-02}
 
 ### Tema 3: Consultas XPath
@@ -29,4 +32,10 @@ Navegación de árboles XML, sintaxis de expresiones, selección de nodos y atri
 
 [Abrir el PDF en una pestaña nueva](https://lorenalresusta.github.io/LM/xml/ficheros/tema03_xml_xpath.pdf)
 
+> [!TIP]
+> **Construye la consulta por partes.** Prueba primero `//libro`, después `//libro[precio > 20]` y al final `//libro[precio > 20]/titulo`. Si en un paso no sale nada, ya sabes dónde está el fallo.
+
 {{< practicaen "ud04-xml/ud04-practicas#p-03" >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego de la UD4](/ud04-xml/ud04-juego/): quiz, parejas y caza de errores.

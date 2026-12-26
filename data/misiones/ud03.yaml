@@ -1,0 +1,50 @@
+quiz:
+- q: "¿Cómo se selecciona en CSS un elemento con `class=\"aviso\"`?"
+  o: [".aviso", "#aviso", "aviso", "*aviso"]
+  e: "El punto es para clases y la almohadilla, para id."
+  ref: t-03
+- q: "Dos reglas dan color a un párrafo: `p` y `#intro`. ¿Cuál gana?"
+  o: ["#intro, porque es más específica", "p, porque va primero", "La última siempre", "Ninguna"]
+  e: "La especificidad manda: id > clase > etiqueta. Si empatan, gana la última."
+  ref: t-05
+- q: "¿Qué espacio queda entre el borde y el contenido?"
+  o: ["padding", "margin", "border", "gap"]
+  e: "padding va por dentro del borde y margin, por fuera."
+  ref: t-10
+- q: "Una caja tiene `width: 200px; padding: 20px;` y `box-sizing: content-box`. ¿Cuánto mide de ancho?"
+  o: ["240px", "200px", "220px", "180px"]
+  e: "Se suma el relleno de los dos lados. Con box-sizing: border-box mediría 200px en total."
+  ref: t-10
+- q: "¿Qué selecciona `nav a`?"
+  o: ["Los enlaces que están dentro de nav", "Los nav que están dentro de un enlace", "Todos los enlaces y todos los nav", "Solo el primer enlace"]
+  e: "El espacio significa «dentro de». La coma serviría para seleccionar los dos."
+  ref: t-04
+- q: "¿Para qué sirve `@media (max-width: 600px)`?"
+  o: ["Para aplicar estilos solo en pantallas estrechas", "Para poner vídeos", "Para limitar el tamaño de las imágenes", "Para imprimir"]
+  e: "Es la base del diseño adaptativo."
+  ref: t-13
+- q: "¿Qué forma de aplicar CSS permite cambiar toda una web desde un único sitio?"
+  o: ["Un fichero externo enlazado con link", "El atributo style", "Una etiqueta style en cada página", "La etiqueta font"]
+  e: "Todas las páginas comparten el mismo fichero y el navegador lo guarda en caché."
+  ref: t-01
+parejas:
+- ["margin", "Espacio por fuera del borde"]
+- ["position: fixed", "Se queda fijo al hacer scroll"]
+- [":hover", "Cuando el ratón pasa por encima"]
+- ["em", "Unidad relativa al tamaño de letra"]
+- ["!important", "Se salta la especificidad; mejor evitarlo"]
+- ["Bootstrap", "Colección de estilos ya preparados"]
+caza:
+  titulo: "Hoja de estilos con errores"
+  lineas:
+  - ["body {"]
+  - ["  font-family: Arial, sans-serif;"]
+  - ["  color: 333333;", "A los colores hexadecimales les hace falta la almohadilla: #333333."]
+  - ["}"]
+  - [".menu {"]
+  - ["  background-color: navy", "Falta el punto y coma final: el navegador ignora esta línea y la siguiente."]
+  - ["  padding: 10px;"]
+  - ["}"]
+  - ["#menu a {", "menu es una clase, no un id: debe ser .menu a."]
+  - ["  color: white;"]
+  - ["}"]

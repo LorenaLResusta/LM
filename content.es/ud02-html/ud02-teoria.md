@@ -25,7 +25,8 @@ Para facilitar el mantenimiento, la claridad de las rutas relativas y la escalab
 
 Figura 1.1: Esquema jerárquico estándar para proyectos web en el aula.
 
-> **Atención: Regla de entrega para el curso**
+> [!WARNING]
+> **Regla de entrega para el curso**
 >
 > **Todas las prácticas y proyectos del módulo** deberán ajustarse estrictamente a este esquema de carpetas para garantizar que los enlaces relativos funcionen tanto en local como en los servidores de evaluación y en GitHub Pages.
 
@@ -41,9 +42,14 @@ La inmensa mayoría de elementos en HTML se componen de:
 - **Contenido:** El texto, imagen u otros elementos secundarios que van dentro.
 - **Etiqueta de cierre:** Idéntica a la de apertura pero precedida de una barra inclinada: `</p>`.
 
-\<p class="destacado"\> Aprender HTML semántico es el primer paso. \</p\> ↖ Etiqueta de apertura + Atributo Contenido del elemento Etiqueta de cierre ↗
+```html
+<p class="destacado">Aprender HTML semántico es el primer paso.</p>
+```
 
-> **Nota: Elementos vacíos (Void Elements)**
+En este ejemplo, `<p class="destacado">` es la etiqueta de apertura con un atributo, el texto es el contenido y `</p>` es la etiqueta de cierre.
+
+> [!NOTE]
+> **Elementos vacíos (Void Elements)**
 >
 > Algunas etiquetas no tienen contenido textual ni etiqueta de cierre independiente. Se denominan elementos vacíos o auto-cerrados. Ejemplos habituales: `<meta>`, `<link>`, `<img>`, `<br>`, `<hr>` y `<input>`. En el estándar actual no es necesario añadirles la barra final de cierre (como `/>` de XHTML), aunque sigue siendo válida.
 
@@ -105,7 +111,8 @@ Los atributos proporcionan información adicional a las etiquetas y siempre se d
 
 Antiguamente, cuando se utilizaban codificaciones limitadas como ASCII o ISO-8859-1, era obligatorio sustituir las letras con acento por códigos especiales (por ejemplo, escribir `&aacute;` para la *á* o `&ntilde;` para la *ñ*).
 
-> **Consejo: Buenas prácticas con {{< g "unicode" "UTF-8" >}}**
+> [!TIP]
+> **Buenas prácticas con {{< g "unicode" "UTF-8" >}}**
 >
 > Al declarar `<meta charset="UTF-8">` y guardar tu archivo en formato UTF-8 (el valor por defecto en editores modernos como VS Code), **puedes y debes escribir las tildes, eñes, diéresis y emojis directamente con tu teclado**. El código resulta mucho más limpio, fácil de leer y editar.
 
@@ -151,6 +158,9 @@ El consorcio W3C mantiene el servicio gratuito **Nu Html Checker** en <https://v
 Permite validar páginas introduciendo su dirección URL, subiendo el archivo o pegando el código fuente directamente. Un documento bien validado garantiza máxima compatibilidad, accesibilidad y rendimiento.
 
 ![HTML Válido W3C](https://lorenalresusta.github.io/LM/html/imagenes/validhtml.png)
+
+> [!TIP]
+> **No memorices la plantilla.** En VS Code escribe `!` en un fichero `.html` vacío y pulsa Tab: aparece entera. Dedica el esfuerzo a entender para qué sirve cada línea.
 
 ## 3. Estructura del Texto y Flujo de Documento {#t-03}
 
@@ -226,7 +236,8 @@ function saludar(nombre) {
 
 La etiqueta `<br>` (*break*) introduce un salto de línea sin iniciar un nuevo párrafo.
 
-> **Atención: Regla de oro: ¿Cuándo usar y cuándo NO usar \<br\>?**
+> [!WARNING]
+> **Regla de oro: ¿Cuándo usar y cuándo NO usar \<br\>?**
 >
 > **Uso correcto:** En contenidos donde el salto de línea es intrínseco al texto y no representa un párrafo independiente, como estrofas poéticas o direcciones postales.  
 > **Uso incorrecto:** **Nunca utilices múltiples \<br\>\<br\> para crear separación o margen entre elementos.** El espaciado visual es competencia exclusiva de CSS (márgenes y paddings).
@@ -298,13 +309,17 @@ Aunque visualmente ambos elementos ponen el texto en negrita por defecto en la m
 
 Indica que el texto tiene una **importancia seria, urgencia o gravedad**. Los lectores de pantalla para personas con discapacidad visual cambian el tono de voz para remarcar esta advertencia.
 
-\<p\>\<strong\>Atención:\</strong\> Guarde su trabajo.\</p\>
+```html
+<p><strong>Atención:</strong> Guarde su trabajo.</p>
+```
 
 #### \<b\> (Resalte estilístico)
 
 Llama la atención visual sobre una palabra clave o nombre propio **sin conferirle mayor importancia semántica**. No altera el tono de los lectores de pantalla.
 
-\<p\>El nuevo modelo \<b\>Aero-X\</b\> ya está disponible.\</p\>
+```html
+<p>El nuevo modelo <b>Aero-X</b> ya está disponible.</p>
+```
 
 ### 2. Cursiva y Énfasis: `<em>` vs `<i>`
 
@@ -314,13 +329,17 @@ De igual manera, la cursiva o itálica tiene dos dimensiones en HTML5:
 
 Representa un **énfasis vocal que altera el significado** de una oración según la palabra destacada:
 
-\<p\>Yo \<em\>no\</em\> dije que vinieras hoy.\</p\>
+```html
+<p>Yo <em>no</em> dije que vinieras hoy.</p>
+```
 
 #### \<i\> (Voz o tono alternativo)
 
 Aplica cursiva a expresiones en **idiomas extranjeros** (*ad hoc*, *software*), términos técnicos, pensamientos de personajes o nombres científicos (*Homo sapiens*).
 
-\<p\>El término \<i\>online\</i\> es de uso común.\</p\>
+```html
+<p>El término <i>online</i> es de uso común.</p>
+```
 
 ### 3. Resaltado, correcciones y letra pequeña
 
@@ -397,15 +416,21 @@ En {{< g "html5" "HTML5" >}}, el elemento `<a>` puede envolver no solo texto, si
 
 Apuntan a un recurso independiente en Internet. Incluyen siempre el protocolo seguro (`https://`), el dominio y la ruta completa:
 
-\<a href="https://developer.mozilla.org/es/"\>MDN Web Docs\</a\>
+```html
+<a href="https://developer.mozilla.org/es/">MDN Web Docs</a>
+```
 
 #### Rutas Relativas (Navegación Interna)
 
 Apuntan a archivos dentro de nuestro propio sitio web tomando como referencia la posición del documento actual:
 
-\<a href="contacto.html"\>Misma carpeta\</a\>\<br\> \<a href="../index.html"\>Carpeta superior\</a\>
+```html
+<a href="contacto.html">Misma carpeta</a><br>
+<a href="../index.html">Carpeta superior</a>
+```
 
-> **Cuidado: ¡Error grave de principiante: Rutas locales de disco!**
+> [!WARNING]
+> **¡Error grave de principiante: Rutas locales de disco!**
 >
 > **Nunca utilices rutas de disco local** como `C:\Users\alumno\pagina.html` o `file:///home/...`. Esos enlaces solo funcionarán en tu ordenador personal y **fallarán inmediatamente** al subir la web a un servidor o a GitHub Pages. Usa siempre rutas relativas limpias.
 
@@ -421,7 +446,9 @@ El atributo `target` define dónde debe abrirse el documento de destino:
 Al utilizar `target="_blank"` hacia páginas externas, la página abierta adquiere acceso al objeto `window.opener` de tu pestaña, pudiendo redirigir a tus usuarios a sitios fraudulentos de phishing.  
 **Solución obligatoria:** Añade siempre `rel="noopener noreferrer"`:
 
-\<a href="https://sitioexterno.com" target="\_blank" rel="noopener noreferrer"\>Enlace seguro\</a\>
+```html
+<a href="https://sitioexterno.com" target="_blank" rel="noopener noreferrer">Enlace seguro</a>
+```
 
 ### 4. Anclas internas y navegación por identificador (`id`)
 
@@ -443,7 +470,8 @@ En el atributo `href`, escribe el carácter `#` seguido del ID:
 <a href="#seccion-contacto">Ir a Contacto</a>
 ```
 
-> **Nota: Nota: El viejo \<a name\> está obsoleto**
+> [!NOTE]
+> **Nota: El viejo \<a name\> está obsoleto**
 >
 > En HTML 4 era necesario escribir {{< g "etiqueta" "etiquetas" >}} vacías como `<a name="ancla"></a>`. En HTML5, **cualquier elemento de la página** (un `<h2>`, `<section>` o `<article>`) con un `id` es automáticamente un ancla accesible.
 
@@ -477,6 +505,9 @@ Construcción de un árbol de navegación enlazando documentos externos e intern
 Maquetación de un índice de contenidos que salte a secciones identificadas por ID.
 
 [Ir al Ejercicio 4 →](/ud02-html/ud02-practicas/)
+
+> [!WARNING]
+> **Error típico:** «en mi ordenador se ve y en internet no». Casi siempre es por las mayúsculas: Windows no distingue `Foto.JPG` de `foto.jpg`, pero el servidor sí. Usa siempre minúsculas y sin espacios.
 
 ## 6. Imágenes en la Web {#t-06}
 
@@ -557,7 +588,8 @@ Antiguamente, muchas personas utilizaban `width` y `height` de forma errónea pa
 
 En el desarrollo web moderno, declarar **los atributos `width` y `height` con el tamaño original o relación de aspecto de la imagen** permite que el navegador calcule el espacio necesario *antes* de que el archivo termine de descargarse.
 
-> **Nota: Adiós al Cumulative Layout Shift (CLS)**
+> [!NOTE]
+> **Adiós al Cumulative Layout Shift (CLS)**
 >
 > Sin las dimensiones declaradas, el texto de la página se coloca arriba y luego pega un "salto brusco" hacia abajo cuando la imagen aparece de golpe, estropeando la experiencia del usuario.
 
@@ -594,7 +626,8 @@ Para convertir una imagen en un enlace interactivo, se introduce la etiqueta `<i
 </a>
 ```
 
-> **Nota: Accesibilidad en imágenes-enlace**
+> [!NOTE]
+> **Accesibilidad en imágenes-enlace**
 >
 > Dado que el enlace no tiene texto visible, el contenido del atributo `alt` de la imagen se convierte en el *nombre accesible* del enlace. Debe describir la acción o destino (p. ej. *"Ir al portal del IES San Vicente"* en lugar de simplemente *"logotipo"*).
 
@@ -689,7 +722,8 @@ Un **mapa de imágenes** permite definir diferentes zonas geométricas activas (
 </map>
 ```
 
-> **Atención: Consideración profesional contemporánea**
+> [!WARNING]
+> **Consideración profesional contemporánea**
 >
 > Los mapas de imágenes tradicionales con `<map>` y coordenadas fijas en píxeles fueron concebidos para pantallas de escritorio estáticas. En el diseño web {{< g "responsive" "responsive" >}} moderno, al encogerse una imagen para adaptarse a una pantalla móvil, las coordenadas fijas dejan de encajar con el gráfico. Por ello, en proyectos actuales se suelen utilizar **gráficos vectoriales interactivos SVG** o capas CSS posicionadas en porcentaje.
 
@@ -741,7 +775,8 @@ Se define con la {{< g "etiqueta" "etiqueta" >}} contenedora `<ul>` y cada eleme
 - CSS3 (Hojas de Estilo)
 - {{< g "javascript" "JavaScript" >}} (Interactividad)
 
-> **Nota: Listas en Menús de Navegación**
+> [!NOTE]
+> **Listas en Menús de Navegación**
 >
 > La inmensa mayoría de barras de navegación en la web (incluidas las de {{< g "bootstrap" "Bootstrap" >}} y los menús accesibles para lectores de pantalla) se construyen internamente como una lista `<ul>` dentro de un contenedor `<nav>`. Los estilos visuales (ocultar viñetas, colocar en horizontal o añadir espaciado) se aplican mediante {{< g "css" "CSS" >}} con `list-style: none` y `display: flex`.
 
@@ -846,7 +881,8 @@ Una lista ordenada (*ordered list*) se emplea cuando el **orden de los elementos
 
 Para crear una sublista o lista jerárquica de varios niveles, es obligatorio seguir una **regla sintáctica estricta**:
 
-> **Atención: Regla de oro**
+> [!WARNING]
+> **Regla de oro**
 >
 > Una sublista (sea `<ul>` o `<ol>`) debe anidarse siempre **DENTRO de una etiqueta `<li>` padre**, antes de su etiqueta de cierre `</li>`. Colocar una sublista directamente entre dos `<li>` o como hija directa de otra lista es un error de validación HTML.
 
@@ -934,7 +970,8 @@ Creación de un catálogo o glosario de términos con sangrías y pares de conce
 
 Estructura semántica con `<table>`, `<caption>`, `<thead>`, `<tbody>`, `<tfoot>`, encabezados accesibles con `scope`, combinación de celdas (`colspan` y `rowspan`) y diseño responsivo.
 
-> **Cuidado: Regla de Oro: Las tablas son SOLO para Datos Tabulares**
+> [!WARNING]
+> **Regla de Oro: Las tablas son SOLO para Datos Tabulares**
 >
 > En los primeros años de la web (HTML 3.2 y HTML 4), se abusaba de tablas invisibles para colocar columnas, menús y maquetar la interfaz gráfica de los sitios web. **En el desarrollo web moderno, esto es una mala práctica severa.** La maquetación estructural debe realizarse exclusivamente con {{< g "css" "CSS" >}} (Grid y Flexbox). El elemento `<table>` debe reservarse únicamente para información estructurada en filas y columnas bidimensionales (horarios, calendarios, tablas de precios, estadísticas, inventarios).
 
@@ -1135,7 +1172,8 @@ Para combinar celdas contiguas se utilizan los atributos **`colspan`** y **`rows
 
 Hace que una celda se expanda **horizontalmente** abarcando *n* columnas contiguas a su derecha.
 
-> **Atención: ¡Importante!**
+> [!WARNING]
+> **¡Importante!**
 >
 > Las celdas absorbidas por la fusión deben **eliminarse del código HTML** de esa misma fila para que no se descuadre la tabla.
 
@@ -1143,7 +1181,8 @@ Hace que una celda se expanda **horizontalmente** abarcando *n* columnas contigu
 
 Hace que una celda se expanda **verticalmente** abarcando *n* filas contiguas hacia abajo.
 
-> **Atención: ¡Importante!**
+> [!WARNING]
+> **¡Importante!**
 >
 > En las filas siguientes situadas debajo, debes **omitir la celda** ocupada por el `rowspan` para evitar desbordar el número de columnas.
 
@@ -1256,7 +1295,8 @@ En las décadas de 1990 y principios de 2000 (HTML 4.01), existían dos formas d
 1.  **Conjuntos de marcos (`<frameset>`, `<frame>`, `<noframes>`):** Dividían la ventana completa del navegador en paneles estáticos independientes sustituyendo al elemento `<body>`.
 2.  **Marcos en línea (`<iframe>` - *inline frames*):** Permiten incrustar un documento web secundario dentro del flujo normal de una página con su propio `<body>`.
 
-> **Cuidado: Erradicación total de \<frameset\> en {{< g "html5" "HTML5" >}}**
+> [!WARNING]
+> **Erradicación total de \<frameset\> en {{< g "html5" "HTML5" >}}**
 >
 > La especificación moderna de HTML5 **eliminó por completo los elementos `<frameset>` y `<frame>`**. Se consideraron una de las peores tecnologías de la historia web debido a que:
 >
@@ -1521,7 +1561,8 @@ Creación de la plantilla base de capas aplicando bordes visuales y márgenes me
 
 #### 4. La Revolución Semántica de HTML5: Superando la "Divitis"
 
-> **Nota: El problema de la "Divitis" (Div Soup)**
+> [!NOTE]
+> **El problema de la "Divitis" (Div Soup)**
 >
 > En páginas construidas solo con `<div>`, el navegador, Google y los lectores de pantalla veían un documento plano sin significado. Cada desarrollador nombraba sus capas como quería (`id="cabecera"`, `id="header"`, `id="top"`, `id="banner"`). Para resolver esta anarquía, **HTML5 introdujo etiquetas semánticas con significado estandarizado universal**.
 
@@ -1644,6 +1685,7 @@ Al enviarse, el navegador empaqueta la información en pares **`nombre=valor`** 
 </tbody>
 </table>
 
+> [!NOTE]
 > **Nota sobre action="mailto:..." :**
 >
 > En apuntes antiguos se enseñaba a enviar formularios directamente por correo con `mailto:`. En la web actual esto es obsoleto y desaconsejado: falla en casi todos los navegadores modernos y teléfonos móviles si no hay un cliente de correo de escritorio local configurado. Los formularios siempre se procesan mediante un script de servidor o servicio API.
@@ -1791,6 +1833,9 @@ Creación de un formulario de contacto con restricciones de tamaño, límites de
 
 [Ver Ejercicio 22](/ud02-html/ud02-practicas/)
 
+> [!TIP]
+> **Comprueba tu formulario sin ratón.** Recórrelo solo con el tabulador. Si te pierdes o no sabes qué pide un campo, a una persona que usa lector de pantalla le pasará lo mismo.
+
 ## 12. Extras: Multimedia y Componentes HTML5 {#t-12}
 
 ### 12. Extras: Multimedia Nativa y Componentes HTML5
@@ -1799,7 +1844,8 @@ Vídeo (`<video>`) y audio (`<audio>`) nativos sin plugins, subtítulos con `<tr
 
 #### 1. Multimedia Nativa en HTML5: \<video\> y \<audio\>
 
-> **Nota: El fin de Adobe Flash y los plugins propietarios**
+> [!NOTE]
+> **El fin de Adobe Flash y los plugins propietarios**
 >
 > Antiguamente, para reproducir vídeo o música en una web era obligatorio instalar extensiones de terceros como Adobe Flash Player, QuickTime o Silverlight. Esto provocaba constantes agujeros de seguridad, alto consumo de batería y caídas del navegador. **Adobe Flash quedó oficialmente extinto en 2020.** En la actualidad, **{{< g "html5" "HTML5" >}} reproduce vídeo y sonido de forma 100% nativa** mediante los elementos estándar `<video>` y `<audio>`.
 
@@ -1912,7 +1958,8 @@ Permite indicar al navegador que espere un determinado número de segundos y car
 <meta http-equiv="refresh" content="10;url=https://www.iessanvicente.com">
 ```
 
-> **Atención: Recomendación WCAG de Accesibilidad**
+> [!WARNING]
+> **Recomendación WCAG de Accesibilidad**
 >
 > Los lectores de pantalla y usuarios con dificultades de lectura pueden desorientarse si la página salta de golpe. Si se usa una redirección por metaetiqueta, siempre se debe conceder un tiempo prudencial (al menos 10 segundos) e incluir un enlace visible manual en el texto de la página por si la redirección falla.
 
@@ -2019,7 +2066,8 @@ En 2004, ingenieros de **Apple, Mozilla y Opera** crearon el **WHATWG** (*Web Hy
 
 Este proyecto se convirtió en la base de {{< g "html5" "HTML5" >}}.
 
-> **Consejo: La Unificación: WHATWG HTML Living Standard (2019 - Presente)**
+> [!TIP]
+> **La Unificación: WHATWG HTML Living Standard (2019 - Presente)**
 >
 > En mayo de 2019, el consorcio W3C y el WHATWG firmaron un acuerdo definitivo: el W3C reconoció al WHATWG como el organismo rector y unificó sus esfuerzos bajo un único estándar continuo: el **WHATWG HTML Living Standard**. Ya no existen versiones estáticas fijas (no habrá un "HTML6"); HTML es ahora una especificación viva que evoluciona de manera fluida y consensuada entre todos los navegadores.
 
@@ -2085,6 +2133,9 @@ El servicio oficial Nu Html Checker para auditar la validez sintáctica de tus d
 [Abrir Validador W3C](https://validator.w3.org/nu/)
 
 {{< practicaen "ud02-html/ud02-practicas#p-14" "ud02-html/ud02-practicas#p-15" >}}
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego de la UD2](/ud02-html/ud02-juego/): quiz, parejas y caza de errores.
 
 ## 16. Bibliografía y Enlaces de Referencia {#t-16}
 

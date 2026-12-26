@@ -29,6 +29,7 @@ Consultas preparadas, prevención de inyecciones SQL (SQLi) y operaciones CRUD c
 |---|---|
 | [Teoría](/ud06-php/ud06-teoria/) | Apartados de la unidad |
 | [Prácticas](/ud06-php/ud06-practicas/) | Boletines de ejercicios y soluciones |
+| [Juego](/ud06-php/ud06-juego/) | Quiz, parejas y caza de errores para ganar la medalla de la unidad |
 
 ## Material descargable
 

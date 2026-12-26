@@ -19,7 +19,8 @@ La forma de codificar ese tipo de datos a su forma binaria es muy variable. Por 
 
 En cualquier caso, sea cual sea la información que estamos codificando en binario, para poder acceder a dicha información el ordenador necesita el software que sepa cómo decodificar la misma, es decir, saber qué significa cada dígito binario para traducirlo a una forma más humana. Eso solo es posible utilizando el mismo software con el que se codificó o bien otro software capaz de entender la información codificada.
 
-> **Nota: Ideas clave**
+> [!NOTE]
+> **Ideas clave**
 >
 > - En un ordenador toda la información está en binario.
 > - Existen muchas codificaciones posibles para las imágenes (RGB) y otros archivos.
@@ -38,7 +39,7 @@ El problema de la codificación de texto que hacía incompatibles los documentos
 El código ASCII es el siguiente:
 
 <figure>
-<img src="../introduccion/img/tabla_ascii.png" alt="Tabla de caracteres ASCII de control e imprimibles" />
+<img src="../../introduccion/img/tabla_ascii.png" alt="Tabla de caracteres ASCII de control e imprimibles" />
 <figcaption>Tabla estándar ASCII de 7 bits (caracteres de control 0–31 y 127, y caracteres imprimibles 32–126).</figcaption>
 </figure>
 
@@ -57,6 +58,9 @@ Consigue incluir todos los caracteres de todas las lenguas mediante distintos fo
 - **UTF-8:** utiliza 8 bits (1 byte) para ASCII e ISO-8859-1, 2 bytes para cirílico, griego, etc., 3 bytes para chino o japonés y 4 bytes para símbolos especiales.
 - **UTF-16:** utiliza 2 bytes para los dos primeros grupos anteriores (ASCII, ISO-8859-1, cirílico, griego, etc.), 3 bytes para chino o japonés y 4 para el resto.
 - **UTF-32:** utiliza 4 bytes para todos los sistemas. Es más sencillo de gestionar, aunque ocupa más espacio, por lo que apenas se utiliza.
+
+> [!TIP]
+> **¿Te salen símbolos como «Ã±» en lugar de «ñ»?** El fichero se guardó con una codificación y se está leyendo con otra. Guarda siempre en **UTF-8**; en VS Code lo ves abajo a la derecha.
 
 ## Lenguajes de marcas {#sec-lenguajes-marcas}
 
@@ -85,7 +89,7 @@ E &= mc^2
 Que con un traductor daría lugar al siguiente resultado:
 
 <figure>
-<img src="../introduccion/img/ejemplo_latex.png" alt="Resultado renderizado del ejemplo de código LaTeX con la fórmula E = mc^2" />
+<img src="../../introduccion/img/ejemplo_latex.png" alt="Resultado renderizado del ejemplo de código LaTeX con la fórmula E = mc^2" />
 </figure>
 
 #### Ejemplo de PostScript
@@ -202,6 +206,9 @@ Aunque ambos se basan en el SGML, cada uno ha sido diseñado para cumplir distin
 </biblioteca>
 ```
 
+> [!WARNING]
+> **Error típico:** en XML `<Titulo>` y `<titulo>` son etiquetas distintas. HTML perdona muchos descuidos; XML, ninguno.
+
 ## XHTML (Extensible HyperText Markup Language) {#sec-xhtml}
 
 *Extensible HyperText Markup Language* fue diseñado para extender HTML y permitir la compatibilidad con nuevos formatos de datos como vídeos, imágenes o lenguajes de scripting. A finales de **2009** se interrumpe el trabajo sobre la versión 2.0 porque el Grupo de Trabajo de Tecnología de Aplicación de Hipertexto Web (**WHATWG**) estaba trabajando en **{{< g "html5" "HTML5" >}}** al mismo tiempo, y este último fue el estándar que al final prevaleció. Sin embargo, HTML5 ya no es una aplicación de SGML, sino un lenguaje generalizado compatible con las versiones anteriores.
@@ -240,3 +247,6 @@ Se trata de una notación que realmente no se considera lenguaje de marcas, ya q
 ##### En esta página
 
 [Ver PDF Original](https://lorenalresusta.github.io/LM/tema1_introduccion_lm.pdf) [Descargar ODT](https://lorenalresusta.github.io/LM/tema1_introduccion_lm.odt)
+
+> [!TIP]
+> **Ponte a prueba.** ¿Has terminado la unidad? Intenta ganar la medalla en el [juego de la UD1](/ud01-introduccion/ud01-juego/): quiz, parejas y caza de errores.
