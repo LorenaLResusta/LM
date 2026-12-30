@@ -1009,6 +1009,8 @@ mixto.push("Buenas");   // Añade un nuevo elemento al final del array
 
 Existe una diferencia crucial entre variables primitivas y arrays en cuanto a su asignación en memoria:
 
+{{< ilustra id="ud05-referencia" alt="Con un número, b = a copia el valor y al cambiar b, a no cambia. Con un array, copia = original hace que las dos variables apunten al mismo array: si se cambia una, se ve en las dos." pie="Un número se copia. Un array se comparte: las dos variables señalan la misma lista." >}}
+
 ##### Copia por Valor (Tipos Simples)
 
 Al asignar un número o texto a otra variable, se copia su valor de forma independiente:
@@ -1148,6 +1150,8 @@ JavaScript incorpora métodos funcionales que reciben funciones callback o lambd
 | `filter(cb)`  | Filtra y devuelve los elementos que cumplen el predicado  | Nuevo Array        | `let mayores = datos.filter(n => n > 10);` |
 | `map(cb)`     | Transforma cada elemento devolviendo una nueva colección  | Nuevo Array        | `let dobles = datos.map(n => n * 2);`      |
 
+{{< ilustra id="ud05-map-filter" alt="El array 1, 2, 3, 4. filter con la condición número par deja 2 y 4. map con multiplicar por 10 da 10, 20, 30 y 40. reduce con la suma da un solo valor, 10." pie="filter quita elementos, map los cambia uno a uno y reduce los convierte en un solo valor." >}}
+
 #### Ejercicio 3.3: Comprobar Múltiplos con every()
 
 En `03_funciones_arrays_js.html`, función que recibe un array y un número (valor por defecto 2) y determina si todos los elementos son múltiplos de dicho divisor usando `every()`.
@@ -1261,6 +1265,8 @@ El objeto global `window` engloba todas las APIs del navegador. De él cuelgan o
 
 Una de las utilidades más prácticas del BOM es programar ejecuciones temporizadas en milisegundos (\$1 ext{ segundo} = 1000 ext{ ms}\$):
 
+{{< ilustra id="ud05-temporizadores" alt="setTimeout de 1000 milisegundos ejecuta la función una sola vez, al cabo de un segundo. setInterval la ejecuta cada segundo hasta que se llama a clearInterval." pie="Una vez o una y otra vez: cada campana es una llamada a la función." >}}
+
 ##### setTimeout (Ejecución Única)
 
 Ejecuta la función indicada **una sola vez** tras el retardo:
@@ -1305,6 +1311,8 @@ El DOM estructura la página como un árbol de nodos que podemos recorrer hacia 
 | `element.nextElementSibling`               | El siguiente elemento hermano en el mismo nivel.     |
 | `element.textContent`                      | El texto plano puro del elemento (sin etiquetas).    |
 | `element.innerHTML`                        | El contenido HTML interno (renderiza subetiquetas).  |
+
+{{< ilustra id="ud05-dom" alt="Árbol DOM con document, body, un h1 y una lista ul con dos elementos li. Desde ul: parentNode sube a body, children baja a los li, y desde el primer li, nextElementSibling pasa al segundo." pie="Desde la lista en verde: hacia arriba, el padre; hacia abajo, los hijos; de lado, los hermanos." >}}
 
 #### Ejercicio 4.1: Exploración Clásica del DOM
 

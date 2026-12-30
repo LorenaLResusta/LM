@@ -143,6 +143,8 @@ Reglas para los nombres:
 
 Si algún día tienes que ordenar por apellido, con la primera opción no podrás. Ante la duda, **divide**: juntar es fácil y separar no.
 
+{{< ilustra id="ud04-elemento" alt="Anatomía de un elemento XML: etiqueta de apertura con el nombre libro, el atributo isbn con su valor entre comillas, el contenido y la etiqueta de cierre." pie="Todo lo que va de la apertura al cierre es el elemento." >}}
+
 ### Atributos
 
 Un **atributo** añade información sobre un elemento. Va en la etiqueta de inicio, con la forma `nombre="valor"`:
@@ -386,6 +388,8 @@ Un símbolo detrás del nombre, o de un paréntesis, dice cuántas veces puede a
 | `?` | Cero o una | `(hijo?)` |
 | `+` | Una o más | `(hijo+)` |
 | `*` | Cero o más | `(hijo*)` |
+
+{{< ilustra id="ud04-cardinalidad" alt="Cuántos hijos admite cada símbolo. Sin símbolo, uno justo. Interrogación, cero o uno. Más, uno o más. Asterisco, cero o más." pie="En línea discontinua, los que pueden faltar." >}}
 
 > [!TIP]
 > **Para recordar los símbolos:** `?` es la duda (quizá uno), `+` es sumar (al menos uno) y `*` lo admite todo (cero o los que sean). Son los mismos que en las expresiones regulares.
@@ -649,6 +653,8 @@ Los atajos anteriores son la forma corta de los **ejes**, que dicen en qué dire
 | `ancestor::` | Padre, abuelo… | No tiene |
 | `following-sibling::` | Hermanos que van después | No tiene |
 | `preceding-sibling::` | Hermanos que van antes | No tiene |
+
+{{< ilustra id="ud04-ejes" alt="Árbol con el nodo actual en el centro. Hacia arriba están el padre y los antepasados; hacia abajo, los hijos y descendientes; a la izquierda, los hermanos anteriores y a la derecha, los siguientes." pie="Partes del nodo verde: cada eje es una dirección en el árbol." >}}
 
 Los tres últimos son los que de verdad se escriben en forma larga:
 
