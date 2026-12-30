@@ -19,6 +19,8 @@ PHP es un lenguaje de desarrollo web en el lado del servidor. De hecho, es el le
 
 PHP es un lenguaje de *script* del lado del servidor. Un lenguaje de *script* es básicamente un lenguaje de programación interpretado o ejecutado “al vuelo”. Es similar a otros lenguajes de *script* en el lado del servidor, como JSP o ASP.NET.
 
+{{< ilustra id="ud06-servidor" alt="El navegador pide una página PHP. El servidor ejecuta el código, consulta la base de datos si hace falta y devuelve solo HTML. El navegador nunca recibe el código PHP." pie="Lo que llega al navegador es el HTML ya hecho: el código PHP se queda en el servidor." >}}
+
 Además, PHP es un lenguaje multiparadigma. Podemos desarrollar aplicaciones siguiendo el paradigma estructurado (bucles y condiciones), modular (funciones) y orientado a objetos. Tiene una sintaxis bastante particular, y diferente a muchos otros lenguajes. Como lenguaje de servidor, a menudo lo utilizaremos intercalado dentro del contenido de una página HTML.
 
 Podemos encontrar gran variedad de sitios web realizados con PHP: tiendas virtuales en las que poder crearnos un carro de la compra y pagar sobre una plataforma de pago de una entidad bancaria, cursos virtuales en plataformas Moodle (CMS hecho en PHP), o páginas web más o menos complejas realizadas directamente en PHP, o con algún gestor de contenidos en PHP como Wordpress o Joomla.
@@ -2317,6 +2319,8 @@ Ya hemos visto estos dos mecanismos de compartir y actualizar información entre
 - Usaremos sesiones cuando queramos almacenar datos complejos, o cruciales para el funcionamiento de la web, ya que no pueden ser desactivadas por el navegador. Por ejemplo, el login del usuario (no el password) es útil almacenarlo en sesiones, para tener la certeza de poder identificarlo en cada página que visita (si estuviera en cookies, podrían desactivarse y perder quién ha entrado). Los elementos de un carro de la compra que tengamos añadidos de una tienda virtual, también se deberían almacenar en sesiones, pues son (o pueden ser) datos complejos, no simple texto.
 - No usaremos ni una ni otra para almacenar información privada del usuario, como por ejemplo contraseña, número de tarjeta de crédito, etc.
 
+{{< ilustra id="ud06-cookies-sesiones" alt="Con cookies, el dato se guarda en el navegador y viaja en cada petición. Con sesiones, el dato se guarda en el servidor y el navegador solo tiene un identificador." pie="Fíjate en dónde está el dato: en el navegador o en el servidor." >}}
+
 ##### En este tema
 
 ##### Recursos del Tema
@@ -2338,6 +2342,8 @@ Para enviar una petición AJAX desde JavaScript haremos uso de un objeto especia
 - El recurso del servidor que queremos solicitar, indicando la URL
 - Qué función queremos que se ejecute cuando se reciba la respuesta, a través del {{< g "evento" "evento" >}} *onreadystatechange* del propio objeto
 - Enviar la petición
+
+{{< ilustra id="ud06-ajax" alt="Sin AJAX, al pulsar un botón el servidor devuelve la página entera y se vuelve a dibujar toda. Con AJAX, el servidor devuelve solo el dato y se cambia una parte de la página." pie="En naranja, lo que se vuelve a dibujar." >}}
 
 Aquí vemos un ejemplo donde llamamos a una página llamada *prueba.php* (alojada en la raíz del servidor donde se encuentra el propio archivo JavaScript). El contenido que se reciba se volcará en el interior del elemento con *id* “contenido”.
 
@@ -2830,6 +2836,8 @@ $insercion = $pdo->prepare("INSERT INTO videojuegos(titulo, genero, precio)" .
     " VALUES('Fifa 2020', 'Deportes', 40.95)");
 $insercion->execute();
 ```
+
+{{< ilustra id="ud06-pdo" alt="Si el texto del usuario se pega dentro de la consulta, puede cambiarla y devolver todas las filas. Con una consulta preparada, el texto viaja aparte y se trata siempre como un dato." pie="Con prepare y execute, lo que escribe el usuario nunca se convierte en parte de la orden." >}}
 
 #### 3.1. Parametrizar operaciones
 

@@ -298,6 +298,8 @@ Utilizando las cuatro cajas del documento base proporcionado, elabora una hoja d
 - **Tablet (600px - 992px):** Rejilla 2x2 equilibrada.
 - **Escritorio (\> 992px):** Las cuatro cajas alineadas en horizontal o en distribución asimétrica.
 
+{{< ilustra id="ud03-p-grid" alt="Las tres disposiciones que se piden: en móvil las cuatro cajas en una columna, en tableta dos por dos y en escritorio las cuatro en fila." pie="Así deben verse las cuatro cajas en cada anchura." >}}
+
 Código CSS / Ejemplo: `14_media_queries_grid.html`
 
 ``` css

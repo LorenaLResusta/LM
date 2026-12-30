@@ -235,6 +235,8 @@ Los comentarios permiten documentar el código, organizar secciones o desactivar
 
 Para definir tamaños de fuente, márgenes, rellenos o dimensiones de contenedores, CSS ofrece dos categorías principales de unidades:
 
+{{< ilustra id="ud03-unidades" alt="Tres cajas. 200 píxeles mide siempre lo mismo. 50 por ciento mide la mitad de su contenedor. 2 rem mide el doble del tamaño de letra de la página: con letra de 16 píxeles, 32 píxeles." pie="px es fijo; % depende del contenedor; rem depende del tamaño de letra de la página." >}}
+
 ##### Unidades Absolutas
 
 Tienen un valor fijo y no cambian según el dispositivo ni la configuración del usuario.
@@ -504,6 +506,8 @@ h2 ~ p {
 }
 ```
 
+{{< ilustra id="ud03-combinadores" alt="El mismo árbol dos veces: article contiene dos párrafos y una section, y la section contiene otro párrafo. article p selecciona los tres párrafos. article > p selecciona solo los dos que son hijos directos." pie="El espacio llega a cualquier nivel; el signo > solo a los hijos directos." >}}
+
 ### 2. Pseudoclases Estructurales de Posición: `:nth-child()`
 
 La pseudoclase `:nth-child(fórmula)` permite seleccionar elementos según su posición matemática exacta entre sus hermanos.
@@ -520,6 +524,8 @@ li:nth-child(3n) { border-bottom: 2px solid #0d6efd; }
 li:first-child { font-weight: bold; }
 li:last-child  { color: #dc3545; }
 ```
+
+{{< ilustra id="ud03-nth-child" alt="Seis elementos numerados. nth-child(odd) marca el 1, el 3 y el 5; nth-child(3n) marca el 3 y el 6; first-child marca el 1." pie="Qué elementos de la lista marca cada selector." >}}
 
 > [!NOTE]
 > **Diferencia entre :nth-child() y :nth-of-type()**
@@ -594,6 +600,8 @@ La letra **«C»** de {{< g "css" "CSS" >}} significa *Cascading* (en {{< g "esp
 
 Cuando un elemento padre tiene asignada una propiedad CSS, algunos de sus estilos se transmiten automáticamente a sus descendientes. Sin embargo, no todas las propiedades se comportan igual:
 
+{{< ilustra id="ud03-herencia" alt="Árbol con body, article, h1 y p. El color puesto en body llega a todos los descendientes. El borde puesto en article se queda en article y no pasa a h1 ni a p." pie="El color baja a los hijos; el borde se queda donde se pone." >}}
+
 ##### Propiedades Heredables (Por defecto)
 
 Afectan principalmente al texto y la tipografía:
@@ -627,6 +635,8 @@ Cuando dos o más reglas compiten por dar estilo al mismo elemento, el navegador
 | C: Clases y Atributos | Clases (`.btn`), Atributos (`[type]`), Pseudoclases (`:hover`) |      | `.nav-link:hover` → (2 clases/estados: 0, 0, 2, 0)  |
 | D: Elementos          | Etiquetas HTML (`p`, `div`) y Pseudoelementos (`::before`)     |      | `article p::first-line` → (0, 0, 0, 3)              |
 | Sin valor             | Universal (`*`), Combinadores (`>`, `+`, `~`), `:where()`      |      | `div > *` → Aporta solo el peso de div (0, 0, 0, 1) |
+
+{{< ilustra id="ud03-especificidad" alt="Tres reglas cambian el color del mismo párrafo. El selector p puntúa 0 0 0 1, el selector .aviso puntúa 0 0 1 0 y el selector #intro puntúa 0 1 0 0. Gana #intro, porque se compara de izquierda a derecha." pie="Se compara columna a columna desde la izquierda, como en un número: gana #intro." >}}
 
 ##### Ejemplo Práctico de Resolución de Conflictos
 
@@ -903,6 +913,8 @@ Sombra para generar profundidad visual y sensación de elevación:
 `box-shadow: 0 4px 6px rgba(0,0,0,0.1);`
 
 ### 2. Ajuste Profesional de Imágenes en CSS Moderno
+
+{{< ilustra id="ud03-object-fit" alt="Una foto apaisada dentro de una caja cuadrada con tres valores de object-fit. fill la deforma, contain la muestra entera y deja huecos, y cover llena la caja y recorta los lados." pie="La misma foto en la misma caja: fill deforma, contain deja huecos y cover recorta." >}}
 
 ##### `object-fit: cover;` — Cero Distorsión
 
@@ -1277,6 +1289,8 @@ CSS Grid permite definir simultáneamente filas y columnas, asignando a cada cel
 
 **Ejercicio CSS 15:** Diseño con Flexbox y Grid Aplica Flexbox y cuadrículas fluidas para lograr una interfaz totalmente responsive. [Resolver Ejercicio 15](/ud03-css/ud03-practicas/)
 
+{{< ilustra id="ud03-grid" alt="La misma rejilla de tarjetas con repeat, auto-fit y minmax en tres anchuras. En una pantalla ancha caben cuatro columnas, en una tableta dos y en un móvil una." pie="Una sola línea de CSS: el navegador calcula cuántas columnas de al menos 280 píxeles caben." >}}
+
 ## 14. Frameworks de Diseño: Bootstrap 5.3 {#t-14}
 
 [Diapositivas](https://nachoiborraies.github.io/htmlcss/md/es/slides/03e.html) [PDF](https://nachoiborraies.github.io/htmlcss/md/es/03e.pdf)
@@ -1311,6 +1325,8 @@ La rejilla de Bootstrap se basa en Flexbox y consta de tres niveles jerárquicos
 ```
 
 ![Rejilla de 3 columnas de Bootstrap](https://lorenalresusta.github.io/LM/css/archivos/16_bootstrap_files/03_ejemplo_bootstrap.png)
+
+{{< ilustra id="ud03-bootstrap" alt="Una fila de Bootstrap dividida en 12 columnas. Debajo, tres repartos que suman 12: col-4 tres veces, col-8 más col-4, y col-3 más col-6 más col-3." pie="Cada fila suma 12: los números de las clases dicen cuántas columnas ocupa cada caja." >}}
 
 ##### Márgenes y Rellenos (`m-*`, `p-*`)
 

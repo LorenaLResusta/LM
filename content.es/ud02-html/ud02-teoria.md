@@ -412,6 +412,8 @@ En {{< g "html5" "HTML5" >}}, el elemento `<a>` puede envolver no solo texto, si
 
 ### 2. Tipos de rutas web: Absolutas frente a Relativas
 
+{{< ilustra id="ud02-rutas" alt="Árbol de carpetas: raíz con index.html, la carpeta paginas con contacto.html y la carpeta imagenes con logo.png. Desde contacto.html, para llegar al logo se sube un nivel con dos puntos y se baja a imagenes. Desde index.html basta con bajar." pie="Dos puntos (..) suben una carpeta. Sigue la flecha desde contacto.html." >}}
+
 #### Rutas Absolutas (URLs Externas)
 
 Apuntan a un recurso independiente en Internet. Incluyen siempre el protocolo seguro (`https://`), el dominio y la ruta completa:
@@ -1282,7 +1284,7 @@ La solución estándar de la industria consiste en envolver el elemento `<table>
 
 De esta forma, en pantallas grandes la tabla se ve completa y expandida, mientras que en smartphones el usuario puede desplazar la tabla lateralmente con el dedo de forma fluida, sin deformar ni romper el resto de la página web.
 
-## 9. Marcos en la Web (<iframe>) {#t-09}
+## 9. Marcos en la Web (`<iframe>`) {#t-09}
 
 ### 09. Marcos en la Web: El elemento \<iframe\>
 
@@ -1622,6 +1624,8 @@ Figura 2. Anatomía semántica de un sitio web moderno en HTML5.
 ```
 
 ## 11. Formularios en HTML5 {#t-11}
+
+{{< ilustra id="ud02-formulario" alt="Un formulario con nombre y edad. Al pulsar Enviar, el navegador junta el atributo name de cada campo con lo que se ha escrito y lo manda al servidor: nombre=Ana y edad=19." pie="Lo que llega al servidor es la pareja name = valor. Sin name, el campo no se envía." >}}
 
 ### 11. Formularios Web en HTML5
 

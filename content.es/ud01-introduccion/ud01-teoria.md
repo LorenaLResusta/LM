@@ -17,6 +17,8 @@ Cualquier dato que no sea texto se considera **dato binario**. Por ejemplo: mús
 
 La forma de codificar ese tipo de datos a su forma binaria es muy variable. Por ejemplo, en el caso de las imágenes cada punto (píxel) de la imagen se codifica utilizando su nivel de rojo, verde y azul. De modo que una sola imagen produce millones de dígitos binarios.
 
+{{< ilustra id="ud01-pixel" alt="Una imagen ampliada hasta ver sus píxeles. Un píxel naranja se guarda como tres números: rojo 255, verde 140 y azul 0, y cada número como ocho bits." pie="Un píxel, tres números, 24 bits. Una foto tiene millones de píxeles." >}}
+
 En cualquier caso, sea cual sea la información que estamos codificando en binario, para poder acceder a dicha información el ordenador necesita el software que sepa cómo decodificar la misma, es decir, saber qué significa cada dígito binario para traducirlo a una forma más humana. Eso solo es posible utilizando el mismo software con el que se codificó o bien otro software capaz de entender la información codificada.
 
 > [!NOTE]
@@ -243,6 +245,8 @@ Se trata de una notación que realmente no se considera lenguaje de marcas, ya q
     ]
 }
 ```
+
+{{< ilustra id="ud01-json-xml" alt="El mismo dato, una alumna llamada Ana de 19 años, escrito en XML con etiquetas de apertura y cierre y en JSON con parejas de clave y valor." pie="El mismo dato en los dos formatos: etiquetas que se abren y se cierran, o parejas clave y valor." >}}
 
 ##### En esta página
 

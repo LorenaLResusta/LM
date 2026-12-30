@@ -465,6 +465,8 @@ La función acepta el valor límite como parámetro formal, permitiendo invocar 
 
 [Ver en Teoría](/ud06-php/ud06-teoria/)
 
+{{< ilustra id="ud06-por-referencia" alt="Por valor, la función trabaja con una copia y la variable de fuera no cambia. Por referencia, con el signo &, la función trabaja con la misma variable." pie="El signo & hace que la función reciba la variable y no una copia." >}}
+
 > [!NOTE]
 > **Enunciado de la Actividad**
 >
